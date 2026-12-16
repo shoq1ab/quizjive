@@ -1,0 +1,108 @@
+<style>
+.pill{font:750 11px system-ui;letter-spacing:.08em;text-transform:uppercase;background:#e3dafe;padding:6px 10px;border-radius:20px}
+.range{padding:4px;background:#e8e7df;border-radius:14px;gap:2px;flex-wrap:nowrap}
+.range button{border:0;background:transparent;padding:8px 13px;min-height:40px}
+.range [aria-pressed=true]{background:#202132;color:white}
+.tiles,.graphs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0}
+.tiles .panel{position:relative;overflow:hidden;color:#202033}
+.tiles b{display:block;font-size:clamp(30px,4vw,42px);letter-spacing:-.05em;line-height:1.15;margin:10px 0 6px}
+.tiles strong{font-size:15px}.tiles small{color:#35354a;font-size:13px}
+.tiles .panel:first-child{background:#ffdc54}.tiles .panel:nth-child(2){background:#c9bbff}.tiles .panel:nth-child(3){background:#91e3d2}.tiles .panel:last-child{background:#ffb69d}
+.graphs{grid-template-columns:1.85fr 1fr}
+#plot{position:relative;margin:22px 0 4px 38px;height:202px;display:flex;gap:clamp(1px,.4vw,6px);align-items:end}
+.grid{position:absolute;width:100%;border-top:1px dashed #dddde5;pointer-events:none}
+.grid span{position:absolute;right:calc(100% + 6px);top:-10px;font-size:12px;color:#595865}
+#plot button{padding:0;min-height:0;height:100%;min-width:0;border:0;position:relative;flex:1;background:none;display:flex;align-items:end;justify-content:center}
+#plot i{display:block;max-width:46px;width:100%;background:#aa96f9;border-radius:6px 6px 0 0;min-height:3px}
+#plot button[aria-pressed=true] i,#plot button:hover i{background:#542bd4}
+#axis{margin-left:38px;font-size:12px;color:#555866}
+#detail{font-size:14px;margin-top:16px;background:#f4f1ff;border-radius:10px;padding:10px 12px;display:block}
+#flow .row{margin:19px 0 6px;font-size:14px}
+.track{height:12px;border-radius:6px;background:#f2f1f5;overflow:hidden}
+.track i{display:block;height:100%;border-radius:inherit}
+.note{font-size:13px;margin-top:15px}
+.scroll{overflow:auto;max-height:365px;margin-top:16px}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+td,th{padding:12px;text-align:right;white-space:nowrap;border-bottom:1px solid #eee}
+th{position:sticky;top:0;background:#f6f5fb;z-index:1}th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:#f6f5fb}th:first-child{z-index:2}
+@media(max-width:820px){.tiles{grid-template-columns:1fr 1fr;gap:10px}.graphs{grid-template-columns:1fr}.panel{padding:16px}.tiles .panel{padding:14px}.tiles strong{font-size:14px}.actions{gap:5px}.actions>*:not(form),.actions button{padding:9px}.brand{font-size:21px}.pill{display:none}.range{width:100%}.range button{flex:1;padding:7px 2px;font-size:13px}header{margin-bottom:18px;padding:12px 0}#plot{height:170px}.graphs select{max-width:100%}}
+</style>
+<main>
+<header><div class="brand"><img src="/icon.svg" alt="">QuizJive <span class="pill">Developer</span></div>
+<div class="actions"><a class="btn" href="/admin">Refresh</a><form method="post" action="/admin/logout"><button>Sign out</button></form></div></header>
+<div class="row"><div><h1>Game analytics</h1><small id="stamp"></small></div>
+<div class="range" aria-label="Reporting period" role="group">
+<button value="7">7 days</button><button value="30">30 days</button><button value="90">90 days</button><button value="0">All time</button></div></div>
+<div class="tiles" id="tiles"></div>
+<div class="graphs"><section class="panel"><div class="row"><h2 id="period">Daily activity</h2><select aria-label="Chart metric" id="metric"></select></div>
+<div id="plot"></div><div id="axis" class="row"></div><output id="detail" aria-live="polite"></output></section>
+<section class="panel"><h2>Round activity</h2><div id="flow"></div><p class="note">A game counts when the first vote arrives. Full rounds reached the last regular reveal with at least one vote.</p></section></div>
+<section class="panel"><div class="row"><h2>Daily breakdown</h2><button class="primary" id="download">Export CSV</button></div>
+<div class="scroll" tabindex="0"><table aria-label="Usage by UTC day"><thead></thead><tbody></tbody></table></div>
+<p class="note" id="coverage"></p></section>
+<p class="note">All dates use UTC. Joins count player entries, including teams. Changing an answer counts once. Live tests are included.</p>
+</main>
+<script nonce="__NONCE__">
+const {days,now}=/* DATA */;
+const $=id=>document.getElementById(id);
+const metrics={games_played:'Games played',player_joins:'Player joins',full_rounds:'Full rounds',answers:'Answers',rooms_created:'Rooms created',rounds_started:'Rounds started',questions_opened:'Questions opened'};
+const fields=Object.keys(metrics),fmt=n=>n.toLocaleString('en-US'),date=t=>new Date(t).toISOString().slice(0,10);
+const today=date(now),first=days[0]?.day_utc||today,byDay=new Map(days.map(d=>[d.day_utc,d]));
+const short=d=>new Date(d).toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'});
+const ms=86400000,span=Math.round((Date.parse(today)-Date.parse(first))/ms)+1;
+let limit=30,rows=[];
+$('stamp').textContent='Updated '+new Date(now).toISOString().slice(0,16).replace('T',' · ')+' UTC';
+for(const k of fields)$('metric').add(new Option(metrics[k],k));
+const sum=(list,k)=>list.reduce((n,d)=>n+(d[k]||0),0);
+function draw(){
+ const k=$('metric').value,plot=$('plot'),step=Math.ceil(rows.length/40),points=[];
+ for(let i=0;i<rows.length;i+=step){
+  const block=rows.slice(i,i+step),a=block[0].day_utc,b=block.at(-1).day_utc;
+  points.push({label:a===b?a:a+' – '+b,value:sum(block,k)});
+ }
+ $('period').textContent=step===1?'Daily activity':step+'-day activity';
+ const scale=4*Math.max(1,Math.ceil(Math.max(...points.map(p=>p.value))/4));
+ plot.replaceChildren();
+ for(let n=0;n<=4;n++){
+  const grid=document.createElement('div');grid.className='grid';grid.style.bottom=n*25+'%';
+  const tick=document.createElement('span');tick.textContent=new Intl.NumberFormat('en',{notation:'compact'}).format(n*scale/4);
+  grid.append(tick);plot.append(grid);
+ }
+ for(const {label,value} of points){
+  const bar=document.createElement('button'),fill=document.createElement('i');
+  fill.style.height=value*100/scale+'%';if(!value)fill.style.opacity='.25';
+  bar.append(fill);bar.title=label+' · '+fmt(value)+' '+metrics[k].toLowerCase();
+  bar.setAttribute('aria-label',bar.title);bar.setAttribute('aria-pressed','false');
+  bar.onfocus=bar.onclick=bar.onmouseenter=()=>{
+   plot.querySelector('[aria-pressed=true]')?.setAttribute('aria-pressed','false');
+   bar.setAttribute('aria-pressed','true');$('detail').textContent=bar.title;
+  };
+  plot.append(bar);
+ }
+ plot.lastChild.click();
+ $('axis').innerHTML='<span>'+short(rows[0].day_utc)+'</span><span>'+short(today)+'</span>';
+}
+function render(){
+ const n=limit?Math.min(limit,span):span;
+ rows=Array.from({length:n},(_,i)=>{const day_utc=date(Date.parse(today)-(n-1-i)*ms);return byDay.get(day_utc)||{day_utc}});
+ document.querySelectorAll('.range button').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.value)===limit)));
+ const totals=Object.fromEntries(fields.map(k=>[k,sum(rows,k)]));
+ $('tiles').innerHTML=fields.slice(0,4).map((k,i)=>'<div class="panel"><strong>'+metrics[k]+'</strong><b>'+fmt(totals[k])+'</b><small>'+['First votes','Player entries','All tiles revealed','Initial votes'][i]+'</small></div>').join('');
+ const flow=['rooms_created','rounds_started','games_played','full_rounds'],max=Math.max(1,...flow.map(k=>totals[k]));
+ $('flow').innerHTML=flow.map((k,i)=>'<div class="row">'+metrics[k]+'<b>'+fmt(totals[k])+'</b></div><div class="track"><i style="width:'+100*totals[k]/max+'%;background:'+['#aaa4c1','#f5b82e','#714ce3','#259982'][i]+'"></i></div>').join('');
+ document.querySelector('thead').innerHTML='<tr><th>Date</th>'+fields.map(k=>'<th>'+metrics[k]+'</th>').join('')+'</tr>';
+ document.querySelector('tbody').innerHTML=rows.slice().reverse().map(d=>'<tr><td>'+d.day_utc+'</td>'+fields.map(k=>'<td>'+fmt(d[k]||0)+'</td>').join('')+'</tr>').join('');
+ $('coverage').textContent=days.length?'Tracking since '+first+' · Showing '+n+' '+(n===1?'day':'days')+' through today.':'No activity recorded yet.';
+ draw();
+}
+$('metric').onchange=draw;
+document.querySelectorAll('.range button').forEach(b=>b.onclick=()=>{limit=Number(b.value);render()});
+$('download').onclick=()=>{
+ const csv=[['day_utc',...fields],...rows.map(d=>[d.day_utc,...fields.map(k=>d[k]||0)])].map(r=>r.join(',')).join('\r\n');
+ const link=document.createElement('a');link.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));
+ link.download='quizjive-'+rows[0].day_utc+'-to-'+today+'.csv';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),5000);
+};
+window.addEventListener('pageshow',e=>{if(e.persisted)location.reload()});
+window.addEventListener('pagehide',()=>{document.body.hidden=true});
+render();
+</script>

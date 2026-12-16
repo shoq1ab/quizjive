@@ -25,7 +25,11 @@ Use **Reset history** on the setup screen or under **Settings** between rounds. 
 
 ### Developer metrics
 
-Apply the D1 migrations before deploying. Only database administrators with access to D1 can read the aggregate tables through Cloudflare. The game exposes no analytics endpoint. Query `SELECT * FROM developer_totals;` or `SELECT * FROM daily_usage ORDER BY day_utc DESC LIMIT 30;` in the private D1 console.
+Apply the D1 migrations before deploying. The private dashboard at `/admin` requires a separate owner key. Only signed-in sessions receive chart data. The public game and host links have no access. Sessions expire after 12 hours. Sign out on shared devices. The dashboard supports 7, 30 and 90 days, all time and CSV export.
+
+To enable it on your own deployment, generate a random 32-byte key in a password manager (64 hexadecimal characters). Keep the key private. Store only the lowercase hexadecimal SHA-256 digest of the exact key text as the Worker secret `ADMIN_KEY_HASH` using `npx wrangler secret put ADMIN_KEY_HASH`. Rotating this secret invalidates existing sessions. Without the secret the admin route stays disabled. Never commit secrets or session cookies.
+
+For database administrators, query `SELECT * FROM developer_totals;` or `SELECT * FROM daily_usage ORDER BY day_utc DESC LIMIT 30;` in the private D1 console.
 
 Daily UTC counts include room creation, round starts, rounds receiving a first vote (games played), played rounds reaching their last regular reveal, player joins, questions opened and initial answers. Changes to a vote do not count again. Joins are not unique people. Tests using the live service count too. No player names, answer text or host keys are stored in the analytics table. Aggregate counters and the separate pseudonymous question queues outlive temporary rooms.
 

@@ -35,11 +35,13 @@ async function saveRoom(DB,code,rev,data,update,historyRev){
  return (await DB.batch(steps))[0];
 }
 const fail=(status,error)=>reply({error},undefined,status);
-export default {async fetch(req,{DB}){
+export default {async fetch(req,env){
+ const {DB}=env;
  const {pathname:path,origin}=new URL(req.url);
  if(origin.startsWith('http://') && new URL(req.url).hostname.endsWith('.workers.dev')){
   return Response.redirect(req.url.replace(/^http:/,'https:'),308);
  }
+ if(path==='/admin'||path.startsWith('/admin/'))return adminPage(req,env,path,origin);
  const root=origin+'/';
  if(req.method==='GET'||req.method==='HEAD'){
   const page=(text,type)=>reply(req.method==='HEAD'?'':text,type,200,true);

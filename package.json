@@ -6,6 +6,6 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "validate": "node scripts/validate-artifact.mjs",
-    "test": "npm run build && npm run validate && node scripts/brand.mjs && node scripts/test.mjs && node scripts/mixes.mjs && node scripts/authored.mjs && node scripts/history.mjs"
+    "test": "npm run build && npm run validate && node scripts/brand.mjs && node scripts/test.mjs && node scripts/mixes.mjs && node scripts/authored.mjs && node scripts/history.mjs && node scripts/admin.mjs"
   }
 }
