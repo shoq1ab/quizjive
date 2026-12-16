@@ -17,7 +17,17 @@ QuizJive includes 476 bilingual questions (448 regular questions and 28 tie-brea
 
 ## More boards
 
-Each of these collections includes two 16-question rounds and two tie-breakers. Choose a whole board in the lobby or combine individual topics in the editor. Question history is shared across presets and mixes within a room. A new room starts a fresh history.
+Each of these collections includes two 16-question rounds and two tie-breakers. Choose a whole board in the lobby or combine individual topics in the editor. ### Question history
+
+Built-in questions are reserved when dealt, including boards prepared but never started. A random browser key links new rooms on the same site to the same shuffled queues, including tie-breakers. Presets, mixes and library games draw from the same bank. Handwritten questions stay fixed. A different browser, device, private session or cleared storage creates a separate history. Hosts using the same browser profile share one history.
+
+Use **Reset history** on the setup screen or under **Settings** between rounds. This makes all built-in questions available again. **Replay sets** resets one depleted collection. Existing deals, scores and saved games stay intact when resetting all history. A private host link grants control of that room and its shared history.
+
+### Developer metrics
+
+Apply the D1 migrations before deploying. Only database administrators with access to D1 can read the aggregate tables through Cloudflare. The game exposes no analytics endpoint. Query `SELECT * FROM developer_totals;` or `SELECT * FROM daily_usage ORDER BY day_utc DESC LIMIT 30;` in the private D1 console.
+
+Daily UTC counts include room creation, round starts, rounds receiving a first vote (games played), played rounds reaching their last regular reveal, player joins, questions opened and initial answers. Changes to a vote do not count again. Joins are not unique people. Tests using the live service count too. No player names, answer text or host keys are stored in the analytics table. Aggregate counters and the separate pseudonymous question queues outlive temporary rooms.
 
 | Collection | Categories |
 | --- | --- |

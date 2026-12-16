@@ -37,6 +37,8 @@ function newHistory(board) {
 function publicPlayer(p) {return {name:p.name,score:p.score,avatar:p.avatar};}
 
 function run(data,origin,room,path,auth,body){
+const usage={};
+let historyChanged=false;
 const {players,tokens,histories,hostKey}=data;let {game,serial}=data;
 const host=auth===hostKey,ip=origin,adapters=[],playerPath="/p/"+room,base=()=>origin,hostUrl=()=>origin+"/host/"+room+"#"+hostKey;
 function historyFor(board){if(!histories.has(board))histories.set(board,newHistory(board));return histories.get(board)}
@@ -72,6 +74,7 @@ function selected(ids){
   return ids.map(id=>all.find(c=>c.id===id));
 }
 function deal(board,custom){
+  historyChanged=true;
   const picks=custom?selected(custom.ids):plan(board);
   if(picks.length<(custom?1:4)||picks.some(c=>!c?.left))throw Error('Pick fresh categories to continue.');
   const clues=picks.flatMap(({b,i})=>{
@@ -142,6 +145,7 @@ function finish() {
   game.leaders=[...players.values()].filter(p=>p.score===best).map(p=>p.id);
 }
 function openClue(id) {
+  usage.questions=1;
   const categories=currentCategories();
   const category = id===-1 ? 'Tie-break' : categories[Math.floor(id/4)].name;
   const [clue, ...options]=id===-1 ? game.deck.tie : game.deck.clues[id];
@@ -193,6 +197,7 @@ function reveal(a) {
     if(correct.size) game.leaders=[...correct];
   } else {
     game.done.push(a.id);
+    if(game.done.length===total()&&game.counted)usage.completed=1;
     if(game.done.length<total()) game.chooser=chooseNextPlayer(a.eligible,correct);
   }
 }
@@ -220,7 +225,9 @@ function view(role, ip, adapters, player) {
       eligible:a?.eligible.has(player.id),canPick:game.chooser===player.id}} : {
       standings:ranking(host ? players.size : 8), invite:base(ip)+playerPath
     }),
-    ...(host ? {boards:boards.map(({label})=>({label})),
+    ...(host ? {sharedHistory:!!data.profile,
+      dealt:boards.reduce((n,_,b)=>n+inventory(b).used.reduce((sum,count)=>sum+4*count,0),0),
+      boards:boards.map(({label})=>({label})),
       spec:game.spec,prepared:!!game.deck&&!game.started,catalog:catalog(),custom:game.custom,seconds:game.seconds||45,
       questionSet:game.deck?.number,remainingSets:game.spec?0:game.custom?Math.min(...currentCategories().map(c=>c.left)):roundsLeft(game.board),
       networks:adapters,ip,projectorUrl:base(ip)+'/screen/'+room,remoteHostUrl:hostUrl(ip)} : {})
@@ -239,6 +246,13 @@ function act({action,value,turn}) {
   }
   const a=game.active;
 
+  if(action==='clearHistory'){
+    if(turn!==game.boardTurn||a||game.started&&!game.finished||game.deck&&!game.started)
+      throw Error('Reset history between rounds, before preparing a board.');
+    histories.clear();
+    historyChanged=true;
+    return;
+  }
   if(action==='publishGame'){
     if(turn!==game.boardTurn||a||game.started&&!game.finished)throw Error('The board has changed.');
     const spec=validateGame(value,catalog(),true);
@@ -268,6 +282,7 @@ function act({action,value,turn}) {
       if(roundsLeft(value)!==0||game.started&&!game.finished||a||game.deck&&!game.started)
         throw Error('That action is unavailable.');
       saveHistory(value,newHistory(value));
+      historyChanged=true;
       reset(value);
     } else reset(value,deal(value));
     return;
@@ -285,7 +300,7 @@ function act({action,value,turn}) {
     if(turn!==game.boardTurn)throw Error('The board has changed.');
     game.deck ??= deal(game.board,game.custom);
     game.boardTurn=++serial;
-    game.started=true;return;
+    game.started=true;usage.started=1;return;
   }
   if (action==='select') {if(turn!==game.boardTurn) throw Error('The board has changed.'); select(value);return;}
   if (action==='finish' && !a && game.started && !game.finished) {finish();return;}
@@ -316,6 +331,7 @@ if(path==="/host"){if(!host)throw Error("Private host link required.");act(body)
       const token=secret(), newId=secret();
       const profile={id:newId,name,score:0,pickTurns:0,avatar:readAvatar(body.avatar)};
       players.set(newId,profile);
+      usage.joins=1;
       tokens.set(token,newId);
       return {...publicPlayer(profile),token};
     }
@@ -331,6 +347,10 @@ if(path==="/host"){if(!host)throw Error("Private host link required.");act(body)
       if (!Number.isInteger(body.value) || body.value<0 || body.value>=a.choices.length) throw Error('Select an answer.');
       if (a.phase!=='voting') return {error:'Voting is closed.'};
       const previous=a.votes.get(id);
+      if(previous===undefined){
+        usage.answers=1;
+        if(!game.counted&&a.id!==-1){game.counted=true;usage.played=1}
+      }
       if(previous!==body.value) {
         if(previous!==undefined) a.counts[previous]--;
         a.votes.set(id,body.value);
@@ -348,4 +368,4 @@ if(path==="/host"){if(!host)throw Error("Private host link required.");act(body)
     }
     return view('player',ip,adapters,player);
 
-} const result=applyAction();Object.assign(data,{game,serial});return {result,write:changed||!!body};}
+} const result=applyAction();Object.assign(data,{game,serial});return {result,usage,historyChanged,write:changed||!!body};}

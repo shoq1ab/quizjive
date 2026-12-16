@@ -69,10 +69,22 @@ footer{flex-wrap:wrap}.coffee{display:inline-block;color:#191b23;text-decoration
 themePicker.init();
 const statusBox=document.querySelector('#notice'),host=document.querySelector('#host'),input=document.querySelector('input');
 if(location.search.includes('expired'))statusBox.textContent='Room unavailable. Check the code or start a new room.';
+function historyKey(){
+ const name='quizjive-history-v1';
+ let key=localStorage.getItem(name);
+ if(!key||!/^[a-f0-9]{32}$/.test(key)){
+   key=crypto.randomUUID().replaceAll('-','');
+   localStorage.setItem(name,key);
+ }
+ return key;
+}
 host.onclick=async()=>{host.disabled=true;host.textContent='Creating…';try{
-const r=await fetch('/rooms',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({theme:themePicker.current()})});
+let profile;
+try{profile=navigator.locks?await navigator.locks.request('quizjive-history',historyKey):historyKey()}
+catch{throw Error('storage')}
+const r=await fetch('/rooms',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({theme:themePicker.current(),historyKey:profile})});
 if(!r.ok)throw Error();const {code,key}=await r.json();location.assign('/host/'+code+'#'+key)
-}catch{host.disabled=false;host.textContent='Host a game';statusBox.textContent='Could not create a room. Please try again.'}};
+}catch(e){host.disabled=false;host.textContent='Host a game';statusBox.textContent=e.message==='storage'?'Enable browser storage to save question history between rooms.':'Could not create a room. Please try again.'}};
 document.querySelector('form').onsubmit=e=>{e.preventDefault();const code=input.value.trim().toUpperCase();if(!/^[A-Z2-9]{8}$/.test(code)){statusBox.textContent='Enter the eight characters on the host screen.';return}location.assign('/p/'+code)}
 </script></body></html>
 

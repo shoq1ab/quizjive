@@ -11,7 +11,7 @@ function validateGame(value,catalog,requireFresh=false){
  const names=new Set(),prompts=new Set();
  const topics=value.topics.map((t,i)=>{
   const bank=t?.id!==undefined?catalog.find(c=>c.id===t.id):null;
-  if(t?.id!==undefined&&(!bank||requireFresh&&!bank.left))throw Error('Pick another topic or open a new room for this game.');
+  if(t?.id!==undefined&&(!bank||requireFresh&&!bank.left))throw Error('Pick another topic or reset question history before building this game.');
   const name=bank?.name??clean(t?.name,30,'Category '+(i+1));
   const key=name.toLowerCase();
   if(names.has(key))throw Error('Use different category names.');

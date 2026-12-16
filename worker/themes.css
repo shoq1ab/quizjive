@@ -1,3 +1,7 @@
+.history-panel{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid #78788755;padding:12px 0;color:var(--ink);text-align:left}
+.history-panel p{font-size:.9rem;margin:3px 0;line-height:1.35}
+#game-tools .history-panel{margin-top:12px}
+.history-panel button{min-height:42px}
 /* Palette scopes also draw the sample boards. */
 [data-theme]{--ink:#191b23;--paper:#fffdf5;--sunny:#ffdc47;--lilac:#b4a1fc;--aqua:#64dbc1;--red:#fa654b;--outside:var(--ink);--curve:13px;--stage:radial-gradient(#38353a20 1px,transparent 1px) 0 0/20px 20px,#faf6eb;--display:"Segoe UI",system-ui,sans-serif}
 [data-theme=aurora]{--ink:#182451;--paper:#f6fcffea;--sunny:#7aebfa;--lilac:#bba7ff;--aqua:#82f6cb;--red:#9664ed;--curve:24px;--stage:radial-gradient(ellipse at 6% 15%,#79efff,transparent 53%),radial-gradient(ellipse at 83% 74%,#cf99ff,transparent 57%),linear-gradient(132deg,#c2baff,#eeffff 52%,#79ffeb)}

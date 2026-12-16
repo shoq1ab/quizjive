@@ -4,6 +4,7 @@ import {readFileSync} from 'node:fs';
 import app from '../dist/server/index.js';
 const sql=new DatabaseSync(':memory:');
 sql.exec(readFileSync('drizzle/0000_rooms.sql','utf8'));
+sql.exec(readFileSync('drizzle/0001_history_usage.sql','utf8'));
 const DB={batch:items=>items.map(i=>i.run()),prepare:q=>({bind:(...args)=>({first:()=>sql.prepare(q).get(...args),run:()=>({meta:sql.prepare(q).run(...args)})})})};
 let now=Date.now();Date.now=()=>now;
 const url=process.argv[2]||'https://example.workers.dev';

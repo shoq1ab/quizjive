@@ -981,6 +981,14 @@ function soundView(){
       '<option value="'+n+'" '+(soundVolume===n?'selected':'')+'>'+n+'%</option>').join('')+'</select></label></div>'+
     (soundMessage?'<p class="sound-message" role="status">'+both(soundMessage)+'</p>':'');
 }
+function historyPanel(s){
+ const used=s.dealt;
+ const canReset=!s.active&&!s.prepared&&(!s.started||s.finished);
+ return '<div class="history-panel"><div><strong>Question history · '+used+' dealt</strong><p>'+
+ (s.sharedHistory?'Built-in questions stay used across rooms from the original browser.':'This older room keeps its own history.')+
+ (canReset?'':' Reset between rounds.')+'</p></div>'+
+ (canReset&&used?btn('Reset history','clearHistory','','secondary'):'')+'</div>';
+}
 function settingsView(s){
   const other=host?network(s)+'<div class="tool-actions">'+btn('Open on iPad','tool-page','ipad','secondary')+
     (s.active&&s.remainingSets!==0?btn('New questions','reset',s.board,'secondary'):'')+
@@ -990,7 +998,7 @@ function settingsView(s){
     (!reducedMotion.matches?btn(motionPaused?'Resume animations':'Pause animations','motion','','secondary'):'')+
     (document.fullscreenEnabled?btn(document.fullscreenElement?'Exit full screen':'Full screen','fullscreen','','secondary'):'');
   return other+(host?'<!-- THEMES -->':'')+(soundtrack?btn('Sound','tool-page','sound','secondary'):'')+'</div>'+(host?
-    '<div class="settings-status question-set">'+questionStatus(s)+'</div>':'');
+    '<div class="settings-status question-set">'+questionStatus(s)+'</div>'+historyPanel(s):'');
 }
 function restoreFocus(root,previous){
   if(!previous)return;
@@ -1154,13 +1162,13 @@ async function poll(){
 }
 async function action(action,value){
   if(busy||!state)return;
-  if(action==='recycle'&&!confirm('Reset this collection’s question history? Used questions can return in custom games too.'))return;
+  if(action==='recycle'&&!confirm('Reset this collection for all rooms using this history? Its questions can appear again.'))return;
   if(action==='switch'&&(state.spec||state.custom||value!==state.board)&&state.started&&!state.finished&&
     !confirm('Switch boards and reset scores?'))return;
   if(action==='clear'&&!confirm('Clear all player names and scores?'))return;
   if(action==='reset'&&(state.started||state.prepared)&&!confirm('Deal a fresh set? This resets scores and retires the current questions.'))return;
   if(action==='finish'&&!confirm('End this round and show the standings?'))return;
-  const turn=['select','reset','start','recycle','configure'].includes(action)?state.boardTurn:state.active?.turn;
+  const turn=['select','reset','start','recycle','configure','clearHistory'].includes(action)?state.boardTurn:state.active?.turn;
   generation++;busy=true;error='';render();
   try{update(await request(phone?path+'/'+action:'/host/'+code,{action,value,turn}));}
   catch(err){error=err.message;}
@@ -1170,6 +1178,13 @@ async function handleGameClick(e){
   const button=e.target.closest('button[data-action]');
   if(!button||button.disabled)return;
   const {action:name,value}=button.dataset;
+  if(host&&name==='clearHistory'){
+    if(!confirm('Reset all built-in question history'+(state.sharedHistory?' across rooms created in this browser':' in this room')+'? Previously dealt questions can return. Saved games and scores stay intact.'))return;
+    await action(name);
+    if(editor){drawStudio();if(error)warnStudio(error)}
+    else if(error)alert(error);
+    return;
+  }
   if(host&&name==='wizard'){beginStudio(value);return}
   if(host&&(name==='build'||toolPage==='mix'&&name!=='close-tools'))return mixAction(name,value);
   if(name==='copy-invite'){

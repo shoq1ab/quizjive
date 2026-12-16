@@ -52,6 +52,7 @@ function startPanel(){
  const list=loadGames();
  return '<h1 tabindex="-1">What are we playing?</h1><p>Make a game, choose a ready-made board or open a saved one.</p>'+
  '<div class="paths">'+control('new','Write my own','','make')+control('bank','Pick from '+state.catalog.length+' topics','','pick')+control('quick','Quick play','','fast')+'</div>'+
+ historyPanel(state)+
  (localStorage.getItem(draftKey)?control('resume','Continue draft','','quiet'):'')+
  '<div class="line shelf"><h2>My games ('+list.length+')</h2>'+control('import','Import game','','quiet')+'</div>'+
  '<p>Saved in this browser. Export to move a game to another device. Files include the answer key.</p>'+
