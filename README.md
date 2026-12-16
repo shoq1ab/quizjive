@@ -1,8 +1,10 @@
 # QuizJive
 
-**[Play QuizJive](https://is.gd/quizjive)** · Live multiplayer trivia in English and Urdu
+**[Play QuizJive](https://is.gd/quizjive)** · Live multiplayer trivia in English and Urdu · [MIT license](LICENSE)
 
 Host a quiz from a laptop or tablet. Players scan a QR code or enter the room code on their phones. A separate projector view shows the questions, answer distribution and leaderboard.
+
+[![QuizJive homepage with the room code field and Host a game button](docs/images/homepage.png)](https://is.gd/quizjive)
 
 ## Play a round
 
@@ -12,6 +14,22 @@ Host a quiz from a laptop or tablet. Players scan a QR code or enter the room co
 4. The next pick rotates among players with the fewest turns, favoring correct answers within that group.
 
 QuizJive includes 340 bilingual questions across 22 categories. The built-in answer key is public in this repository. Hosts can save multiple custom games in their browser. Export a game to move it between devices. Export files include the answers.
+
+## Inside a game
+
+| Write your own questions | Pick a category and point value |
+| --- | --- |
+| [![Question editor with four choices and the correct answer selected](docs/images/builder.png)](docs/images/builder.png) | [![Bilingual game board with four categories and a live leaderboard](docs/images/board.png)](docs/images/board.png) |
+
+<table>
+<tr><th width="25%">Player phone</th><th width="75%">Projector results</th></tr>
+<tr>
+<td><a href="docs/images/vote.png"><img src="docs/images/vote.png" alt="Player voting for Venus on a phone in English and Urdu"></a></td>
+<td><a href="docs/images/results.png"><img src="docs/images/results.png" alt="Projector showing four of six demo players chose Venus and the updated scores"></a></td>
+</tr>
+</table>
+
+Screenshots show a demo room with fictional players. Select an image to see it full size.
 
 ## Run the tests
 
@@ -58,3 +76,7 @@ Rooms expire after 24 hours. Creating a new room removes expired records. Keep l
 | `worker/clues.json`, `worker/urdu.json` | Question bank and translations |
 | `drizzle/` | D1 schema migrations |
 | `scripts/` | Build, tests and deployment checks |
+
+## License
+
+QuizJive is available under the [MIT License](LICENSE). Include the copyright and permission notices when distributing copies or substantial portions of the software.
