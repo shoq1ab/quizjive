@@ -210,7 +210,7 @@ function view(role, ip, adapters, player) {
   const active=a && {id:a.id,turn:a.turn,category:a.category,points:a.points,clue:a.clue,clueUr:a.clueUr,choices:a.choices,choicesUr:a.choicesUr,phase:a.phase,
     voteCount:a.votes.size,eligibleCount:a.eligible.size,deadline:a.deadline,phaseDuration:a.phaseDuration,allAnswered:a.allAnswered,
     ...(revealed ? {correct:a.correct,results:a.counts.map(count=>({count,percent:a.votes.size ? digits.format(count*100/a.votes.size) : '0'})),earned:a.earned} : {})};
-  return {sizes:game.deck?.sizes,total:total(),board:game.board,boardTurn:game.boardTurn,started:game.started,finished:game.finished,done:game.done,active,title,
+  return {theme:data.theme||"paper",sizes:game.deck?.sizes,total:total(),board:game.board,boardTurn:game.boardTurn,started:game.started,finished:game.finished,done:game.done,active,title,
     now:Date.now(),
     categories:categories.map(c=>c.name), playerCount:players.size, chooser:players.get(game.chooser)?.name,
     leaders:game.finished ? game.leaders.map(id=>players.get(id).name) : undefined,
@@ -232,6 +232,11 @@ function select(value) {
   openClue(value);
 }
 function act({action,value,turn}) {
+  if(action==='theme'){
+    if(!themes.some(t=>t.id===value))throw Error('Unknown theme.');
+    data.theme=value;
+    return;
+  }
   const a=game.active;
 
   if(action==='publishGame'){

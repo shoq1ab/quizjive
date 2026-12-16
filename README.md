@@ -15,6 +15,12 @@ Host a quiz from a laptop or tablet. Players scan a QR code or enter the room co
 
 QuizJive includes 340 bilingual questions across 22 categories. The built-in answer key is public in this repository. Hosts can save multiple custom games in their browser. Export a game to move it between devices. Export files include the answers.
 
+## Themes
+
+Choose **Themes** on the homepage or during setup. On smaller phones, tap the multicolor circle. In a live room, open **Settings → Themes**. Preview a look privately, then select **Apply to room** to update the host, projector and phones together. The browser remembers your choice for new rooms.
+
+Choose from Paper Arcade, Aurora Glass, Pixel Rush, Matcha Club, Disco Sunset and Gala Night. The theme belongs to the room and stays separate from saved question sets.
+
 ## Inside a game
 
 | Write your own questions | Pick a category and point value |
@@ -76,6 +82,10 @@ Rooms expire after 24 hours. Creating a new room removes expired records. Keep l
 | `worker/clues.json`, `worker/urdu.json` | Question bank and translations |
 | `drizzle/` | D1 schema migrations |
 | `scripts/` | Build, tests and deployment checks |
+
+## Support QuizJive
+
+[☕ Buy me a coffee](https://buymeacoffee.com/shaxus) to support development. QuizJive stays free to play.
 
 ## License
 

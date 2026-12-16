@@ -91,7 +91,7 @@ function reviewPanel(g){
 function drawStudio(){
  const {step,game:g,id}=editor;
  const hasOwn=g?.topics.some(t=>t.questions);
- app.innerHTML='<div class="walk"><div class="line walk-top"><b><img alt="" width="38" height="38" src="/icon.svg"> QuizJive</b>'+control('exit',state.finished?'Back to scores':'Go to lobby','','quiet')+'</div>'+
+ app.innerHTML='<div class="walk"><div class="line walk-top"><b><img alt="" width="38" height="38" src="/icon.svg"> QuizJive</b><!-- THEMES -->'+control('exit',state.finished?'Back to scores':'Go to lobby','','quiet')+'</div>'+
  '<nav aria-label="Game setup">'+['Choose','Categories','Questions','Review'].map((n,i)=>'<span class="'+(step===i?'here':step>i?'done-step':'')+'" '+(step===i?'aria-current="step"':'')+'><b>'+(i<step?'✓':i+1)+'</b>'+n+'</span>').join('')+'</nav>'+
  '<section class="paper">'+(step===0?startPanel():step===1?topicPanel(g):step===2?questionPanel(g):reviewPanel(g))+
  '<div id="studio-alert" role="status"></div></section>'+

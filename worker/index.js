@@ -36,7 +36,7 @@ export default {async fetch(req,{DB}){
   if(path==='/rooms'){
    const key=secret(),alphabet='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
    const code=Array.from(crypto.getRandomValues(new Uint8Array(8)),x=>alphabet[x%32]).join('');
-   const data={hostKey:key,players:new Map(),tokens:new Map(),histories:new Map(),serial:0};
+   const data={hostKey:key,theme:themes.some(t=>t.id===body.theme)?body.theme:"paper",players:new Map(),tokens:new Map(),histories:new Map(),serial:0};
    run(data,origin,code,'/state',key);
    await DB.batch([DB.prepare('DELETE FROM rooms WHERE expires <= ?').bind(Date.now()),DB.prepare('INSERT INTO rooms VALUES(?,?,0,?)').bind(code,Date.now()+86400000,pack(data))]);
    return reply({key,code});

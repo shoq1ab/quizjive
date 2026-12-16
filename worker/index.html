@@ -969,7 +969,7 @@ function settingsView(s){
     '<div class="tool-actions">'+btn('Show opening screen','intro','','secondary')+
     (!reducedMotion.matches?btn(motionPaused?'Resume animations':'Pause animations','motion','','secondary'):'')+
     (document.fullscreenEnabled?btn(document.fullscreenElement?'Exit full screen':'Full screen','fullscreen','','secondary'):'');
-  return other+(soundtrack?btn('Sound','tool-page','sound','secondary'):'')+'</div>'+(host?
+  return other+(host?'<!-- THEMES -->':'')+(soundtrack?btn('Sound','tool-page','sound','secondary'):'')+'</div>'+(host?
     '<div class="settings-status question-set">'+questionStatus(s)+'</div>':'');
 }
 function restoreFocus(root,previous){
@@ -1112,8 +1112,14 @@ async function request(url,body) {
   return result;
 }
 const statePath=phone?path+'/state':'/state/'+code;
+themePicker.init(async id=>{
+  if(!host||busy||!state)throw Error('Please try again in a moment.');
+  await action('theme',id);
+  if(error||state.theme!==id)throw Error(error||'Please try again.');
+});
 function update(next){
   state=next;
+  themePicker.sync(next.theme);
   if(next.active)editingAvatar=false;
   receivedAt=performance.now();
   if(!host&&!phone&&!openingSeen&&next.started) leaveOpening(false);

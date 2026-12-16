@@ -6,10 +6,14 @@ async function request(path,key,body){
  return res.headers.get('content-type').includes('json')?res.json():res.text();
 }
 assert.match(await request('/'),/Host a game/);
-const {code,key}=await request('/rooms',null,{});
+const {code,key}=await request('/rooms',null,{theme:'pixel'});
 const p='/p/'+code,h='/host/'+code,s='/state/'+code;
 for(const page of [p,h,'/screen/'+code])assert.match(await request(page),/QuizJive/);
 const host=await request(s,key);
+assert.equal(host.theme,'pixel');
+assert.match(await request('/'),/buymeacoffee.com\/shaxus/);
+await request(h,key,{action:'theme',value:'aurora'});
+assert.equal((await request(s)).theme,'aurora');
 assert.equal(host.invite,base+p);
 assert.match(await request('/qr.svg/'+code),/<svg/);
 assert.match(await request('/host-qr.svg/'+code,key),/<svg/);
@@ -18,9 +22,13 @@ const users=await Promise.all(['Cyan','Blue'].map(name=>request(p+'/join',null,{
 const start=await request(h,key,{action:'start',turn:host.boardTurn});
 const q=await request(h,key,{action:'select',value:0,turn:start.boardTurn});
 const turn=q.active.turn;
+await request(h,key,{action:'theme',value:'gold'});
+const guest=await request(p+'/state',users[0].token);
+assert.equal(guest.theme,'gold');
+assert.equal(guest.active.turn,turn);
 await request(h,key,{action:'open',turn});
 await Promise.all(users.map(({token},value)=>request(p+'/vote',token,{turn,value})));
 assert.equal((await request(s)).active.voteCount,2);
 await new Promise(r=>setTimeout(r,8400));
 assert.equal((await request(s)).active.phase,'revealed');
-console.log('PASS homepage, host, projector, QR, two players, voting and reveal');
+console.log('PASS homepage, support link, theme sync during play, host, projector, QR, two players, voting and reveal');

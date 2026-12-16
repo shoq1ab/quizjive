@@ -13,6 +13,13 @@ const {code:c,key:k}=await hit('/rooms','',{}),other=await hit('/rooms','',{});
 const host='/host/'+c,state='/state/'+c,p='/p/'+c;
 for(const url of ['/',host,p,'/screen/'+c,'/soundtrack.js'])assert.doesNotMatch(await hit(url),/\bashar\b/i);
 await hit(host,other.key,{action:'start'},403);
+assert.equal((await hit(state)).theme,'paper');
+await hit(host,other.key,{action:'theme',value:'pixel'},403);
+await hit(host,k,{action:'theme',value:'unknown'},400);
+for(const {id} of JSON.parse(readFileSync('worker/themes.json','utf8'))){
+ assert.equal((await hit(host,k,{action:'theme',value:id})).theme,id);
+ assert.equal((await hit(state)).theme,id);
+}
 await hit('/host-qr.svg/'+c,'',undefined,403);
 for(const path of ['/host-qr.svg/','/qr.svg/'])assert.match(await hit(path+c,k),/<svg/);
 assert.equal((await hit(state)).remoteHostUrl,undefined);
