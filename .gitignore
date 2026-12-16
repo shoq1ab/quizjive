@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.wrangler/
+.openai/
+wrangler.jsonc
+wrangler.toml
+wrangler.json
+.env*
+.dev.vars*
+*.log
+*.sqlite*
+*.db
+*.zip
+.DS_Store
+Thumbs.db

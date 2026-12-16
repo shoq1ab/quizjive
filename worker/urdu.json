@@ -1,0 +1,2382 @@
+{
+  "This pet says “meow.”": [
+    "یہ پالتو جانور میاؤں کرتا ہے۔",
+    "بلی",
+    "کتا",
+    "خرگوش",
+    "طوطا"
+  ],
+  "Which animal barks?": [
+    "کون سا جانور بھونکتا ہے؟",
+    "کتا",
+    "بلی",
+    "بطخ",
+    "گھوڑا"
+  ],
+  "Which animal says “quack”?": [
+    "کون سا جانور قیں قیں کرتا ہے؟",
+    "بطخ",
+    "گائے",
+    "سور",
+    "بکری"
+  ],
+  "Which farm animal says “moo”?": [
+    "کھیت میں پالا جانے والا کون سا جانور رانبھتا ہے؟",
+    "گائے",
+    "بھیڑ",
+    "گھوڑا",
+    "مرغی"
+  ],
+  "This big animal has a trunk.": [
+    "اس بڑے جانور کی سونڈ ہوتی ہے۔",
+    "ہاتھی",
+    "زرافہ",
+    "دریائی گھوڑا",
+    "زیبرا"
+  ],
+  "What animal makes honey?": [
+    "کون سا جانور شہد بناتا ہے؟",
+    "شہد کی مکھی",
+    "تتلی",
+    "لیڈی بگ",
+    "ٹڈی"
+  ],
+  "What animal has black and white stripes?": [
+    "کس جانور کے جسم پر کالی اور سفید دھاریاں ہوتی ہیں؟",
+    "زیبرا",
+    "زرافہ",
+    "اونٹ",
+    "دریائی گھوڑا"
+  ],
+  "Which animal carries its baby in a pouch?": [
+    "کون سا جانور اپنے بچے کو تھیلی میں رکھتا ہے؟",
+    "کینگرو",
+    "باگھ",
+    "اودبلاؤ",
+    "پانڈا"
+  ],
+  "A baby frog that swims with a tail is called this.": [
+    "مینڈک کے دُم والے بچے کو کیا کہتے ہیں جو پانی میں تیرتا ہے؟",
+    "ٹیڈ پول",
+    "ہنس کا بچہ",
+    "بطخ کا بچہ",
+    "سنڈی"
+  ],
+  "What do we call a baby sheep?": [
+    "بھیڑ کے بچے کو کیا کہتے ہیں؟",
+    "میمنا",
+    "بچھڑا",
+    "گھوڑے کا بچہ",
+    "بکری کا بچہ"
+  ],
+  "Which bird cannot fly but is a great swimmer?": [
+    "کون سا پرندہ اُڑ نہیں سکتا لیکن اچھا تیرتا ہے؟",
+    "پینگوئن",
+    "عقاب",
+    "چڑیا",
+    "طوطا"
+  ],
+  "What does a butterfly caterpillar turn into after it leaves its chrysalis?": [
+    "تتلی کی سنڈی اپنے خول سے نکل کر کیا بنتی ہے؟",
+    "تتلی",
+    "مکھی",
+    "ٹڈی",
+    "ڈریگن فلائی"
+  ],
+  "This is the fastest land animal.": [
+    "یہ زمین پر سب سے تیز دوڑنے والا جانور ہے۔",
+    "چیتا",
+    "شیر",
+    "شترمرغ",
+    "کینگرو"
+  ],
+  "Which of these animals grazes on grass?": [
+    "ان میں سے کون سا جانور گھاس چرتا ہے؟",
+    "زیبرا",
+    "شیر",
+    "عقاب",
+    "مگرمچھ"
+  ],
+  "What is a group of lions called?": [
+    "انگریزی میں شیروں کے گروہ کو کیا کہتے ہیں؟",
+    "پرائیڈ",
+    "ہرڈ",
+    "پاڈ",
+    "فلاک"
+  ],
+  "Which mammal lays eggs and has a duck-like bill?": [
+    "کون سا ممالیہ انڈے دیتا ہے اور اس کی چونچ بطخ جیسی ہوتی ہے؟",
+    "پلیٹی پس",
+    "بیور",
+    "اودبلاؤ",
+    "کیپی بارا"
+  ],
+  "You blow these out on a birthday cake.": [
+    "سالگرہ کے کیک پر لگی یہ چیزیں پھونک مار کر بجھائی جاتی ہیں۔",
+    "موم بتیاں",
+    "پارٹی کی ٹوپیاں",
+    "رنگین کاغذ کے ٹکڑے",
+    "تحفے کے بَو"
+  ],
+  "What do you wrap around a gift and tie in a bow?": [
+    "تحفے کے گرد لپیٹ کر کس چیز کی گرہ بناتے ہیں؟",
+    "ربن",
+    "چمچ",
+    "پلیٹ",
+    "موم بتی"
+  ],
+  "What do you put on your head at a party, often shaped like a cone?": [
+    "پارٹی میں سر پر کیا پہنتے ہیں جو اکثر مخروطی شکل کا ہوتا ہے؟",
+    "پارٹی کی ٹوپی",
+    "پارٹی کی پلیٹ",
+    "تحفے کا تھیلا",
+    "غبارہ"
+  ],
+  "What do people usually sing just before the birthday candles are blown out?": [
+    "سالگرہ کی موم بتیاں بجھانے سے پہلے عام طور پر کون سا گانا گاتے ہیں؟",
+    "ہیپی برتھ ڈے",
+    "جِنگل بیلز",
+    "ننھا تارا",
+    "اپنی کشتی چلاؤ"
+  ],
+  "This sweet, frozen treat often comes in a cone.": [
+    "یہ میٹھی، جمی ہوئی چیز اکثر کون میں ملتی ہے۔",
+    "آئس کریم",
+    "پاپ کارن",
+    "پریٹزل",
+    "ہاٹ چاکلیٹ"
+  ],
+  "What do you call paper cut into tiny pieces and tossed at parties?": [
+    "پارٹی میں اُڑائے جانے والے کاغذ کے ننھے ٹکڑوں کو کیا کہتے ہیں؟",
+    "کنفیٹی",
+    "چاک",
+    "چمکیلی جھالر",
+    "دھاگا"
+  ],
+  "What topping is spread over many birthday cakes?": [
+    "سالگرہ کے بہت سے کیکوں پر کون سی میٹھی تہہ لگائی جاتی ہے؟",
+    "فراسٹنگ",
+    "کیچپ",
+    "سرسوں کی چٹنی",
+    "گریوی"
+  ],
+  "What do you call a decorated container filled with treats that players try to break open?": [
+    "مٹھائیوں سے بھرے سجے ہوئے ڈبے کو کیا کہتے ہیں جسے کھیل میں توڑتے ہیں؟",
+    "پینیاٹا",
+    "نیپکن",
+    "لالٹین",
+    "میز پوش"
+  ],
+  "This game asks you to freeze when the music stops.": [
+    "کس کھیل میں موسیقی بند ہوتے ہی سب کو اپنی جگہ رک جانا ہوتا ہے؟",
+    "فریز ڈانس",
+    "چھپن چھپائی",
+    "سائمن کہتا ہے",
+    "بطخ، بطخ، ہنس"
+  ],
+  "What number comes next when you count 5, 10, 15, 20?": [
+    "۵، ۱۰، ۱۵، ۲۰ کے بعد کون سا عدد آتا ہے؟",
+    "۲۵",
+    "۲۱",
+    "۲۲",
+    "۳۰"
+  ],
+  "If six red balloons and four blue balloons are tied together, how many are there?": [
+    "چھ سرخ اور چار نیلے غبارے ملا کر کتنے غبارے ہوتے ہیں؟",
+    "۱۰",
+    "۸",
+    "۹",
+    "۱۲"
+  ],
+  "How many sides does a triangle-shaped party hat decoration have?": [
+    "پارٹی کی ٹوپی پر بنے مثلث کے کتنے ضلع ہوتے ہیں؟",
+    "۳",
+    "۲",
+    "۴",
+    "۵"
+  ],
+  "Five guests each get two balloons. How many balloons do you need?": [
+    "پانچ مہمانوں میں سے ہر ایک کو دو غبارے دیں تو کتنے غبارے چاہییں؟",
+    "۱۰",
+    "۷",
+    "۱۲",
+    "۱۵"
+  ],
+  "There are four kids. Each has one cupcake. How many more cupcakes are needed for each kid to have two?": [
+    "چار بچے ہیں۔ ہر بچے کے پاس ایک کپ کیک ہے۔ ہر بچے کے پاس دو ہوں، اس کے لیے کتنے اور کپ کیک چاہییں؟",
+    "۴",
+    "۲",
+    "۵",
+    "۶"
+  ],
+  "A party starts at 2:00 and ends at 4:00. How many hours does it last?": [
+    "پارٹی دو بجے شروع ہو کر چار بجے ختم ہوتی ہے۔ یہ کتنے گھنٹے چلتی ہے؟",
+    "۲",
+    "۱",
+    "۳",
+    "۴"
+  ],
+  "You have ten party hats. You give away four, then give away two more. How many are left?": [
+    "آپ کے پاس دس پارٹی ٹوپیاں ہیں۔ پہلے چار اور پھر دو ٹوپیاں دے دیتے ہیں۔ کتنی بچیں؟",
+    "۴",
+    "۲",
+    "۶",
+    "۸"
+  ],
+  "This girl loses a glass slipper at a ball.": [
+    "رقص کی محفل میں اس لڑکی کی شیشے کی جوتی گم ہو جاتی ہے۔",
+    "سنڈریلا",
+    "سنو وائٹ",
+    "ریپنزل",
+    "سلیپنگ بیوٹی"
+  ],
+  "Who climbed a beanstalk and met a giant?": [
+    "لوبیے کی بیل پر چڑھ کر دیو سے کون ملا؟",
+    "جیک",
+    "پیٹر پین",
+    "ہمپٹی ڈمپٹی",
+    "جنجربریڈ مین"
+  ],
+  "Which princess is famous for having very long hair in a tower?": [
+    "مینار میں رہنے والی کون سی شہزادی اپنے بہت لمبے بالوں کے لیے مشہور ہے؟",
+    "ریپنزل",
+    "سنڈریلا",
+    "سنو وائٹ",
+    "بیل"
+  ],
+  "What did Snow White bite before falling into a deep sleep?": [
+    "گہری نیند میں جانے سے پہلے سنو وائٹ نے کس پھل کا نوالہ لیا؟",
+    "سیب",
+    "ناشپاتی",
+    "آڑو",
+    "آلو بخارا"
+  ],
+  "This little girl visits Grandma and meets a wolf.": [
+    "یہ ننھی لڑکی نانی سے ملنے جاتی ہے اور اسے ایک بھیڑیا ملتا ہے۔",
+    "لال ٹوپی والی لڑکی",
+    "گولڈی لاکس",
+    "ننھی بو پیپ",
+    "ایلس"
+  ],
+  "What kind of house do Hansel and Gretel find in the woods?": [
+    "ہینسل اور گریٹل کو جنگل میں کیسا گھر ملتا ہے؟",
+    "مٹھائی سے بنا گھر",
+    "برف سے بنا گھر",
+    "پتوں سے بنا گھر",
+    "شیشے سے بنا گھر"
+  ],
+  "Which fairy-tale character pricks her finger on a spindle?": [
+    "پریوں کی کہانی میں چرخی کی تکلی کس کے ہاتھ میں چبھتی ہے؟",
+    "سلیپنگ بیوٹی",
+    "لال ٹوپی والی لڑکی",
+    "گولڈی لاکس",
+    "ننھی جل پری"
+  ],
+  "Who blows down the straw and stick houses in The Three Little Pigs?": [
+    "تین ننھے سوروں کی کہانی میں پھونک مار کر تنکوں اور لکڑی کا گھر کون گراتا ہے؟",
+    "بھیڑیا",
+    "لومڑی",
+    "ریچھ",
+    "کتا"
+  ],
+  "Goldilocks tastes three bowls of this food.": [
+    "گولڈی لاکس کس چیز کے تین پیالے چکھتی ہے؟",
+    "دلیہ",
+    "سوپ",
+    "پڈنگ",
+    "دہی"
+  ],
+  "What did the ugly duckling grow up to be?": [
+    "بدصورت بطخ کا بچہ بڑا ہو کر کیا بنتا ہے؟",
+    "ہنس",
+    "قاز",
+    "مور",
+    "عقاب"
+  ],
+  "In the story, which puppet’s nose grows when he tells a lie?": [
+    "کہانی کی کس کٹھ پتلی کی ناک جھوٹ بولنے پر لمبی ہو جاتی ہے؟",
+    "پنوکیو",
+    "پیٹر پین",
+    "ہمپٹی ڈمپٹی",
+    "جنجربریڈ مین"
+  ],
+  "What does the Gingerbread Man try to cross near the end of the story?": [
+    "کہانی کے آخر میں جنجربریڈ مین کیا پار کرنا چاہتا ہے؟",
+    "دریا",
+    "پہاڑ",
+    "جنگل",
+    "صحرا"
+  ],
+  "The third little pig builds a house out of these.": [
+    "تیسرا ننھا سور اپنا گھر کس چیز سے بناتا ہے؟",
+    "اینٹیں",
+    "تنکے",
+    "لکڑیاں",
+    "کاغذ"
+  ],
+  "Which of the three bears had the chair that Goldilocks broke?": [
+    "گولڈی لاکس نے تین ریچھوں میں سے کس کی کرسی توڑی؟",
+    "ننھے ریچھ کی",
+    "امی ریچھ کی",
+    "ابو ریچھ کی",
+    "دادا ریچھ کی"
+  ],
+  "Which animal wins the race in The Tortoise and the Hare?": [
+    "کچھوے اور خرگوش کی کہانی میں دوڑ کون جیتتا ہے؟",
+    "کچھوا",
+    "خرگوش",
+    "لومڑی",
+    "گلہری"
+  ],
+  "In The Princess and the Pea, what is hidden beneath the mattresses?": [
+    "شہزادی اور مٹر کی کہانی میں گدوں کے نیچے کیا چھپا ہوتا ہے؟",
+    "مٹر کا دانہ",
+    "لوبیے کا دانہ",
+    "کانچ کی گولی",
+    "بٹن"
+  ],
+  "This bright star warms Earth in the daytime.": [
+    "یہ چمکتا ہوا ستارہ دن کے وقت زمین کو گرم کرتا ہے۔",
+    "سورج",
+    "چاند",
+    "مریخ",
+    "زحل"
+  ],
+  "Which planet do we live on?": [
+    "ہم کس سیارے پر رہتے ہیں؟",
+    "زمین",
+    "مریخ",
+    "زہرہ",
+    "مشتری"
+  ],
+  "What goes around Earth and shines by reflecting sunlight?": [
+    "کون سی چیز زمین کے گرد گھومتی ہے اور سورج کی روشنی سے چمکتی ہے؟",
+    "چاند",
+    "مریخ",
+    "قوسِ قزح",
+    "بادل"
+  ],
+  "What do we call water that falls from clouds as drops?": [
+    "بادلوں سے بوندوں کی شکل میں گرنے والے پانی کو کیا کہتے ہیں؟",
+    "بارش",
+    "دھند",
+    "پالا",
+    "بھاپ"
+  ],
+  "This is what water turns into when it freezes.": [
+    "پانی جم کر کیا بنتا ہے؟",
+    "برف",
+    "بھاپ",
+    "دھند",
+    "ریت"
+  ],
+  "Which planet is nicknamed the Red Planet?": [
+    "کس سیارے کو سرخ سیارہ کہتے ہیں؟",
+    "مریخ",
+    "زمین",
+    "نیپچون",
+    "زحل"
+  ],
+  "Which body part pumps blood around your body?": [
+    "جسم میں خون کون سا عضو پمپ کرتا ہے؟",
+    "دل",
+    "دماغ",
+    "معدہ",
+    "پھیپھڑا"
+  ],
+  "Which sense do you use to tell if something is sweet?": [
+    "کس حس سے پتہ چلتا ہے کہ کوئی چیز میٹھی ہے؟",
+    "ذائقہ",
+    "سونگھنے کی حس",
+    "چھونے کی حس",
+    "سننے کی حس"
+  ],
+  "This planet is famous for its wide, icy rings.": [
+    "کون سا سیارہ اپنے چوڑے، برفیلے حلقوں کی وجہ سے مشہور ہے؟",
+    "زحل",
+    "مریخ",
+    "عطارد",
+    "زہرہ"
+  ],
+  "A puddle dries as its water goes into the air. What is this called?": [
+    "جب پانی ہوا میں بخارات بن کر چلا جاتا ہے اور گڑھا سوکھ جاتا ہے تو اسے کیا کہتے ہیں؟",
+    "بخارات بننا",
+    "جمنا",
+    "پگھلنا",
+    "بخارات کا پانی بننا"
+  ],
+  "What force pulls a dropped ball toward Earth?": [
+    "کون سی قوت چھوڑی ہوئی گیند کو زمین کی طرف کھینچتی ہے؟",
+    "کششِ ثقل",
+    "رگڑ",
+    "بجلی",
+    "روشنی"
+  ],
+  "What instrument helps you see very small things up close?": [
+    "کون سا آلہ بہت چھوٹی چیزیں بڑی کر کے دکھاتا ہے؟",
+    "خوردبین",
+    "دوربین",
+    "تھرمامیٹر",
+    "قطب نما"
+  ],
+  "This is the largest planet in our solar system.": [
+    "نظامِ شمسی کا سب سے بڑا سیارہ کون سا ہے؟",
+    "مشتری",
+    "زمین",
+    "نیپچون",
+    "زحل"
+  ],
+  "Which planet is closest to the Sun?": [
+    "کون سا سیارہ سورج کے سب سے قریب ہے؟",
+    "عطارد",
+    "زہرہ",
+    "مریخ",
+    "زمین"
+  ],
+  "How many planets orbit the Sun in our solar system?": [
+    "ہمارے نظامِ شمسی میں کتنے سیارے سورج کے گرد گھومتے ہیں؟",
+    "۸",
+    "۷",
+    "۹",
+    "۱۰"
+  ],
+  "Which object would a magnet usually pick up?": [
+    "مقناطیس عام طور پر ان میں سے کس چیز کو کھینچ لے گا؟",
+    "اسٹیل کی پیپر کلپ",
+    "لکڑی کا چمچ",
+    "ربڑ بینڈ",
+    "پلاسٹک کا کپ"
+  ],
+  "How many legs does a spider have?": [
+    "مکڑی کی کتنی ٹانگیں ہوتی ہیں؟",
+    "۸",
+    "۴",
+    "۶",
+    "۱۰"
+  ],
+  "How many minutes are in an hour?": [
+    "ایک گھنٹے میں کتنے منٹ ہوتے ہیں؟",
+    "۶۰",
+    "۳۰",
+    "۴۵",
+    "۱۰۰"
+  ],
+  "How many legs does an adult insect have?": [
+    "بالغ حشرے کی کتنی ٹانگیں ہوتی ہیں؟",
+    "۶",
+    "۴",
+    "۸",
+    "۱۰"
+  ],
+  "In this animated film, a clownfish dad named Marlin crosses the ocean to rescue his son from a dentist’s fish tank.": [
+    "کس اینی میٹڈ فلم میں مارلن نام کا کلاؤن فش باپ اپنے بیٹے کو دانتوں کے ڈاکٹر کے مچھلی گھر سے بچانے کے لیے سمندر پار کرتا ہے؟",
+    "فائنڈنگ نیمو",
+    "فائنڈنگ ڈوری",
+    "شارک ٹیل",
+    "دی لٹل مرمیڈ"
+  ],
+  "Which animated film stars a snowman named Olaf?": [
+    "اولاف نام کا برف کا پتلا کس اینی میٹڈ فلم میں ہے؟",
+    "فروزن",
+    "موانا",
+    "ٹینگلڈ",
+    "اینکانٹو"
+  ],
+  "Which Pixar character is a cowboy toy?": [
+    "پکسار کا کون سا کردار کاؤ بوائے کا کھلونا ہے؟",
+    "ووڈی",
+    "بز",
+    "ریکس",
+    "ہیم"
+  ],
+  "What kind of animal is the title character in Kung Fu Panda?": [
+    "کنگ فو پانڈا کا مرکزی کردار کس قسم کا جانور ہے؟",
+    "دیوہیکل پانڈا",
+    "سرخ پانڈا",
+    "باگھ",
+    "سارس"
+  ],
+  "In The Office, this regional manager runs Dunder Mifflin’s Scranton branch for most of the series.": [
+    "دی آفس میں ڈنڈر مفلن کی اسکرینٹن شاخ کا علاقائی مینیجر زیادہ تر کون ہوتا ہے؟",
+    "مائیکل اسکاٹ",
+    "ڈوائٹ شروٹ",
+    "جم ہالپرٹ",
+    "ڈیرل فلبن"
+  ],
+  "What is the name of the coffee shop in Friends?": [
+    "فرینڈز میں کافی شاپ کا کیا نام ہے؟",
+    "سینٹرل پرک",
+    "لیوکس ڈائنر",
+    "منکس کیفے",
+    "دی پیچ پِٹ"
+  ],
+  "Which series features a baking competition under a white tent in Britain?": [
+    "برطانیہ میں سفید خیمے کے اندر بیکنگ کا مقابلہ کس ٹی وی سیریز میں ہوتا ہے؟",
+    "دی گریٹ برٹش بیک آف",
+    "ماسٹر شیف",
+    "نیلڈ اِٹ!",
+    "ٹاپ شیف"
+  ],
+  "What is the name of the fictional Indiana town in Stranger Things?": [
+    "اسٹرینجر تھنگز میں انڈیانا کے خیالی قصبے کا کیا نام ہے؟",
+    "ہاکنز",
+    "ریورڈیل",
+    "سنی ڈیل",
+    "اسٹارز ہولو"
+  ],
+  "In Black Panther, this fictional country is home to T’Challa.": [
+    "بلیک پینتھر میں ٹی چالا کا تعلق کس خیالی ملک سے ہے؟",
+    "وکانڈا",
+    "جینویا",
+    "لیٹویریا",
+    "سوکوویا"
+  ],
+  "In The Lord of the Rings films, what is the name of Frodo’s wizard friend in grey?": [
+    "لارڈ آف دی رنگز کی فلموں میں فروڈو کے سرمئی لباس والے جادوگر دوست کا نام کیا ہے؟",
+    "گینڈالف",
+    "ایلرونڈ",
+    "اراگورن",
+    "بورومیر"
+  ],
+  "What alias does Walter White use in Breaking Bad?": [
+    "بریکنگ بیڈ میں والٹر وائٹ کون سا فرضی نام استعمال کرتا ہے؟",
+    "ہائزن برگ",
+    "سول گُڈمین",
+    "گس فرنگ",
+    "کیپن کُک"
+  ],
+  "Which film features the fictional African nation of Zamunda?": [
+    "زمونڈا نام کا خیالی افریقی ملک کس فلم میں ہے؟",
+    "کمنگ ٹو امریکا",
+    "دی لائن کنگ",
+    "بلیک پینتھر",
+    "ڈسٹرکٹ ۹"
+  ],
+  "This 2019 film directed by Bong Joon Ho won the Academy Award for Best Picture.": [
+    "بونگ جون ہو کی ہدایت کاری میں بننے والی ۲۰۱۹ کی کس فلم نے بہترین فلم کا آسکر جیتا؟",
+    "پیراسائٹ",
+    "میناری",
+    "روما",
+    "برننگ"
+  ],
+  "Which director made Inception and Interstellar?": [
+    "انسپشن اور انٹرسٹیلر کے ہدایت کار کون ہیں؟",
+    "کرسٹوفر نولن",
+    "ڈینی ویلنیو",
+    "جیمز کیمرون",
+    "ڈیوڈ فنچر"
+  ],
+  "Which studio made the animated film Spirited Away?": [
+    "اینی میٹڈ فلم اسپیریٹڈ اوے کس اسٹوڈیو نے بنائی؟",
+    "اسٹوڈیو گھبلی",
+    "پکسار",
+    "ڈریم ورکس",
+    "لائیکا"
+  ],
+  "Who directed Get Out and Us?": [
+    "گیٹ آؤٹ اور اَس کے ہدایت کار کون ہیں؟",
+    "جارڈن پیل",
+    "رائن کوگلر",
+    "ایوا ڈووَرنَے",
+    "اسپائک لی"
+  ],
+  "This block-building game features Creepers and a world called the Nether.": [
+    "بلاکس سے چیزیں بنانے والے کس گیم میں کریپرز اور نیدر نام کی دنیا ہیں؟",
+    "مائن کرافٹ",
+    "روبلوکس",
+    "ٹیراریا",
+    "اسٹارڈیو ویلی"
+  ],
+  "What Nintendo character wears a red cap with an M?": [
+    "نینٹینڈو کا کون سا کردار انگریزی حرف ایم والی سرخ ٹوپی پہنتا ہے؟",
+    "ماریو",
+    "لوئیجی",
+    "لنک",
+    "کربی"
+  ],
+  "Which video game series features Pikachu?": [
+    "پکاچو کس ویڈیو گیم سیریز میں ہے؟",
+    "پوکیمون",
+    "اینیمل کراسنگ",
+    "اسپلاٹون",
+    "سونک دی ہیج ہاگ"
+  ],
+  "Which game has players stack falling blocks and clear full rows?": [
+    "کس گیم میں گرتے ہوئے بلاکس کو جما کر پوری قطاریں ختم کی جاتی ہیں؟",
+    "ٹیٹرس",
+    "سوڈوکو",
+    "مائن سویپر",
+    "سولیٹیئر"
+  ],
+  "In Mario Kart, this spiny item typically chases down the racer in first place.": [
+    "ماریو کارٹ میں کون سی کانٹے دار چیز عموماً پہلے نمبر کی گاڑی کا پیچھا کرتی ہے؟",
+    "نیلا کانٹے دار خول",
+    "سبز خول",
+    "کیلے کا چھلکا",
+    "باب اومب"
+  ],
+  "What does a QR code usually look like?": [
+    "کیو آر کوڈ عموماً کیسا دکھائی دیتا ہے؟",
+    "چھوٹے سیاہ اور سفید خانوں کا مربع",
+    "سرخ نقطوں کی لکیر",
+    "تیروں کا دائرہ",
+    "حروف کی پٹی"
+  ],
+  "When a padlock is shown beside a browser’s web address, what does it usually indicate?": [
+    "براؤزر میں ویب پتے کے پاس تالے کا نشان عموماً کیا بتاتا ہے؟",
+    "ویب سائٹ سے رابطہ خفیہ کاری سے محفوظ ہے",
+    "پاس ورڈ محفوظ ہے",
+    "صفحہ آف لائن ہے",
+    "صفحہ بک مارک کیا گیا ہے"
+  ],
+  "Which company first released the PlayStation?": [
+    "سب سے پہلے پلے اسٹیشن کس کمپنی نے جاری کیا؟",
+    "سونی",
+    "نینٹینڈو",
+    "سیگا",
+    "مائیکروسافٹ"
+  ],
+  "On a standard US Windows keyboard, this shortcut typically pastes copied text.": [
+    "عام امریکی ونڈوز کی بورڈ پر کاپی شدہ متن پیسٹ کرنے کا شارٹ کٹ کیا ہے؟",
+    "Ctrl+V",
+    "Ctrl+C",
+    "Ctrl+X",
+    "Ctrl+Z"
+  ],
+  "What does the “P” in PDF stand for?": [
+    "پی ڈی ایف میں پی کس انگریزی لفظ کا مخفف ہے؟",
+    "پورٹیبل",
+    "پرنٹڈ",
+    "پکسل",
+    "پرسنل"
+  ],
+  "In computing, what does RAM stand for?": [
+    "کمپیوٹر میں ریم کس انگریزی اصطلاح کا مخفف ہے؟",
+    "رینڈم ایکسس میموری",
+    "ریڈ ایکسس موڈ",
+    "ریپڈ ایکشن ماڈیول",
+    "ریموٹ ایپ مینیجر"
+  ],
+  "What wireless technology is named after a historical Danish king?": [
+    "کون سی وائرلیس ٹیکنالوجی کا نام ڈنمارک کے ایک تاریخی بادشاہ پر رکھا گیا؟",
+    "بلوٹوتھ",
+    "وائی فائی",
+    "این ایف سی",
+    "انفراریڈ"
+  ],
+  "A web address is often called a URL. What does URL stand for?": [
+    "ویب پتے کو یو آر ایل بھی کہتے ہیں۔ یو آر ایل کس انگریزی اصطلاح کا مخفف ہے؟",
+    "یونی فارم ریسورس لوکیٹر",
+    "یونیورسل روٹنگ لنک",
+    "یونیفائیڈ ریسورس لسٹ",
+    "یوزر ریکویسٹ لوکیشن"
+  ],
+  "What is the name for a Tetris piece made of four connected squares?": [
+    "ٹیٹرس میں چار جڑے ہوئے مربعوں سے بنے ٹکڑے کو کیا کہتے ہیں؟",
+    "ٹیٹرومینو",
+    "پینٹومینو",
+    "ڈومینو",
+    "ہیکسومینو"
+  ],
+  "Which 1980 arcade game has four ghosts named Blinky, Pinky, Inky, and Clyde?": [
+    "۱۹۸۰ کے کس آرکیڈ گیم میں بلنکی، پنکی، انکی اور کلائیڈ نام کے بھوت ہیں؟",
+    "پیک مین",
+    "ڈونکی کانگ",
+    "گالاگا",
+    "فراگر"
+  ],
+  "In the web address prefix HTTPS, what does the final S stand for?": [
+    "ویب پتے کے شروع میں ایچ ٹی ٹی پی ایس کے آخری حرف ایس سے کون سا انگریزی لفظ مراد ہے؟",
+    "سیکیور",
+    "اسٹینڈرڈ",
+    "سرور",
+    "اسٹریم"
+  ],
+  "This fruit is the main ingredient in guacamole.": [
+    "گواکامولے کا بنیادی پھل کون سا ہے؟",
+    "ایواکاڈو",
+    "کھیرا",
+    "ٹوماٹیو",
+    "ہری شملہ مرچ"
+  ],
+  "What fruit is traditionally squeezed to make lemonade?": [
+    "لیمونیڈ بنانے کے لیے روایتی طور پر کون سا پھل نچوڑا جاتا ہے؟",
+    "زرد لیموں",
+    "ہرا لیموں",
+    "سنگترہ",
+    "گریپ فروٹ"
+  ],
+  "Which fruit is dried to make a prune?": [
+    "پرون بنانے کے لیے کون سا پھل خشک کیا جاتا ہے؟",
+    "آلو بخارا",
+    "خوبانی",
+    "آڑو",
+    "چیری"
+  ],
+  "Which beans are roasted and ground to make chocolate?": [
+    "چاکلیٹ بنانے کے لیے کون سے دانے بھون کر پیسے جاتے ہیں؟",
+    "کاکاؤ کے دانے",
+    "کافی کے دانے",
+    "ونیلا کے دانے",
+    "سویا بین"
+  ],
+  "Traditional hummus is typically made with this legume.": [
+    "روایتی حمص عموماً کس چیز سے بنتا ہے؟",
+    "چنے",
+    "دال مسور",
+    "سیاہ لوبیا",
+    "مٹر کی دال"
+  ],
+  "What main ingredient gives traditional green pesto most of its color?": [
+    "روایتی سبز پیسٹو کو زیادہ تر رنگ کس چیز سے ملتا ہے؟",
+    "بیسل کے پتے",
+    "پارسلے",
+    "پودینہ",
+    "پالک"
+  ],
+  "Burrata originated in which country?": [
+    "بُراتا پنیر کی ابتدا کس ملک میں ہوئی؟",
+    "اٹلی",
+    "فرانس",
+    "اسپین",
+    "یونان"
+  ],
+  "Which Japanese soup uses fermented soybean paste for its namesake ingredient?": [
+    "کس جاپانی سوپ کا نام سویا بین کے خمیر شدہ پیسٹ پر رکھا گیا ہے؟",
+    "میسو سوپ",
+    "ٹام یم",
+    "فو",
+    "بورشٹ"
+  ],
+  "This Korean dish is often made with fermented napa cabbage and chili.": [
+    "گوبھی اور مرچ کو خمیر دے کر عموماً کون سی کوریائی خوراک بنائی جاتی ہے؟",
+    "کمچی",
+    "میسو سوپ",
+    "پاڈ تھائی",
+    "فو"
+  ],
+  "What is the main ingredient in falafel made in the common chickpea style?": [
+    "چنے والے عام فلافل کا بنیادی جزو کیا ہے؟",
+    "چنے",
+    "سیاہ لوبیا",
+    "سبز دال",
+    "مٹر کی دال"
+  ],
+  "What is the thin pastry used in many versions of baklava?": [
+    "بقلاوے کی کئی قسموں میں کون سا باریک پیسٹری آٹا استعمال ہوتا ہے؟",
+    "فیلو",
+    "شارٹ کرسٹ",
+    "شو پیسٹری",
+    "پف پیسٹری"
+  ],
+  "What spice comes from the dried stigmas of a crocus?": [
+    "کروکس کے پھول کے خشک ریشوں سے کون سا مسالا حاصل ہوتا ہے؟",
+    "زعفران",
+    "ہلدی",
+    "الائچی",
+    "زیرہ"
+  ],
+  "This Spanish rice dish takes its name from the pan it’s cooked in.": [
+    "اس ہسپانوی چاول کی ڈش کا نام اس برتن سے آیا ہے جس میں اسے پکاتے ہیں۔",
+    "پائیئیا",
+    "رِزوٹو",
+    "جمبلایا",
+    "پلاؤ"
+  ],
+  "What Japanese term describes the savory taste commonly associated with glutamate?": [
+    "گلوٹامیٹ سے جڑے گہرے لذیذ ذائقے کو جاپانی میں کیا کہتے ہیں؟",
+    "اومامی",
+    "ماچا",
+    "میسو",
+    "تماری"
+  ],
+  "What is the name of the Indian technique of briefly frying spices in hot oil or ghee to release their flavor?": [
+    "مسالوں کی خوشبو نکالنے کے لیے انہیں گرم تیل یا گھی میں ذرا سا تلنے کی بھارتی ترکیب کو کیا کہتے ہیں؟",
+    "تڑکا لگانا",
+    "ہلکی آنچ پر شوربے میں پکانا",
+    "ہلکے گرم پانی میں پکانا",
+    "چند لمحے اُبالنا"
+  ],
+  "What French term means vegetables cut into thin matchsticks?": [
+    "سبزیوں کو ماچس کی تیلی جیسی باریک لمبی شکل میں کاٹنے کو فرانسیسی میں کیا کہتے ہیں؟",
+    "جولیئن",
+    "برونواز",
+    "شیفوناد",
+    "کونکاسے"
+  ],
+  "This city is home to the Eiffel Tower.": [
+    "ایفل ٹاور کس شہر میں ہے؟",
+    "پیرس",
+    "روم",
+    "برلن",
+    "میڈرڈ"
+  ],
+  "Which city is home to the Colosseum?": [
+    "کولوسیم کس شہر میں ہے؟",
+    "روم",
+    "ایتھنز",
+    "میڈرڈ",
+    "لزبن"
+  ],
+  "Which country is shaped like a boot extending into the Mediterranean?": [
+    "بحیرۂ روم میں جوتے جیسی شکل بناتا ہوا ملک کون سا ہے؟",
+    "اٹلی",
+    "پرتگال",
+    "یونان",
+    "اسپین"
+  ],
+  "In what country would you find the Great Pyramid of Giza?": [
+    "جیزہ کا سب سے بڑا اہرام کس ملک میں ہے؟",
+    "مصر",
+    "اردن",
+    "مراکش",
+    "ترکی"
+  ],
+  "In the common seven-continent model, this is the only continent that shares its name with a country.": [
+    "سات براعظموں کے عام ماڈل میں وہ کون سا براعظم ہے جس کا نام ایک ملک کا بھی ہے؟",
+    "آسٹریلیا",
+    "ایشیا",
+    "افریقہ",
+    "یورپ"
+  ],
+  "Which country is home to the Taj Mahal?": [
+    "تاج محل کس ملک میں ہے؟",
+    "بھارت",
+    "پاکستان",
+    "نیپال",
+    "بنگلہ دیش"
+  ],
+  "What is the largest ocean on Earth?": [
+    "زمین کا سب سے بڑا سمندر کون سا ہے؟",
+    "بحرالکاہل",
+    "بحرِ اوقیانوس",
+    "بحرِ ہند",
+    "بحرِ منجمد شمالی"
+  ],
+  "What is the capital of Japan?": [
+    "جاپان کا دارالحکومت کیا ہے؟",
+    "ٹوکیو",
+    "کیوٹو",
+    "اوساکا",
+    "ساپورو"
+  ],
+  "This strait links the Atlantic Ocean to the Mediterranean Sea, between Spain and Morocco.": [
+    "اسپین اور مراکش کے بیچ کون سی آبنائے بحرِ اوقیانوس کو بحیرۂ روم سے ملاتی ہے؟",
+    "آبنائے جبل الطارق",
+    "آبنائے ہرمز",
+    "آبنائے بیرنگ",
+    "آبنائے انگلستان"
+  ],
+  "Which European river flows through Vienna and Budapest?": [
+    "یورپ کا کون سا دریا ویانا اور بڈاپسٹ سے گزرتا ہے؟",
+    "ڈینیوب",
+    "رائن",
+    "سین",
+    "ٹیمز"
+  ],
+  "Which African country has a Mediterranean coastline and the city of Alexandria?": [
+    "بحیرۂ روم کے ساحل پر اسکندریہ کس افریقی ملک میں ہے؟",
+    "مصر",
+    "کینیا",
+    "ایتھوپیا",
+    "سینیگال"
+  ],
+  "Which country is home to the archaeological site of Machu Picchu?": [
+    "ماچو پیچو کے آثارِ قدیمہ کس ملک میں ہیں؟",
+    "پیرو",
+    "بولیویا",
+    "ایکواڈور",
+    "چلی"
+  ],
+  "This city, the capital of New Zealand, sits at the southern tip of the North Island.": [
+    "نیوزی لینڈ کے شمالی جزیرے کے جنوبی سرے پر واقع دارالحکومت کا نام کیا ہے؟",
+    "ویلنگٹن",
+    "آکلینڈ",
+    "کرائسٹ چرچ",
+    "ڈنیڈن"
+  ],
+  "What is the capital of Canada?": [
+    "کینیڈا کا دارالحکومت کیا ہے؟",
+    "اوٹاوا",
+    "ٹورنٹو",
+    "وینکوور",
+    "مونٹریال"
+  ],
+  "Which country has the cities Porto and Lisbon?": [
+    "پورٹو اور لزبن کس ملک کے شہر ہیں؟",
+    "پرتگال",
+    "اسپین",
+    "اٹلی",
+    "فرانس"
+  ],
+  "Which narrow waterway separates the European and Asian sides of Istanbul?": [
+    "استنبول کے یورپی اور ایشیائی حصوں کو کون سی آبنائے الگ کرتی ہے؟",
+    "آبنائے باسفورس",
+    "آبنائے انگلستان",
+    "آبنائے بیرنگ",
+    "آبنائے جبل الطارق"
+  ],
+  "How many squares are on a standard chessboard?": [
+    "شطرنج کی عام بساط میں کتنے خانے ہوتے ہیں؟",
+    "۶۴",
+    "۴۹",
+    "۷۲",
+    "۱۰۰"
+  ],
+  "How many letters are in the standard English alphabet?": [
+    "انگریزی حروفِ تہجی میں کتنے حروف ہیں؟",
+    "۲۶",
+    "۲۴",
+    "۲۵",
+    "۲۷"
+  ],
+  "How many seconds are in five minutes?": [
+    "پانچ منٹ میں کتنے سیکنڈ ہوتے ہیں؟",
+    "۳۰۰",
+    "۱۵۰",
+    "۲۵۰",
+    "۵۰۰"
+  ],
+  "How many zeroes are in one million?": [
+    "دس لاکھ میں کتنے صفر ہوتے ہیں؟",
+    "۶",
+    "۵",
+    "۷",
+    "۸"
+  ],
+  "What is the capital of Pakistan?": [
+    "پاکستان کا دارالحکومت کیا ہے؟",
+    "اسلام آباد",
+    "لاہور",
+    "کراچی",
+    "کوئٹہ"
+  ],
+  "Which Pakistani city is the capital of Sindh?": [
+    "سندھ کا دارالحکومت کون سا شہر ہے؟",
+    "کراچی",
+    "حیدرآباد",
+    "سکھر",
+    "لاڑکانہ"
+  ],
+  "What sea lies south of Pakistan?": [
+    "پاکستان کے جنوب میں کون سا سمندر ہے؟",
+    "بحیرۂ عرب",
+    "بحیرۂ احمر",
+    "بحیرۂ اسود",
+    "بحیرۂ کیسپین"
+  ],
+  "In which city is the Badshahi Mosque?": [
+    "بادشاہی مسجد کس شہر میں ہے؟",
+    "لاہور",
+    "پشاور",
+    "ملتان",
+    "اسلام آباد"
+  ],
+  "Which province covers the largest area in Pakistan?": [
+    "پاکستان کا سب سے بڑا صوبہ رقبے کے لحاظ سے کون سا ہے؟",
+    "بلوچستان",
+    "پنجاب",
+    "سندھ",
+    "خیبر پختونخوا"
+  ],
+  "What is Pakistan’s highest mountain?": [
+    "پاکستان کی بلند ترین چوٹی کون سی ہے؟",
+    "کے ٹو",
+    "نانگا پربت",
+    "راکا پوشی",
+    "ترچ میر"
+  ],
+  "Which city is home to the Faisal Mosque?": [
+    "فیصل مسجد کس شہر میں ہے؟",
+    "اسلام آباد",
+    "لاہور",
+    "کراچی",
+    "گوادر"
+  ],
+  "Which river is known as the Sindhu or Darya-e-Sindh?": [
+    "دریائے سندھ کو انگریزی میں کیا کہتے ہیں؟",
+    "انڈس",
+    "جہلم",
+    "چناب",
+    "راوی"
+  ],
+  "Which ancient Indus Valley city lies near Larkana in Sindh?": [
+    "سندھ میں لاڑکانہ کے قریب وادیٔ سندھ کا کون سا قدیم شہر ہے؟",
+    "موہنجو داڑو",
+    "ہڑپہ",
+    "ٹیکسلا",
+    "تخت بھائی"
+  ],
+  "Which city is the capital of Balochistan?": [
+    "بلوچستان کا دارالحکومت کون سا شہر ہے؟",
+    "کوئٹہ",
+    "گوادر",
+    "تربت",
+    "خضدار"
+  ],
+  "Which mountain pass historically linked Peshawar’s valley with Afghanistan?": [
+    "پشاور کی وادی کو افغانستان سے ملانے والا تاریخی درہ کون سا ہے؟",
+    "درۂ خیبر",
+    "درۂ بولان",
+    "درۂ لواری",
+    "درۂ خنجراب"
+  ],
+  "Which district is home to Pakistan’s largest salt mine?": [
+    "پاکستان کی سب سے بڑی نمک کی کان کس ضلع میں ہے؟",
+    "جہلم",
+    "لاہور",
+    "سیالکوٹ",
+    "قصور"
+  ],
+  "Which Sindh city lies near one of the world’s largest historic burial grounds?": [
+    "دنیا کے بڑے تاریخی قبرستانوں میں سے ایک سندھ کے کس شہر کے قریب ہے؟",
+    "ٹھٹہ",
+    "سکھر",
+    "شکارپور",
+    "لاڑکانہ"
+  ],
+  "In which mountain range is K2?": [
+    "کے ٹو کس پہاڑی سلسلے میں ہے؟",
+    "قراقرم",
+    "ہندوکش",
+    "کوہِ سلیمان",
+    "کوہِ نمک"
+  ],
+  "Which ruler built the great 16th-century fort near Dina?": [
+    "دینہ کے قریب سولھویں صدی کا عظیم قلعہ کس حکمران نے بنوایا؟",
+    "شیر شاہ سوری",
+    "اکبر",
+    "شاہ جہاں",
+    "جہانگیر"
+  ],
+  "Which province contains the ancient Buddhist monastery ruins near Mardan?": [
+    "مردان کے قریب قدیم بدھ خانقاہ کے کھنڈرات کس صوبے میں ہیں؟",
+    "خیبر پختونخوا",
+    "پنجاب",
+    "سندھ",
+    "بلوچستان"
+  ],
+  "On which date is Pakistan’s Independence Day celebrated?": [
+    "پاکستان کا یومِ آزادی کس تاریخ کو منایا جاتا ہے؟",
+    "۱۴ اگست",
+    "۲۳ مارچ",
+    "۲۵ دسمبر",
+    "۹ نومبر"
+  ],
+  "Who is known as Quaid-e-Azam?": [
+    "قائدِ اعظم کس کو کہا جاتا ہے؟",
+    "محمد علی جناح",
+    "علامہ اقبال",
+    "لیاقت علی خان",
+    "سر سید احمد خان"
+  ],
+  "Which animal is Pakistan’s national animal?": [
+    "پاکستان کا قومی جانور کون سا ہے؟",
+    "مارخور",
+    "برفانی چیتا",
+    "چنکارا",
+    "کالا ہرن"
+  ],
+  "Which is Pakistan’s national language?": [
+    "پاکستان کی قومی زبان کون سی ہے؟",
+    "اردو",
+    "پنجابی",
+    "سندھی",
+    "پشتو"
+  ],
+  "In which year did Pakistan become independent?": [
+    "پاکستان کس سال آزاد ہوا؟",
+    "۱۹۴۷",
+    "۱۹۴۰",
+    "۱۹۵۶",
+    "۱۹۷۳"
+  ],
+  "Which is Pakistan’s national flower?": [
+    "پاکستان کا قومی پھول کون سا ہے؟",
+    "چنبیلی",
+    "گلاب",
+    "کنول",
+    "گیندا"
+  ],
+  "Which date is celebrated as Pakistan Day?": [
+    "یومِ پاکستان کس تاریخ کو منایا جاتا ہے؟",
+    "۲۳ مارچ",
+    "۱۴ اگست",
+    "۶ ستمبر",
+    "۲۵ دسمبر"
+  ],
+  "Which two shapes are on the green field of Pakistan’s flag?": [
+    "پاکستان کے پرچم کے سبز حصے پر کون سی دو شکلیں ہیں؟",
+    "ہلال اور ستارہ",
+    "سورج اور چاند",
+    "دو ستارے",
+    "ہلال اور پھول"
+  ],
+  "Who was Pakistan’s first prime minister?": [
+    "پاکستان کے پہلے وزیرِ اعظم کون تھے؟",
+    "لیاقت علی خان",
+    "خواجہ ناظم الدین",
+    "محمد علی بوگرا",
+    "ذوالفقار علی بھٹو"
+  ],
+  "Which city hosted the meeting associated with the 1940 Pakistan Resolution?": [
+    "۱۹۴۰ کی قراردادِ پاکستان سے وابستہ اجلاس کس شہر میں ہوا تھا؟",
+    "لاہور",
+    "کراچی",
+    "ڈھاکا",
+    "پشاور"
+  ],
+  "Which tree is Pakistan’s national tree?": [
+    "پاکستان کا قومی درخت کون سا ہے؟",
+    "دیودار",
+    "نیم",
+    "برگد",
+    "کھجور"
+  ],
+  "Which bird is Pakistan’s national bird?": [
+    "پاکستان کا قومی پرندہ کون سا ہے؟",
+    "چکور",
+    "مور",
+    "شاہین",
+    "کبوتر"
+  ],
+  "Who wrote the words of Pakistan’s national anthem?": [
+    "پاکستان کے قومی ترانے کے بول کس نے لکھے؟",
+    "حفیظ جالندھری",
+    "علامہ اقبال",
+    "فیض احمد فیض",
+    "جوش ملیح آبادی"
+  ],
+  "Who composed the tune of Pakistan’s national anthem?": [
+    "پاکستان کے قومی ترانے کی دھن کس نے بنائی؟",
+    "احمد جی چھاگلہ",
+    "سہیل رعنا",
+    "نثار بزمی",
+    "خواجہ خورشید انور"
+  ],
+  "In which year did Pakistan’s first constitution take effect?": [
+    "پاکستان کا پہلا آئین کس سال نافذ ہوا؟",
+    "۱۹۵۶",
+    "۱۹۴۷",
+    "۱۹۶۲",
+    "۱۹۷۳"
+  ],
+  "Who introduced the Objectives Resolution in Pakistan’s Constituent Assembly in 1949?": [
+    "۱۹۴۹ میں پاکستان کی دستور ساز اسمبلی میں قراردادِ مقاصد کس نے پیش کی؟",
+    "لیاقت علی خان",
+    "خواجہ ناظم الدین",
+    "محمد علی جناح",
+    "اسکندر مرزا"
+  ],
+  "What is lassi usually made from?": [
+    "لسی عموماً کس چیز سے بنتی ہے؟",
+    "دہی",
+    "ناریل کا پانی",
+    "کالی چائے",
+    "مالٹے کا رس"
+  ],
+  "What is the main grain in biryani?": [
+    "بریانی میں کون سا اناج بنیادی جزو ہے؟",
+    "چاول",
+    "باجرہ",
+    "جئی",
+    "جو"
+  ],
+  "What do people traditionally fly at Basant?": [
+    "بسنت پر روایتی طور پر کیا اڑایا جاتا ہے؟",
+    "پتنگیں",
+    "کاغذی جہاز",
+    "ہیلیم کے غبارے",
+    "کاغذی لالٹینیں"
+  ],
+  "What is the traditional outfit with loose trousers and a long shirt called?": [
+    "کشادہ پاجامے اور لمبی قمیض والے روایتی لباس کو کیا کہتے ہیں؟",
+    "شلوار قمیض",
+    "اجرک",
+    "شیروانی",
+    "پشاوری چپل"
+  ],
+  "Which bread is traditionally served with sarson ka saag?": [
+    "سرسوں کے ساگ کے ساتھ روایتی طور پر کون سی روٹی کھائی جاتی ہے؟",
+    "مکئی کی روٹی",
+    "شیرمال",
+    "روغنی نان",
+    "باقرخانی"
+  ],
+  "What is the main ingredient in chana chaat?": [
+    "چنا چاٹ کا بنیادی جزو کیا ہے؟",
+    "چنے",
+    "چاول",
+    "سوجی",
+    "گندم کا آٹا"
+  ],
+  "What is churi or choori in a traditional Punjabi context?": [
+    "پنجابی روایت میں چُوری کیا ہوتی ہے؟",
+    "گھی اور شکر ملی چُورا کی ہوئی روٹی",
+    "کھٹا دہی کا مشروب",
+    "دال کی پکوڑی",
+    "مسالے دار چاول"
+  ],
+  "What kind of clothing item is a Peshawari chappal?": [
+    "پشاوری چپل کس قسم کی چیز ہے؟",
+    "جوتا",
+    "ٹوپی",
+    "شال",
+    "واسکٹ"
+  ],
+  "Chapli kebab is especially associated with which province?": [
+    "چپلی کباب خاص طور پر کس صوبے کی پہچان ہیں؟",
+    "خیبر پختونخوا",
+    "سندھ",
+    "پنجاب",
+    "بلوچستان"
+  ],
+  "Which traditional textile is especially associated with Sindh and known for block-printed patterns?": [
+    "ٹھپوں سے بنے نقش و نگار والا کون سا روایتی کپڑا سندھ کی پہچان ہے؟",
+    "اجرک",
+    "پشمینہ",
+    "جامدانی",
+    "سادہ ململ"
+  ],
+  "Sajji, often made by roasting whole chicken or lamb, is most closely associated with which province?": [
+    "ثابت مرغی یا دنبہ بھون کر بنائی جانے والی سجی خاص طور پر کس صوبے سے وابستہ ہے؟",
+    "بلوچستان",
+    "سندھ",
+    "خیبر پختونخوا",
+    "پنجاب"
+  ],
+  "What is the popular term for the cash gift children often receive at Eid?": [
+    "عید پر بچوں کو ملنے والے پیسوں کے تحفے کو کیا کہتے ہیں؟",
+    "عیدی",
+    "مہر",
+    "زکوٰۃ",
+    "فطرانہ"
+  ],
+  "Who wrote the famous Punjabi verse retelling of Heer Ranjha?": [
+    "ہیر رانجھا کی مشہور پنجابی منظوم داستان کس نے لکھی؟",
+    "وارث شاہ",
+    "بلھے شاہ",
+    "سلطان باہو",
+    "خواجہ غلام فرید"
+  ],
+  "Ho Jamalo is a folk song and dance associated chiefly with which region?": [
+    "ہو جمالو کس خطے کا مشہور لوک گیت اور رقص ہے؟",
+    "سندھ",
+    "پنجاب",
+    "بلوچستان",
+    "گلگت بلتستان"
+  ],
+  "What sport is played at the famous Shandur festival?": [
+    "مشہور شندور میلے میں کون سا کھیل کھیلا جاتا ہے؟",
+    "پولو",
+    "کبڈی",
+    "کرکٹ",
+    "فٹ بال"
+  ],
+  "Which rice dish balances sweet and savory flavors with carrots and raisins and is also popular in northwestern Pakistan?": [
+    "گاجر اور کشمش والا کون سا پلاؤ شمال مغربی پاکستان میں بھی مقبول ہے؟",
+    "کابلی پلاؤ",
+    "سندھی بریانی",
+    "زردہ",
+    "کھچڑی"
+  ],
+  "Which sport made Imran Khan a World Cup-winning captain in 1992?": [
+    "عمران خان ۱۹۹۲ میں کس کھیل کے عالمی کپ کے فاتح کپتان بنے؟",
+    "کرکٹ",
+    "فیلڈ ہاکی",
+    "فٹ بال",
+    "اسکواش"
+  ],
+  "Which Pakistani band recorded “Dil Dil Pakistan”?": [
+    "دل دل پاکستان کس پاکستانی بینڈ نے گایا؟",
+    "وائٹل سائنز",
+    "جنون",
+    "اسٹرنگز",
+    "آواز"
+  ],
+  "Who was known as Malika-e-Tarannum?": [
+    "ملکۂ ترنم کس کو کہا جاتا تھا؟",
+    "نور جہاں",
+    "نازیہ حسن",
+    "عابدہ پروین",
+    "نیّرہ نور"
+  ],
+  "Which sport is Jahangir Khan famous for?": [
+    "جہانگیر خان کس کھیل کی وجہ سے مشہور ہیں؟",
+    "اسکواش",
+    "کرکٹ",
+    "ٹینس",
+    "فیلڈ ہاکی"
+  ],
+  "Which country did Pakistan beat in the 1992 men’s Cricket World Cup final?": [
+    "پاکستان نے ۱۹۹۲ کے مردوں کے کرکٹ ورلڈ کپ کے فائنل میں کس ملک کو ہرایا؟",
+    "انگلینڈ",
+    "آسٹریلیا",
+    "سری لنکا",
+    "نیوزی لینڈ"
+  ],
+  "Nusrat Fateh Ali Khan is best known for performing which kind of music?": [
+    "نصرت فتح علی خان کس صنفِ موسیقی کے لیے سب سے زیادہ مشہور ہیں؟",
+    "قوالی",
+    "اوپرا",
+    "جاز",
+    "غزل"
+  ],
+  "Which singer is associated with the song “Aap Jaisa Koi”?": [
+    "آپ جیسا کوئی گانا کس گلوکارہ نے گایا؟",
+    "نازیہ حسن",
+    "نور جہاں",
+    "عابدہ پروین",
+    "حدیقہ کیانی"
+  ],
+  "In what event did Arshad Nadeem win gold at the 2024 Paris Olympics?": [
+    "ارشد ندیم نے ۲۰۲۴ کے پیرس اولمپکس میں کس مقابلے میں سونے کا تمغہ جیتا؟",
+    "نیزہ پھینکنا",
+    "ڈسکس پھینکنا",
+    "لمبی چھلانگ",
+    "گولا پھینکنا"
+  ],
+  "Which actor played Dr. Zoya in the PTV classic Dhoop Kinare?": [
+    "پی ٹی وی کے کلاسک ڈرامے دھوپ کنارے میں ڈاکٹر زویا کا کردار کس اداکارہ نے ادا کیا؟",
+    "مرینہ خان",
+    "شہناز شیخ",
+    "بشریٰ انصاری",
+    "بدر خلیل"
+  ],
+  "Which country did Pakistan beat in the 2009 men’s T20 World Cup final?": [
+    "پاکستان نے ۲۰۰۹ کے مردوں کے ٹی ٹوئنٹی ورلڈ کپ کے فائنل میں کس ملک کو ہرایا؟",
+    "سری لنکا",
+    "بھارت",
+    "انگلینڈ",
+    "آسٹریلیا"
+  ],
+  "Who sang “Ko Ko Korina” for the film Armaan?": [
+    "فلم ارمان کا گانا کو کو کورینا کس نے گایا؟",
+    "احمد رشدی",
+    "مہدی حسن",
+    "عالم لوہار",
+    "سہیل رعنا"
+  ],
+  "Who wrote the PTV dramas Tanhaiyaan and Ankahi?": [
+    "پی ٹی وی کے ڈرامے تنہائیاں اور ان کہی کس نے لکھے؟",
+    "حسینہ معین",
+    "فاطمہ ثریا بجیا",
+    "بانو قدسیہ",
+    "عمیرہ احمد"
+  ],
+  "Which country did Pakistan defeat in the 2017 ICC Champions Trophy final?": [
+    "پاکستان نے ۲۰۱۷ کی آئی سی سی چیمپئنز ٹرافی کے فائنل میں کس ملک کو ہرایا؟",
+    "بھارت",
+    "انگلینڈ",
+    "جنوبی افریقہ",
+    "سری لنکا"
+  ],
+  "Which Pakistani band released a hit rock anthem linked to the 1996 Cricket World Cup?": [
+    "۱۹۹۶ کے کرکٹ ورلڈ کپ سے جڑا مشہور راک ترانہ کس پاکستانی بینڈ نے جاری کیا؟",
+    "جنون",
+    "وائٹل سائنز",
+    "اسٹرنگز",
+    "آواز"
+  ],
+  "Who won the 1979 Nobel Prize in Physics as Pakistan’s first Nobel laureate?": [
+    "۱۹۷۹ میں طبیعیات کا نوبیل انعام جیت کر پاکستان کے پہلے نوبیل انعام یافتہ کون بنے؟",
+    "عبدالسلام",
+    "عبدالقدیر خان",
+    "سلیم الزماں صدیقی",
+    "اشفاق احمد"
+  ],
+  "Which Pakistani bowler was player of the match in the 1992 men’s Cricket World Cup final?": [
+    "۱۹۹۲ کے مردوں کے کرکٹ ورلڈ کپ کے فائنل میں کون سا پاکستانی بولر بہترین کھلاڑی قرار پایا؟",
+    "وسیم اکرم",
+    "وقار یونس",
+    "عاقب جاوید",
+    "مشتاق احمد"
+  ],
+  "How many provinces does Pakistan have?": [
+    "پاکستان کے کتنے صوبے ہیں؟",
+    "۴",
+    "۳",
+    "۵",
+    "۶"
+  ],
+  "What is the currency of Pakistan?": [
+    "پاکستان کی کرنسی کیا ہے؟",
+    "پاکستانی روپیہ",
+    "ٹکا",
+    "ریال",
+    "دینار"
+  ],
+  "Who is recognized as Pakistan’s national poet?": [
+    "پاکستان کے قومی شاعر کون ہیں؟",
+    "علامہ اقبال",
+    "فیض احمد فیض",
+    "مرزا غالب",
+    "احمد فراز"
+  ],
+  "In which city is the Minar-e-Pakistan?": [
+    "مینارِ پاکستان کس شہر میں ہے؟",
+    "لاہور",
+    "کراچی",
+    "اسلام آباد",
+    "سیالکوٹ"
+  ],
+  "Which PTV classic tells the story of sisters Zara and Sanya?": [
+    "زارا اور ثانیہ بہنوں کی کہانی پی ٹی وی کے کس کلاسک ڈرامے میں ہے؟",
+    "تنہائیاں",
+    "ان کہی",
+    "وارث",
+    "دھوپ کنارے"
+  ],
+  "Which classic centers on doctors in a Karachi hospital?": [
+    "کراچی کے ایک ہسپتال کے ڈاکٹروں پر مبنی کلاسک ڈراما کون سا ہے؟",
+    "دھوپ کنارے",
+    "وارث",
+    "الف نون",
+    "ان کہی"
+  ],
+  "In which PTV series did Zakoota Jin and Bill Batori appear?": [
+    "زکوٹا جن اور بل بتوڑی پی ٹی وی کے کس ڈرامے کے کردار ہیں؟",
+    "عینک والا جن",
+    "تنہائیاں",
+    "ان کہی",
+    "الف نون"
+  ],
+  "Which series follows three friends who join the Pakistan Army?": [
+    "پاکستانی فوج میں شامل ہونے والے تین دوستوں پر کون سا ڈراما ہے؟",
+    "الفا براوو چارلی",
+    "وارث",
+    "دھوپ کنارے",
+    "پرچھائیاں"
+  ],
+  "Which comedy featured the contrasting friends Allan and Nannha?": [
+    "الن اور ننھا دو مختلف مزاج دوست تھے۔ وہ کس مزاحیہ ڈرامے میں تھے؟",
+    "الف نون",
+    "آنگن ٹیڑھا",
+    "ان کہی",
+    "تعلیمِ بالغان"
+  ],
+  "What kind of family is at the center of the PTV serial Waris?": [
+    "پی ٹی وی کے ڈرامے وارث کے مرکز میں کس قسم کا خاندان ہے؟",
+    "ایک جاگیردار خاندان",
+    "ڈاکٹروں کا خاندان",
+    "موسیقاروں کا خاندان",
+    "اداکاروں کا خاندان"
+  ],
+  "Which actress played Dr. Zoya in Dhoop Kinare?": [
+    "دھوپ کنارے میں ڈاکٹر زویا کا کردار کس اداکارہ نے ادا کیا؟",
+    "مرینہ خان",
+    "شہناز شیخ",
+    "بدر خلیل",
+    "ساحرہ کاظمی"
+  ],
+  "Who played Sana Murad in Ankahi?": [
+    "ان کہی میں ثنا مراد کا کردار کس نے ادا کیا؟",
+    "شہناز شیخ",
+    "مرینہ خان",
+    "عذرا شیروانی",
+    "بشریٰ انصاری"
+  ],
+  "In Tanhaiyaan, which city do the sisters move to when they go to live with their aunt?": [
+    "تنہائیاں میں بہنیں اپنی خالہ کے پاس کس شہر میں رہنے جاتی ہیں؟",
+    "کراچی",
+    "لاہور",
+    "ملتان",
+    "پشاور"
+  ],
+  "Why is the genie sent to Earth at the start of Ainak Wala Jin?": [
+    "عینک والا جن کے آغاز میں جن کو زمین پر کیوں بھیجا جاتا ہے؟",
+    "نظر ٹھیک کروانے کے لیے",
+    "گم شدہ کتاب ڈھونڈنے کے لیے",
+    "اڑنا سیکھنے کے لیے",
+    "استاد بننے کے لیے"
+  ],
+  "What was the title of the 2012 follow-up to Tanhaiyaan?": [
+    "۲۰۱۲ میں آنے والے تنہائیاں کے اگلے ڈرامے کا نام کیا تھا؟",
+    "تنہائیاں نئے سلسلے",
+    "سنو چندا ۲",
+    "فیری ٹیل ۲",
+    "خدا اور محبت ۳"
+  ],
+  "What is the name of Sana Murad’s younger brother in Ankahi?": [
+    "ان کہی میں ثنا مراد کے چھوٹے بھائی کا نام کیا ہے؟",
+    "جبران",
+    "فراز",
+    "ٹمی",
+    "موبی"
+  ],
+  "Which actor played Dr. Ahmer opposite Dr. Zoya in Dhoop Kinare?": [
+    "دھوپ کنارے میں ڈاکٹر زویا کے ساتھ ڈاکٹر احمر کا کردار کس نے ادا کیا؟",
+    "راحت کاظمی",
+    "جاوید شیخ",
+    "آصف رضا میر",
+    "قاضی واجد"
+  ],
+  "Who directed the army drama Alpha Bravo Charlie?": [
+    "فوج پر مبنی ڈرامے الفا براوو چارلی کی ہدایت کاری کس نے کی؟",
+    "شعیب منصور",
+    "شہزاد خلیل",
+    "ساحرہ کاظمی",
+    "ندیم بیگ"
+  ],
+  "Who played Nannha in the PTV comedy Alif Noon?": [
+    "الف نون میں ننھا کا کردار کس نے ادا کیا؟",
+    "رفیع خاور",
+    "کمال احمد رضوی",
+    "سلیم ناصر",
+    "جمشید انصاری"
+  ],
+  "Which Henry James novel was adapted into the PTV drama Parchaiyan?": [
+    "پی ٹی وی کا ڈراما پرچھائیاں ہنری جیمز کے کس ناول سے ماخوذ تھا؟",
+    "دی پورٹریٹ آف اے لیڈی",
+    "دی گولڈن بول",
+    "دی ایمبیسیڈرز",
+    "واشنگٹن اسکوائر"
+  ],
+  "Who wrote the classic satire Taleem-e-Balighan?": [
+    "کلاسک طنزیہ ڈراما تعلیمِ بالغان کس نے لکھا؟",
+    "خواجہ معین الدین",
+    "حسینہ معین",
+    "صائمہ اکرم چوہدری",
+    "عمیرہ احمد"
+  ],
+  "Who played Qutbuddin Qabacha in Tanhaiyaan?": [
+    "تنہائیاں میں قطب الدین قباچہ کا کردار کس نے ادا کیا؟",
+    "بہروز سبزواری",
+    "جمشید انصاری",
+    "آصف رضا میر",
+    "قاضی واجد"
+  ],
+  "Who played Captain Kashif Kirmani in Alpha Bravo Charlie?": [
+    "الفا براوو چارلی میں کیپٹن کاشف کرمانی کا کردار کس نے ادا کیا؟",
+    "عبداللہ محمود",
+    "راحت کاظمی",
+    "فردوس جمال",
+    "محبوب عالم"
+  ],
+  "Ankahi was co-directed by Shoaib Mansoor and which other director?": [
+    "ان کہی کی مشترکہ ہدایت کاری شعیب منصور کے ساتھ کس نے کی؟",
+    "محسن علی",
+    "شہزاد خلیل",
+    "ساحرہ کاظمی",
+    "سرمد کھوسٹ"
+  ],
+  "Which drama features Khirad as its lead character?": [
+    "خرد کس ڈرامے کا مرکزی کردار ہے؟",
+    "ہم سفر",
+    "پری زاد",
+    "جان نثار",
+    "وارث"
+  ],
+  "Kashaf and Zaroon are the central couple in which drama?": [
+    "کشف اور زارون کس ڈرامے کی مرکزی جوڑی ہیں؟",
+    "زندگی گلزار ہے",
+    "تیرے بن",
+    "پیارے افضل",
+    "سنو چندا"
+  ],
+  "Which romantic drama pairs Meerab with Murtasim?": [
+    "میراب اور مرتسم کی جوڑی کس رومانوی ڈرامے میں ہے؟",
+    "تیرے بن",
+    "خانی",
+    "دیارِ دل",
+    "فیری ٹیل"
+  ],
+  "In which Ramadan comedy do Arsal and Jiya clash in a joint family?": [
+    "ارسل اور جیا مشترکہ خاندان میں کس رمضانی مزاحیہ ڈرامے میں نوک جھونک کرتے ہیں؟",
+    "سنو چندا",
+    "عشق جلیبی",
+    "چپکے چپکے",
+    "فیری ٹیل"
+  ],
+  "Which drama follows cousins Meenu and Faazi?": [
+    "مینو اور فازی کس ڈرامے کے مرکزی کردار ہیں؟",
+    "چپکے چپکے",
+    "سنو چندا",
+    "عشق جلیبی",
+    "جان نثار"
+  ],
+  "Which drama features Dr. Zubia and Dr. Asfandyar?": [
+    "ڈاکٹر زوبیہ اور ڈاکٹر اسفند یار کس ڈرامے میں ہیں؟",
+    "یقین کا سفر",
+    "اڈاری",
+    "من مائل",
+    "زندگی گلزار ہے"
+  ],
+  "Which drama follows gaming enthusiast Mustafa and studious Sharjeena?": [
+    "ویڈیو گیمز کے شوقین مصطفیٰ اور پڑھاکو شرجینا کی کہانی کس ڈرامے میں ہے؟",
+    "کبھی میں کبھی تم",
+    "پرورش",
+    "عشق مرشد",
+    "میم سے محبت"
+  ],
+  "Which HUM drama follows Umeed and Farjaad?": [
+    "امید اور فرجاد ہم ٹی وی کے کس ڈرامے میں ہیں؟",
+    "فیری ٹیل",
+    "میم سے محبت",
+    "چپکے چپکے",
+    "سنو چندا"
+  ],
+  "Which drama brings a joint family together around Muhammad Boota’s catering business?": [
+    "محمد بوٹا کے کھانے پکانے کے کاروبار کے گرد کون سا خاندانی ڈراما ہے؟",
+    "عشق جلیبی",
+    "سنو چندا",
+    "چپکے چپکے",
+    "فیری ٹیل"
+  ],
+  "Which drama features Roshi meeting Talha during an internship?": [
+    "روشی انٹرن شپ کے دوران طلحہ سے کس ڈرامے میں ملتی ہے؟",
+    "میم سے محبت",
+    "پرورش",
+    "تیرے بن",
+    "جان نثار"
+  ],
+  "In which drama does Afzal write secret letters to express his feelings?": [
+    "افضل کس ڈرامے میں اپنے جذبات کا اظہار خفیہ خطوں میں کرتا ہے؟",
+    "پیارے افضل",
+    "جانِ جہاں",
+    "پری زاد",
+    "خانی"
+  ],
+  "Which drama follows Dua and Nosherwan Ghaznavi?": [
+    "دعا اور نوشیروان غزنوی کس ڈرامے کے کردار ہیں؟",
+    "جان نثار",
+    "جانِ جہاں",
+    "خانی",
+    "تیرے بن"
+  ],
+  "Which drama features Arsh and Ameera?": [
+    "عرش اور امیرا کس ڈرامے میں ہیں؟",
+    "اڈاری",
+    "یقین کا سفر",
+    "دیارِ دل",
+    "من مائل"
+  ],
+  "Which drama features Manahil and Salahuddin?": [
+    "مناہل اور صلاح الدین کس ڈرامے کے کردار ہیں؟",
+    "من مائل",
+    "اڈاری",
+    "دیارِ دل",
+    "جان نثار"
+  ],
+  "Which drama features Zubia and Saim, played by Dananeer Mobeen and Khushhal Khan?": [
+    "دانانیر مبین اور خوشحال خان نے زوبیہ اور صائم کے کردار کس ڈرامے میں ادا کیے؟",
+    "محبت گمشدہ میری",
+    "میم سے محبت",
+    "یقین کا سفر",
+    "فیری ٹیل"
+  ],
+  "In Parizaad, what subject does Parizaad initially tutor a neighbor in?": [
+    "پری زاد شروع میں اپنی پڑوسن کو کون سا مضمون پڑھاتا ہے؟",
+    "اردو",
+    "طبیعیات",
+    "ریاضی",
+    "تاریخ"
+  ],
+  "What is Wali’s ambition in Parwarish?": [
+    "پرورش میں ولی کا خواب کیا ہے؟",
+    "موسیقی میں نام کمانا",
+    "ڈاکٹر بننا",
+    "پائلٹ بننا",
+    "ہوٹل کا مالک بننا"
+  ],
+  "What is Khaani’s real name in the drama of the same name?": [
+    "خانی کے نام سے مشہور کردار کا اصل نام کیا ہے؟",
+    "صنم خان",
+    "رائمہ خان",
+    "دعا",
+    "ماہ نور"
+  ],
+  "In Khuda Aur Mohabbat season 3, who falls in love with Mahi?": [
+    "خدا اور محبت کے تیسرے سیزن میں ماہی سے محبت کس کو ہوتی ہے؟",
+    "فرہاد",
+    "میر ہادی",
+    "نوشیروان",
+    "شمشیر"
+  ],
+  "Who is Hania to Roomi in Meray Paas Tum Ho?": [
+    "میرے پاس تم ہو میں ہانیہ رومی کی کیا لگتی ہے؟",
+    "اس کی استانی",
+    "اس کی بہن",
+    "اس کی خالہ",
+    "اس کی پڑوسن"
+  ],
+  "Who played Khirad in Humsafar?": [
+    "ہم سفر میں خرد کا کردار کس نے ادا کیا؟",
+    "ماہرہ خان",
+    "صنم سعید",
+    "یمنیٰ زیدی",
+    "عائزہ خان"
+  ],
+  "Who played Kashaf in Zindagi Gulzar Hai?": [
+    "زندگی گلزار ہے میں کشف کا کردار کس نے ادا کیا؟",
+    "صنم سعید",
+    "صنم بلوچ",
+    "مایا علی",
+    "سجل علی"
+  ],
+  "Who played Mustafa in Kabhi Main Kabhi Tum?": [
+    "کبھی میں کبھی تم میں مصطفیٰ کا کردار کس نے ادا کیا؟",
+    "فہد مصطفیٰ",
+    "فواد خان",
+    "وہاج علی",
+    "ہمایوں سعید"
+  ],
+  "Who played Danish in Meray Paas Tum Ho?": [
+    "میرے پاس تم ہو میں دانش کا کردار کس نے ادا کیا؟",
+    "ہمایوں سعید",
+    "عدنان صدیقی",
+    "دانش تیمور",
+    "فہد مصطفیٰ"
+  ],
+  "Who played Murtasim in Tere Bin?": [
+    "تیرے بن میں مرتسم کا کردار کس نے ادا کیا؟",
+    "وہاج علی",
+    "بلال عباس خان",
+    "احد رضا میر",
+    "احمد علی اکبر"
+  ],
+  "Who played the title character in Parizaad?": [
+    "پری زاد کا مرکزی کردار کس نے ادا کیا؟",
+    "احمد علی اکبر",
+    "عمران اشرف",
+    "بلال عباس خان",
+    "حمزہ علی عباسی"
+  ],
+  "Who plays Shibra in Ishq Murshid?": [
+    "عشق مرشد میں شبرا کا کردار کس نے ادا کیا؟",
+    "درِ فشاں سلیم",
+    "حبہ بخاری",
+    "سحر خان",
+    "ہانیہ عامر"
+  ],
+  "Which actress plays Umeed in Fairy Tale?": [
+    "فیری ٹیل میں امید کا کردار کس اداکارہ نے ادا کیا؟",
+    "سحر خان",
+    "عینا خان",
+    "اقرا عزیز",
+    "عینا آصف"
+  ],
+  "Who plays Roshi in Meem Se Mohabbat?": [
+    "میم سے محبت میں روشی کا کردار کس نے ادا کیا؟",
+    "دانانیر مبین",
+    "عینا آصف",
+    "ہانیہ عامر",
+    "حبہ بخاری"
+  ],
+  "Who played Mir Hadi in Khaani?": [
+    "خانی میں میر ہادی کا کردار کس نے ادا کیا؟",
+    "فیروز خان",
+    "دانش تیمور",
+    "ہارون شاہد",
+    "وہاج علی"
+  ],
+  "Who plays Wali opposite Farah in Diyar-e-Dil?": [
+    "دیارِ دل میں فرح کے ساتھ ولی کا کردار کس نے ادا کیا؟",
+    "عثمان خالد بٹ",
+    "فرحان سعید",
+    "عمران اشرف",
+    "حمزہ سہیل"
+  ],
+  "Who plays Mehak opposite Shamsher in Kaisi Teri Khudgarzi?": [
+    "کیسی تیری خود غرضی میں شمشیر کے ساتھ مہک کا کردار کس نے ادا کیا؟",
+    "درِ فشاں سلیم",
+    "ثنا جاوید",
+    "حبہ بخاری",
+    "یمنیٰ زیدی"
+  ],
+  "Who plays Shahana in Suno Chanda?": [
+    "سنو چندا میں شاہانہ کا کردار کس نے ادا کیا؟",
+    "نادیہ افگن",
+    "ثمینہ احمد",
+    "فرح شاہ",
+    "تارا محمود"
+  ],
+  "Who plays Jahangir, Wali’s father, in Parwarish?": [
+    "پرورش میں ولی کے والد جہانگیر کا کردار کس نے ادا کیا؟",
+    "نعمان اعجاز",
+    "جاوید شیخ",
+    "ساجد حسن",
+    "ارشد محمود"
+  ],
+  "Who plays Shehram in Jaan-e-Jahan?": [
+    "جانِ جہاں میں شہرَام کا کردار کس نے ادا کیا؟",
+    "حمزہ علی عباسی",
+    "حمزہ سہیل",
+    "فہد مصطفیٰ",
+    "دانش تیمور"
+  ],
+  "Who played Haya in Tere Bin?": [
+    "تیرے بن میں حیا کا کردار کس نے ادا کیا؟",
+    "سبینہ فاروق",
+    "حرا سومرو",
+    "یمنیٰ زیدی",
+    "فضیلہ قاضی"
+  ],
+  "Who plays Rubab, Adeel’s boss, in Kabhi Main Kabhi Tum?": [
+    "کبھی میں کبھی تم میں عدیل کی باس رباب کا کردار کس نے ادا کیا؟",
+    "نعیمہ بٹ",
+    "مایا خان",
+    "بشریٰ انصاری",
+    "ہانیہ عامر"
+  ],
+  "Who plays Mohid, Talha’s young son, in Meem Se Mohabbat?": [
+    "میم سے محبت میں طلحہ کے بیٹے موحد کا کردار کس نے ادا کیا؟",
+    "ابو ہریرہ",
+    "سمیع خان",
+    "شیس سجی گل",
+    "عادی خان"
+  ],
+  "Who played Roomi, Danish and Mehwish’s son, in Meray Paas Tum Ho?": [
+    "میرے پاس تم ہو میں دانش اور مہوش کے بیٹے رومی کا کردار کس نے ادا کیا؟",
+    "شیس سجی گل",
+    "ابو ہریرہ",
+    "سمیع خان",
+    "عادی خان"
+  ],
+  "Who plays Mishi in Chupke Chupke?": [
+    "چپکے چپکے میں مشی کا کردار کس نے ادا کیا؟",
+    "ایمن سلیم",
+    "عائزہ خان",
+    "میرا سیٹھی",
+    "حرا سومرو"
+  ],
+  "Who sang the famous Humsafar title track?": [
+    "ہم سفر کا مشہور ٹائٹل گانا کس نے گایا؟",
+    "قرۃ العین بلوچ",
+    "حدیقہ کیانی",
+    "نیّرہ نور",
+    "آئمہ بیگ"
+  ],
+  "Who sang the Meray Paas Tum Ho title song?": [
+    "میرے پاس تم ہو کا ٹائٹل گانا کس نے گایا؟",
+    "راحت فتح علی خان",
+    "علی ظفر",
+    "ساحر علی بگا",
+    "عاطف اسلم"
+  ],
+  "Which drama uses the title track “Tera Mera Hai Pyar Amar”?": [
+    "تیرا میرا ہے پیار امر کس ڈرامے کا ٹائٹل گانا ہے؟",
+    "عشق مرشد",
+    "تیرے بن",
+    "خانی",
+    "جان نثار"
+  ],
+  "Which drama features the song “Chal Diye Tum Kahan”?": [
+    "چل دیے تم کہاں کس ڈرامے کا گانا ہے؟",
+    "کبھی میں کبھی تم",
+    "پرورش",
+    "میم سے محبت",
+    "فیری ٹیل"
+  ],
+  "Who wrote the novel behind Parizaad?": [
+    "پری زاد جس ناول سے ماخوذ ہے اسے کس نے لکھا؟",
+    "ہاشم ندیم",
+    "عمیرہ احمد",
+    "فرحت اشتیاق",
+    "خلیل الرحمٰن قمر"
+  ],
+  "Who wrote the novel that Humsafar was adapted from?": [
+    "ہم سفر جس ناول سے ماخوذ ہے اسے کس نے لکھا؟",
+    "فرحت اشتیاق",
+    "عمیرہ احمد",
+    "حسینہ معین",
+    "اسماء نبیل"
+  ],
+  "Who wrote Zindagi Gulzar Hai?": [
+    "زندگی گلزار ہے کس نے لکھا؟",
+    "عمیرہ احمد",
+    "فرحت اشتیاق",
+    "صائمہ اکرم چوہدری",
+    "حسینہ معین"
+  ],
+  "Who directed Humsafar?": [
+    "ہم سفر کی ہدایت کاری کس نے کی؟",
+    "سرمد کھوسٹ",
+    "ندیم بیگ",
+    "فاروق رند",
+    "شہزاد کشمیری"
+  ],
+  "Who wrote the drama Meray Paas Tum Ho?": [
+    "ڈراما میرے پاس تم ہو کس نے لکھا؟",
+    "خلیل الرحمٰن قمر",
+    "فرحت اشتیاق",
+    "ہاشم ندیم",
+    "ردین شاہ"
+  ],
+  "Who wrote Suno Chanda and Ishq Jalebi?": [
+    "سنو چندا اور عشق جلیبی دونوں کس نے لکھے؟",
+    "صائمہ اکرم چوہدری",
+    "نوراں مخدوم",
+    "سارہ مجید",
+    "کرن صدیقی"
+  ],
+  "Who directed Ishq Murshid?": [
+    "عشق مرشد کی ہدایت کاری کس نے کی؟",
+    "فاروق رند",
+    "شہزاد کشمیری",
+    "بدر محمود",
+    "انجم شہزاد"
+  ],
+  "Who wrote Tere Bin, starring Yumna Zaidi and Wahaj Ali?": [
+    "یمنیٰ زیدی اور وہاج علی والا ڈراما تیرے بن کس نے لکھا؟",
+    "نوراں مخدوم",
+    "فرحت اشتیاق",
+    "ریحانہ آفتاب",
+    "اسماء نبیل"
+  ],
+  "Who directed both Pyarey Afzal and Meray Paas Tum Ho?": [
+    "پیارے افضل اور میرے پاس تم ہو دونوں کی ہدایت کاری کس نے کی؟",
+    "ندیم بیگ",
+    "سرمد کھوسٹ",
+    "سراج الحق",
+    "محسن مرزا"
+  ],
+  "Who directed the 1980s hospital drama Dhoop Kinare?": [
+    "۱۹۸۰ کی دہائی کے ہسپتال والے ڈرامے دھوپ کنارے کی ہدایت کاری کس نے کی؟",
+    "ساحرہ کاظمی",
+    "سلطانہ صدیقی",
+    "شہزاد خلیل",
+    "مرینہ خان"
+  ],
+  "Which group is credited with the vocals for “Chal Diye Tum Kahan”?": [
+    "چل دیے تم کہاں کی گائیکی کا کریڈٹ کس گروپ کو دیا گیا ہے؟",
+    "اور",
+    "جل",
+    "فیوژن",
+    "اسٹرنگز"
+  ],
+  "Who wrote the ghazal used as Humsafar’s theme?": [
+    "ہم سفر کے ٹائٹل گانے کے لیے استعمال ہونے والی غزل کس نے لکھی؟",
+    "نصیر ترابی",
+    "فیض احمد فیض",
+    "احمد فراز",
+    "پروین شاکر"
+  ],
+  "Who composed Khaani’s original soundtrack?": [
+    "خانی کے ٹائٹل گانے کی دھن کس نے بنائی؟",
+    "ساحر علی بگا",
+    "شانی ارشد",
+    "احمد جہانزیب",
+    "نوید ناشاد"
+  ],
+  "Who wrote Fairy Tale 2?": [
+    "فیری ٹیل ۲ کس نے لکھا؟",
+    "سارہ مجید",
+    "فرحت اشتیاق",
+    "صائمہ اکرم چوہدری",
+    "کرن صدیقی"
+  ],
+  "Who directed Khuda Aur Mohabbat season 3?": [
+    "خدا اور محبت کے تیسرے سیزن کی ہدایت کاری کس نے کی؟",
+    "سید وجاہت حسین",
+    "سراج الحق",
+    "بدر محمود",
+    "علی حسن"
+  ],
+  "Who directed Parizaad?": [
+    "پری زاد کی ہدایت کاری کس نے کی؟",
+    "شہزاد کشمیری",
+    "فاروق رند",
+    "سرمد کھوسٹ",
+    "احسن تالش"
+  ],
+  "In Ishq Murshid, what name does Shahmeer use when he disguises himself?": [
+    "عشق مرشد میں شاہ میر بھیس بدل کر اپنا کیا نام بتاتا ہے؟",
+    "فضل بخش",
+    "میر ہادی",
+    "ارسل",
+    "باسم"
+  ],
+  "What career does Maya want in Parwarish?": [
+    "پرورش میں مایا بڑی ہو کر کیا بننا چاہتی ہے؟",
+    "ڈاکٹر",
+    "صحافی",
+    "موسیقار",
+    "وکیل"
+  ],
+  "Who wrote Khaani?": [
+    "خانی کس نے لکھا؟",
+    "اسماء نبیل",
+    "نوراں مخدوم",
+    "عمیرہ احمد",
+    "ریحانہ آفتاب"
+  ],
+  "Which singer performed the Dhoop Kinare song “Hansi Khanakti Hui”?": [
+    "دھوپ کنارے کا گانا ہنسی کھنکتی ہوئی کس نے گایا؟",
+    "نیّرہ نور",
+    "ٹینا ثانی",
+    "حدیقہ کیانی",
+    "عابدہ پروین"
+  ],
+  "Who played Shamsher in Kaisi Teri Khudgarzi?": [
+    "کیسی تیری خود غرضی میں شمشیر کا کردار کس نے ادا کیا؟",
+    "دانش تیمور",
+    "فیروز خان",
+    "وہاج علی",
+    "بلال عباس خان"
+  ],
+  "Where can you build a sandcastle by the sea?": [
+    "سمندر کے کنارے ریت کا قلعہ کہاں بناؤ گے؟",
+    "ساحل",
+    "پہاڑ",
+    "دریا",
+    "وادی"
+  ],
+  "Which landform has a high peak to climb?": [
+    "کس پر چڑھ کر اونچی چوٹی تک پہنچ سکتے ہیں؟",
+    "پہاڑ",
+    "ساحل",
+    "دریا",
+    "صحرا"
+  ],
+  "What flows in a channel toward a lake or sea?": [
+    "جھیل یا سمندر کی طرف کیا بہتا ہے؟",
+    "دریا",
+    "پہاڑ",
+    "صحرا",
+    "وادی"
+  ],
+  "What is land with water all around it?": [
+    "چاروں طرف پانی میں گھری زمین کیا ہے؟",
+    "جزیرہ",
+    "پہاڑ",
+    "دریا",
+    "وادی"
+  ],
+  "Where does very little rain fall?": [
+    "کہاں بہت کم بارش ہوتی ہے؟",
+    "صحرا",
+    "ساحل",
+    "دریا",
+    "آبشار"
+  ],
+  "What do we call water tumbling over a cliff?": [
+    "چٹان سے نیچے گرتے پانی کو کیا کہتے ہیں؟",
+    "آبشار",
+    "پہاڑ",
+    "صحرا",
+    "وادی"
+  ],
+  "What is the low land between hills called?": [
+    "پہاڑیوں کے درمیان نیچی زمین کیا کہلاتی ہے؟",
+    "وادی",
+    "پہاڑ",
+    "جزیرہ",
+    "جزیرہ نما"
+  ],
+  "Which land has water on three sides?": [
+    "کس زمین کے تین طرف پانی ہوتا ہے؟",
+    "جزیرہ نما",
+    "پہاڑ",
+    "جزیرہ",
+    "وادی"
+  ],
+  "Which flat shape looks like a coin’s face?": [
+    "سکے کا چپٹا رخ کس شکل کا ہے؟",
+    "دائرہ",
+    "مثلث",
+    "مربع",
+    "مستطیل"
+  ],
+  "Which shape has three corners?": [
+    "کس شکل کے تین کونے ہیں؟",
+    "مثلث",
+    "دائرہ",
+    "مربع",
+    "پانچ ضلعی شکل"
+  ],
+  "Which flat shape has four equal sides and four square corners?": [
+    "کس شکل کے چار برابر ضلع اور چار قائمہ زاویے ہیں؟",
+    "مربع",
+    "دائرہ",
+    "مثلث",
+    "پانچ ضلعی شکل"
+  ],
+  "A door is taller than it is wide. What shape is its flat front usually?": [
+    "اونچے دروازے کا سامنے والا حصہ عموماً کیسا ہوتا ہے؟",
+    "مستطیل",
+    "دائرہ",
+    "مثلث",
+    "مربع"
+  ],
+  "Which solid looks like a regular game die?": [
+    "کھیل کا عام پانسہ کس ٹھوس شکل جیسا ہے؟",
+    "مکعب",
+    "کرہ",
+    "دائرہ",
+    "مستطیل"
+  ],
+  "Which solid is shaped like a round ball?": [
+    "گیند جیسی گول ٹھوس شکل کون سی ہے؟",
+    "کرہ",
+    "مکعب",
+    "مربع",
+    "مستطیل"
+  ],
+  "Which flat shape has five sides?": [
+    "کس شکل کے پانچ ضلع ہیں؟",
+    "پانچ ضلعی شکل",
+    "مثلث",
+    "مربع",
+    "چھ ضلعی شکل"
+  ],
+  "Which shape fits a six-sided honeycomb cell?": [
+    "شہد کے چھتے کا چھ ضلعوں والا خانہ کس شکل کا ہے؟",
+    "چھ ضلعی شکل",
+    "مثلث",
+    "مربع",
+    "پانچ ضلعی شکل"
+  ],
+  "Which planet has the hottest surface?": [
+    "کس سیارے کی سطح سب سے زیادہ گرم ہے؟",
+    "زہرہ",
+    "عطارد",
+    "مریخ",
+    "زمین"
+  ],
+  "Which planet orbits farthest from the Sun?": [
+    "کون سا سیارہ سورج سے سب سے دور گردش کرتا ہے؟",
+    "نیپچون",
+    "یورینس",
+    "مشتری",
+    "زحل"
+  ],
+  "Which planet has moons named Phobos and Deimos?": [
+    "فوبوس اور ڈیموس کس سیارے کے چاند ہیں؟",
+    "مریخ",
+    "مشتری",
+    "زحل",
+    "زمین"
+  ],
+  "The Great Red Spot is a storm on which planet?": [
+    "عظیم سرخ دھبہ کس سیارے پر ایک طوفان ہے؟",
+    "مشتری",
+    "نیپچون",
+    "مریخ",
+    "یورینس"
+  ],
+  "Which ice giant rotates almost on its side?": [
+    "کون سا برفیلا سیارہ تقریباً پہلو کے بل گھومتا ہے؟",
+    "یورینس",
+    "نیپچون",
+    "مشتری",
+    "زحل"
+  ],
+  "Which planet does Titan orbit?": [
+    "ٹائٹن کس سیارے کا چکر لگاتا ہے؟",
+    "زحل",
+    "نیپچون",
+    "مشتری",
+    "یورینس"
+  ],
+  "Which planet completes an orbit in about 88 Earth days?": [
+    "کون سا سیارہ تقریباً ۸۸ زمینی دنوں میں مدار مکمل کرتا ہے؟",
+    "عطارد",
+    "زہرہ",
+    "مریخ",
+    "زمین"
+  ],
+  "Which planet has the greatest average density?": [
+    "کس سیارے کی اوسط کثافت سب سے زیادہ ہے؟",
+    "زمین",
+    "عطارد",
+    "مشتری",
+    "زہرہ"
+  ],
+  "What is the regular rise and fall of sea level called?": [
+    "سمندر کی سطح کے باقاعدہ اتار چڑھاؤ کو کیا کہتے ہیں؟",
+    "مد و جزر",
+    "سمندری رو",
+    "سونامی",
+    "گہرے پانی کا اوپر آنا"
+  ],
+  "Which reef builder is a colony of tiny animals?": [
+    "چھوٹے جانوروں کی کون سی آبادی سمندری چٹان بناتی ہے؟",
+    "مرجان",
+    "مد و جزر",
+    "سمندری رو",
+    "نمکیات کی مقدار"
+  ],
+  "The Gulf Stream is an example of what?": [
+    "گلف اسٹریم کس کی مثال ہے؟",
+    "سمندری رو",
+    "مد و جزر",
+    "سونامی",
+    "گہرے پانی کا اوپر آنا"
+  ],
+  "Which ocean is encircled by the Ring of Fire?": [
+    "رنگ آف فائر کس سمندر کے گرد ہے؟",
+    "بحرالکاہل",
+    "بحر ہند",
+    "بحر اوقیانوس",
+    "بحر منجمد شمالی"
+  ],
+  "What measures the concentration of dissolved salts in water?": [
+    "پانی میں حل شدہ نمک کی مقدار کا پیمانہ کیا ہے؟",
+    "نمکیات کی مقدار",
+    "گدلا پن",
+    "تیزابیت",
+    "گہرائی"
+  ],
+  "An underwater earthquake can trigger which series of long waves?": [
+    "زیر آب زلزلے سے لمبی لہروں کا کون سا سلسلہ بن سکتا ہے؟",
+    "سونامی",
+    "مد و جزر",
+    "سمندری رو",
+    "گہرے پانی کا اوپر آنا"
+  ],
+  "Where is Challenger Deep located?": [
+    "چیلنجر ڈیپ کہاں واقع ہے؟",
+    "مریانا کھائی",
+    "جاوا کھائی",
+    "پورٹو ریکو کھائی",
+    "ٹونگا کھائی"
+  ],
+  "What brings cold, nutrient-rich deep water to the surface along a coast?": [
+    "ساحل پر گہرائی سے غذائیت بھرا ٹھنڈا پانی کس عمل سے اوپر آتا ہے؟",
+    "گہرے پانی کا اوپر آنا",
+    "مد و جزر",
+    "نمکیات کی مقدار",
+    "سونامی"
+  ],
+  "Which city is the capital of Khyber Pakhtunkhwa?": [
+    "خیبر پختونخوا کا دارالحکومت کون سا شہر ہے؟",
+    "پشاور",
+    "گوادر",
+    "ملتان",
+    "سیالکوٹ"
+  ],
+  "Which port city sits on the Makran coast?": [
+    "مکران کے ساحل پر کون سا بندرگاہی شہر ہے؟",
+    "گوادر",
+    "پشاور",
+    "ملتان",
+    "سیالکوٹ"
+  ],
+  "Which province contains Rawalpindi and Murree?": [
+    "راولپنڈی اور مری کس صوبے میں ہیں؟",
+    "پنجاب",
+    "سندھ",
+    "بلوچستان",
+    "خیبر پختونخوا"
+  ],
+  "In which province is the Indus Delta?": [
+    "دریائے سندھ کا ڈیلٹا کس صوبے میں ہے؟",
+    "سندھ",
+    "پنجاب",
+    "بلوچستان",
+    "خیبر پختونخوا"
+  ],
+  "Which city is home to the shrine of Shah Rukn-e-Alam?": [
+    "شاہ رکن عالم کا مزار کس شہر میں ہے؟",
+    "ملتان",
+    "پشاور",
+    "سیالکوٹ",
+    "فیصل آباد"
+  ],
+  "Which city is famous for hand-stitched football exports?": [
+    "ہاتھ سے سلے فٹ بال کی برآمد کے لیے کون سا شہر مشہور ہے؟",
+    "سیالکوٹ",
+    "پشاور",
+    "گوادر",
+    "ملتان"
+  ],
+  "Which town lends its name to a famous Salt Range mine?": [
+    "سالٹ رینج کی مشہور کان کا نام کس قصبے پر ہے؟",
+    "کھیوڑہ",
+    "پشاور",
+    "ملتان",
+    "سیالکوٹ"
+  ],
+  "Which textile city was once called Lyallpur?": [
+    "کپڑے کی صنعت کا کون سا شہر پہلے لائل پور کہلاتا تھا؟",
+    "فیصل آباد",
+    "پشاور",
+    "ملتان",
+    "سیالکوٹ"
+  ],
+  "Which gardens share a UNESCO listing with Lahore Fort?": [
+    "لاہور کے قلعے کے ساتھ کون سے باغ یونیسکو کی فہرست میں ہیں؟",
+    "شالامار باغ",
+    "نشاط باغ",
+    "باغ جناح لاہور",
+    "جناح گارڈنز فیصل آباد"
+  ],
+  "Which ancient city near Islamabad includes the ruins of Sirkap?": [
+    "اسلام آباد کے قریب کس قدیم شہر میں سرکپ کے کھنڈرات ہیں؟",
+    "ٹیکسلا",
+    "تخت بھائی",
+    "مکلی",
+    "قلعہ روہتاس"
+  ],
+  "Which Buddhist monastery stands on a hill near Mardan?": [
+    "مردان کے قریب پہاڑی پر کون سی بدھ خانقاہ ہے؟",
+    "تخت بھائی",
+    "شالامار باغ",
+    "مکلی",
+    "قلعہ روہتاس"
+  ],
+  "Which historic cemetery is renowned for its carved tombs in Sindh?": [
+    "سندھ کا کون سا تاریخی قبرستان تراشے ہوئے مقبروں کے لیے مشہور ہے؟",
+    "مکلی",
+    "ٹیکسلا",
+    "تخت بھائی",
+    "قلعہ روہتاس"
+  ],
+  "Which fort near Dina contains the Sohail Gate?": [
+    "دینہ کے قریب کس قلعے میں سہیل دروازہ ہے؟",
+    "قلعہ روہتاس",
+    "شالامار باغ",
+    "تخت بھائی",
+    "مکلی"
+  ],
+  "Which community celebrates Chilam Joshi in Chitral?": [
+    "چترال میں چلم جوشی کون سی برادری مناتی ہے؟",
+    "کالاش",
+    "بلتی",
+    "ہزارہ",
+    "براہوی"
+  ],
+  "Which traditional practice tracks the Sun and stars in the Chitral valleys?": [
+    "چترال کی وادیوں میں سورج اور ستاروں کا مشاہدہ کس روایت کا حصہ ہے؟",
+    "سوری جاگیک",
+    "بسنت",
+    "اتن",
+    "دھمال"
+  ],
+  "Which ancient cultural region is associated with Buddhist art at Taxila?": [
+    "ٹیکسلا کا بدھ فن کس قدیم ثقافتی علاقے سے وابستہ ہے؟",
+    "گندھارا",
+    "مکران",
+    "تھر",
+    "پوٹھوہار"
+  ],
+  "How many wheels do two tricycles have together?": [
+    "دو تین پہیوں والی سائیکلوں کے کل کتنے پہیے ہیں؟",
+    "۶",
+    "۴",
+    "۸",
+    "۹"
+  ],
+  "Which moon is the largest in our solar system?": [
+    "نظام شمسی کا سب سے بڑا چاند کون سا ہے؟",
+    "گینی میڈ",
+    "ٹائٹن",
+    "یوروپا",
+    "ٹرائٹن"
+  ],
+  "Which city lies across the Ravi from Shahdara Bagh?": [
+    "شاہدرہ باغ سے دریائے راوی کے پار کون سا شہر ہے؟",
+    "لاہور",
+    "کراچی",
+    "کوئٹہ",
+    "سکھر"
+  ],
+  "How many months are in a year?": [
+    "ایک سال میں کتنے مہینے ہوتے ہیں؟",
+    "۱۲",
+    "۷",
+    "۱۰",
+    "۱۴"
+  ]
+}

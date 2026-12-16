@@ -1,0 +1,11 @@
+{
+  "name": "quizjive",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13.0" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate-artifact.mjs",
+    "test": "npm run build && npm run validate && node scripts/brand.mjs && node scripts/test.mjs && node scripts/mixes.mjs && node scripts/authored.mjs"
+  }
+}

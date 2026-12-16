@@ -1,0 +1,2700 @@
+[
+  {
+    "key": "kids",
+    "label": "Juniors",
+    "categories": [
+      {
+        "name": "Animal Parade",
+        "tiers": [
+          [
+            [
+              "This pet says “meow.”",
+              "Cat",
+              "Dog",
+              "Rabbit",
+              "Parrot"
+            ],
+            [
+              "Which animal barks?",
+              "Dog",
+              "Cat",
+              "Duck",
+              "Horse"
+            ],
+            [
+              "Which animal says “quack”?",
+              "Duck",
+              "Cow",
+              "Pig",
+              "Goat"
+            ],
+            [
+              "Which farm animal says “moo”?",
+              "Cow",
+              "Sheep",
+              "Horse",
+              "Hen"
+            ]
+          ],
+          [
+            [
+              "This big animal has a trunk.",
+              "Elephant",
+              "Giraffe",
+              "Hippopotamus",
+              "Zebra"
+            ],
+            [
+              "What animal makes honey?",
+              "Honeybee",
+              "Butterfly",
+              "Ladybug",
+              "Grasshopper"
+            ],
+            [
+              "What animal has black and white stripes?",
+              "Zebra",
+              "Giraffe",
+              "Camel",
+              "Hippopotamus"
+            ],
+            [
+              "Which animal carries its baby in a pouch?",
+              "Kangaroo",
+              "Tiger",
+              "Otter",
+              "Panda"
+            ]
+          ],
+          [
+            [
+              "A baby frog that swims with a tail is called this.",
+              "Tadpole",
+              "Gosling",
+              "Duckling",
+              "Caterpillar"
+            ],
+            [
+              "What do we call a baby sheep?",
+              "Lamb",
+              "Calf",
+              "Foal",
+              "Kid"
+            ],
+            [
+              "Which bird cannot fly but is a great swimmer?",
+              "Penguin",
+              "Eagle",
+              "Sparrow",
+              "Parrot"
+            ],
+            [
+              "What does a butterfly caterpillar turn into after it leaves its chrysalis?",
+              "Butterfly",
+              "Bee",
+              "Grasshopper",
+              "Dragonfly"
+            ]
+          ],
+          [
+            [
+              "This is the fastest land animal.",
+              "Cheetah",
+              "Lion",
+              "Ostrich",
+              "Kangaroo"
+            ],
+            [
+              "Which of these animals grazes on grass?",
+              "Zebra",
+              "Lion",
+              "Eagle",
+              "Crocodile"
+            ],
+            [
+              "What is a group of lions called?",
+              "Pride",
+              "Herd",
+              "Pod",
+              "Flock"
+            ],
+            [
+              "Which mammal lays eggs and has a duck-like bill?",
+              "Platypus",
+              "Beaver",
+              "Otter",
+              "Capybara"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Party Time",
+        "tiers": [
+          [
+            [
+              "You blow these out on a birthday cake.",
+              "Candles",
+              "Party hats",
+              "Confetti",
+              "Gift bows"
+            ],
+            [
+              "What do you wrap around a gift and tie in a bow?",
+              "Ribbon",
+              "Spoon",
+              "Plate",
+              "Candle"
+            ],
+            [
+              "What do you put on your head at a party, often shaped like a cone?",
+              "Party hat",
+              "Party plate",
+              "Gift bag",
+              "Balloon"
+            ],
+            [
+              "What do people usually sing just before the birthday candles are blown out?",
+              "Happy Birthday",
+              "Jingle Bells",
+              "Twinkle, Twinkle, Little Star",
+              "Row, Row, Row Your Boat"
+            ]
+          ],
+          [
+            [
+              "This sweet, frozen treat often comes in a cone.",
+              "Ice cream",
+              "Popcorn",
+              "Pretzels",
+              "Hot chocolate"
+            ],
+            [
+              "What do you call paper cut into tiny pieces and tossed at parties?",
+              "Confetti",
+              "Chalk",
+              "Tinsel",
+              "Thread"
+            ],
+            [
+              "What topping is spread over many birthday cakes?",
+              "Frosting",
+              "Ketchup",
+              "Mustard",
+              "Gravy"
+            ],
+            [
+              "What do you call a decorated container filled with treats that players try to break open?",
+              "Piñata",
+              "Napkin",
+              "Lantern",
+              "Tablecloth"
+            ]
+          ],
+          [
+            [
+              "This game asks you to freeze when the music stops.",
+              "Freeze dance",
+              "Hide-and-seek",
+              "Simon Says",
+              "Duck, Duck, Goose"
+            ],
+            [
+              "What number comes next when you count 5, 10, 15, 20?",
+              "25",
+              "21",
+              "22",
+              "30"
+            ],
+            [
+              "If six red balloons and four blue balloons are tied together, how many are there?",
+              "10",
+              "8",
+              "9",
+              "12"
+            ],
+            [
+              "How many sides does a triangle-shaped party hat decoration have?",
+              "3",
+              "2",
+              "4",
+              "5"
+            ]
+          ],
+          [
+            [
+              "Five guests each get two balloons. How many balloons do you need?",
+              "10",
+              "7",
+              "12",
+              "15"
+            ],
+            [
+              "There are four kids. Each has one cupcake. How many more cupcakes are needed for each kid to have two?",
+              "4",
+              "2",
+              "5",
+              "6"
+            ],
+            [
+              "A party starts at 2:00 and ends at 4:00. How many hours does it last?",
+              "2",
+              "1",
+              "3",
+              "4"
+            ],
+            [
+              "You have ten party hats. You give away four, then give away two more. How many are left?",
+              "4",
+              "2",
+              "6",
+              "8"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Storybook Shelf",
+        "tiers": [
+          [
+            [
+              "This girl loses a glass slipper at a ball.",
+              "Cinderella",
+              "Snow White",
+              "Rapunzel",
+              "Sleeping Beauty"
+            ],
+            [
+              "Who climbed a beanstalk and met a giant?",
+              "Jack",
+              "Peter Pan",
+              "Humpty Dumpty",
+              "The Gingerbread Man"
+            ],
+            [
+              "Which princess is famous for having very long hair in a tower?",
+              "Rapunzel",
+              "Cinderella",
+              "Snow White",
+              "Belle"
+            ],
+            [
+              "What did Snow White bite before falling into a deep sleep?",
+              "Apple",
+              "Pear",
+              "Peach",
+              "Plum"
+            ]
+          ],
+          [
+            [
+              "This little girl visits Grandma and meets a wolf.",
+              "Little Red Riding Hood",
+              "Goldilocks",
+              "Little Bo-Peep",
+              "Alice"
+            ],
+            [
+              "What kind of house do Hansel and Gretel find in the woods?",
+              "A house made of sweets",
+              "A house made of ice",
+              "A house made of leaves",
+              "A house made of glass"
+            ],
+            [
+              "Which fairy-tale character pricks her finger on a spindle?",
+              "Sleeping Beauty",
+              "Little Red Riding Hood",
+              "Goldilocks",
+              "The Little Mermaid"
+            ],
+            [
+              "Who blows down the straw and stick houses in The Three Little Pigs?",
+              "The wolf",
+              "The fox",
+              "The bear",
+              "The dog"
+            ]
+          ],
+          [
+            [
+              "Goldilocks tastes three bowls of this food.",
+              "Porridge",
+              "Soup",
+              "Pudding",
+              "Yogurt"
+            ],
+            [
+              "What did the ugly duckling grow up to be?",
+              "Swan",
+              "Goose",
+              "Peacock",
+              "Eagle"
+            ],
+            [
+              "In the story, which puppet’s nose grows when he tells a lie?",
+              "Pinocchio",
+              "Peter Pan",
+              "Humpty Dumpty",
+              "The Gingerbread Man"
+            ],
+            [
+              "What does the Gingerbread Man try to cross near the end of the story?",
+              "River",
+              "Mountain",
+              "Forest",
+              "Desert"
+            ]
+          ],
+          [
+            [
+              "The third little pig builds a house out of these.",
+              "Bricks",
+              "Straw",
+              "Sticks",
+              "Paper"
+            ],
+            [
+              "Which of the three bears had the chair that Goldilocks broke?",
+              "Baby Bear",
+              "Mama Bear",
+              "Papa Bear",
+              "Grandpa Bear"
+            ],
+            [
+              "Which animal wins the race in The Tortoise and the Hare?",
+              "Tortoise",
+              "Hare",
+              "Fox",
+              "Squirrel"
+            ],
+            [
+              "In The Princess and the Pea, what is hidden beneath the mattresses?",
+              "Pea",
+              "Bean",
+              "Marble",
+              "Button"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "My First Science",
+        "tiers": [
+          [
+            [
+              "This bright star warms Earth in the daytime.",
+              "The Sun",
+              "The Moon",
+              "Mars",
+              "Saturn"
+            ],
+            [
+              "Which planet do we live on?",
+              "Earth",
+              "Mars",
+              "Venus",
+              "Jupiter"
+            ],
+            [
+              "What goes around Earth and shines by reflecting sunlight?",
+              "The Moon",
+              "Mars",
+              "A rainbow",
+              "A cloud"
+            ],
+            [
+              "What do we call water that falls from clouds as drops?",
+              "Rain",
+              "Fog",
+              "Frost",
+              "Steam"
+            ]
+          ],
+          [
+            [
+              "This is what water turns into when it freezes.",
+              "Ice",
+              "Steam",
+              "Fog",
+              "Sand"
+            ],
+            [
+              "Which planet is nicknamed the Red Planet?",
+              "Mars",
+              "Earth",
+              "Neptune",
+              "Saturn"
+            ],
+            [
+              "Which body part pumps blood around your body?",
+              "Heart",
+              "Brain",
+              "Stomach",
+              "Lung"
+            ],
+            [
+              "Which sense do you use to tell if something is sweet?",
+              "Taste",
+              "Smell",
+              "Touch",
+              "Hearing"
+            ]
+          ],
+          [
+            [
+              "This planet is famous for its wide, icy rings.",
+              "Saturn",
+              "Mars",
+              "Mercury",
+              "Venus"
+            ],
+            [
+              "A puddle dries as its water goes into the air. What is this called?",
+              "Evaporation",
+              "Freezing",
+              "Melting",
+              "Condensation"
+            ],
+            [
+              "What force pulls a dropped ball toward Earth?",
+              "Gravity",
+              "Friction",
+              "Electricity",
+              "Light"
+            ],
+            [
+              "What instrument helps you see very small things up close?",
+              "Microscope",
+              "Telescope",
+              "Thermometer",
+              "Compass"
+            ]
+          ],
+          [
+            [
+              "This is the largest planet in our solar system.",
+              "Jupiter",
+              "Earth",
+              "Neptune",
+              "Saturn"
+            ],
+            [
+              "Which planet is closest to the Sun?",
+              "Mercury",
+              "Venus",
+              "Mars",
+              "Earth"
+            ],
+            [
+              "How many planets orbit the Sun in our solar system?",
+              "8",
+              "7",
+              "9",
+              "10"
+            ],
+            [
+              "Which object would a magnet usually pick up?",
+              "A steel paper clip",
+              "A wooden spoon",
+              "A rubber band",
+              "A plastic cup"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Little Explorers",
+        "tiers": [
+          [
+            [
+              "Where can you build a sandcastle by the sea?",
+              "Beach",
+              "Mountain",
+              "River",
+              "Valley"
+            ],
+            [
+              "Which landform has a high peak to climb?",
+              "Mountain",
+              "Beach",
+              "River",
+              "Desert"
+            ]
+          ],
+          [
+            [
+              "What flows in a channel toward a lake or sea?",
+              "River",
+              "Mountain",
+              "Desert",
+              "Valley"
+            ],
+            [
+              "What is land with water all around it?",
+              "Island",
+              "Mountain",
+              "River",
+              "Valley"
+            ]
+          ],
+          [
+            [
+              "Where does very little rain fall?",
+              "Desert",
+              "Beach",
+              "River",
+              "Waterfall"
+            ],
+            [
+              "What do we call water tumbling over a cliff?",
+              "Waterfall",
+              "Mountain",
+              "Desert",
+              "Valley"
+            ]
+          ],
+          [
+            [
+              "What is the low land between hills called?",
+              "Valley",
+              "Mountain",
+              "Island",
+              "Peninsula"
+            ],
+            [
+              "Which land has water on three sides?",
+              "Peninsula",
+              "Mountain",
+              "Island",
+              "Valley"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Shape Detectives",
+        "tiers": [
+          [
+            [
+              "Which flat shape looks like a coin’s face?",
+              "Circle",
+              "Triangle",
+              "Square",
+              "Rectangle"
+            ],
+            [
+              "Which shape has three corners?",
+              "Triangle",
+              "Circle",
+              "Square",
+              "Pentagon"
+            ]
+          ],
+          [
+            [
+              "Which flat shape has four equal sides and four square corners?",
+              "Square",
+              "Circle",
+              "Triangle",
+              "Pentagon"
+            ],
+            [
+              "A door is taller than it is wide. What shape is its flat front usually?",
+              "Rectangle",
+              "Circle",
+              "Triangle",
+              "Square"
+            ]
+          ],
+          [
+            [
+              "Which solid looks like a regular game die?",
+              "Cube",
+              "Sphere",
+              "Circle",
+              "Rectangle"
+            ],
+            [
+              "Which solid is shaped like a round ball?",
+              "Sphere",
+              "Cube",
+              "Square",
+              "Rectangle"
+            ]
+          ],
+          [
+            [
+              "Which flat shape has five sides?",
+              "Pentagon",
+              "Triangle",
+              "Square",
+              "Hexagon"
+            ],
+            [
+              "Which shape fits a six-sided honeycomb cell?",
+              "Hexagon",
+              "Triangle",
+              "Square",
+              "Pentagon"
+            ]
+          ]
+        ]
+      }
+    ],
+    "tie": [
+      [
+        "How many legs does a spider have?",
+        "8",
+        "4",
+        "6",
+        "10"
+      ],
+      [
+        "How many months are in a year?",
+        "12",
+        "7",
+        "10",
+        "14"
+      ],
+      [
+        "How many minutes are in an hour?",
+        "60",
+        "30",
+        "45",
+        "100"
+      ],
+      [
+        "How many legs does an adult insect have?",
+        "6",
+        "4",
+        "8",
+        "10"
+      ],
+      [
+        "How many wheels do two tricycles have together?",
+        "6",
+        "4",
+        "8",
+        "9"
+      ]
+    ]
+  },
+  {
+    "key": "adults",
+    "label": "Mixed Bag",
+    "categories": [
+      {
+        "name": "Screen Time",
+        "tiers": [
+          [
+            [
+              "In this animated film, a clownfish dad named Marlin crosses the ocean to rescue his son from a dentist’s fish tank.",
+              "Finding Nemo",
+              "Finding Dory",
+              "Shark Tale",
+              "The Little Mermaid"
+            ],
+            [
+              "Which animated film stars a snowman named Olaf?",
+              "Frozen",
+              "Moana",
+              "Tangled",
+              "Encanto"
+            ],
+            [
+              "Which Pixar character is a cowboy toy?",
+              "Woody",
+              "Buzz",
+              "Rex",
+              "Hamm"
+            ],
+            [
+              "What kind of animal is the title character in Kung Fu Panda?",
+              "Giant panda",
+              "Red panda",
+              "Tiger",
+              "Crane"
+            ]
+          ],
+          [
+            [
+              "In The Office, this regional manager runs Dunder Mifflin’s Scranton branch for most of the series.",
+              "Michael Scott",
+              "Dwight Schrute",
+              "Jim Halpert",
+              "Darryl Philbin"
+            ],
+            [
+              "What is the name of the coffee shop in Friends?",
+              "Central Perk",
+              "Luke’s Diner",
+              "Monk’s Café",
+              "The Peach Pit"
+            ],
+            [
+              "Which series features a baking competition under a white tent in Britain?",
+              "The Great British Bake Off",
+              "MasterChef",
+              "Nailed It!",
+              "Top Chef"
+            ],
+            [
+              "What is the name of the fictional Indiana town in Stranger Things?",
+              "Hawkins",
+              "Riverdale",
+              "Sunnydale",
+              "Stars Hollow"
+            ]
+          ],
+          [
+            [
+              "In Black Panther, this fictional country is home to T’Challa.",
+              "Wakanda",
+              "Genovia",
+              "Latveria",
+              "Sokovia"
+            ],
+            [
+              "In The Lord of the Rings films, what is the name of Frodo’s wizard friend in grey?",
+              "Gandalf",
+              "Elrond",
+              "Aragorn",
+              "Boromir"
+            ],
+            [
+              "What alias does Walter White use in Breaking Bad?",
+              "Heisenberg",
+              "Saul Goodman",
+              "Gus Fring",
+              "Cap’n Cook"
+            ],
+            [
+              "Which film features the fictional African nation of Zamunda?",
+              "Coming to America",
+              "The Lion King",
+              "Black Panther",
+              "District 9"
+            ]
+          ],
+          [
+            [
+              "This 2019 film directed by Bong Joon Ho won the Academy Award for Best Picture.",
+              "Parasite",
+              "Minari",
+              "Roma",
+              "Burning"
+            ],
+            [
+              "Which director made Inception and Interstellar?",
+              "Christopher Nolan",
+              "Denis Villeneuve",
+              "James Cameron",
+              "David Fincher"
+            ],
+            [
+              "Which studio made the animated film Spirited Away?",
+              "Studio Ghibli",
+              "Pixar",
+              "DreamWorks",
+              "Laika"
+            ],
+            [
+              "Who directed Get Out and Us?",
+              "Jordan Peele",
+              "Ryan Coogler",
+              "Ava DuVernay",
+              "Spike Lee"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Games & Gadgets",
+        "tiers": [
+          [
+            [
+              "This block-building game features Creepers and a world called the Nether.",
+              "Minecraft",
+              "Roblox",
+              "Terraria",
+              "Stardew Valley"
+            ],
+            [
+              "What Nintendo character wears a red cap with an M?",
+              "Mario",
+              "Luigi",
+              "Link",
+              "Kirby"
+            ],
+            [
+              "Which video game series features Pikachu?",
+              "Pokémon",
+              "Animal Crossing",
+              "Splatoon",
+              "Sonic the Hedgehog"
+            ],
+            [
+              "Which game has players stack falling blocks and clear full rows?",
+              "Tetris",
+              "Sudoku",
+              "Minesweeper",
+              "Solitaire"
+            ]
+          ],
+          [
+            [
+              "In Mario Kart, this spiny item typically chases down the racer in first place.",
+              "Blue shell / Spiny Shell",
+              "Green Shell",
+              "Banana Peel",
+              "Bob-omb"
+            ],
+            [
+              "What does a QR code usually look like?",
+              "A square of small black and white blocks",
+              "A line of red dots",
+              "A circle of arrows",
+              "A strip of letters"
+            ],
+            [
+              "When a padlock is shown beside a browser’s web address, what does it usually indicate?",
+              "An encrypted connection to the site",
+              "A password is saved",
+              "The page is offline",
+              "The page has been bookmarked"
+            ],
+            [
+              "Which company first released the PlayStation?",
+              "Sony",
+              "Nintendo",
+              "Sega",
+              "Microsoft"
+            ]
+          ],
+          [
+            [
+              "On a standard US Windows keyboard, this shortcut typically pastes copied text.",
+              "Ctrl+V",
+              "Ctrl+C",
+              "Ctrl+X",
+              "Ctrl+Z"
+            ],
+            [
+              "What does the “P” in PDF stand for?",
+              "Portable",
+              "Printed",
+              "Pixel",
+              "Personal"
+            ],
+            [
+              "In computing, what does RAM stand for?",
+              "Random Access Memory",
+              "Read Access Mode",
+              "Rapid Action Module",
+              "Remote App Manager"
+            ],
+            [
+              "What wireless technology is named after a historical Danish king?",
+              "Bluetooth",
+              "Wi-Fi",
+              "NFC",
+              "Infrared"
+            ]
+          ],
+          [
+            [
+              "A web address is often called a URL. What does URL stand for?",
+              "Uniform Resource Locator",
+              "Universal Routing Link",
+              "Unified Resource List",
+              "User Request Location"
+            ],
+            [
+              "What is the name for a Tetris piece made of four connected squares?",
+              "Tetromino",
+              "Pentomino",
+              "Domino",
+              "Hexomino"
+            ],
+            [
+              "Which 1980 arcade game has four ghosts named Blinky, Pinky, Inky, and Clyde?",
+              "Pac-Man",
+              "Donkey Kong",
+              "Galaga",
+              "Frogger"
+            ],
+            [
+              "In the web address prefix HTTPS, what does the final S stand for?",
+              "Secure",
+              "Standard",
+              "Server",
+              "Stream"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Food Passport",
+        "tiers": [
+          [
+            [
+              "This fruit is the main ingredient in guacamole.",
+              "Avocado",
+              "Cucumber",
+              "Tomatillo",
+              "Green pepper"
+            ],
+            [
+              "What fruit is traditionally squeezed to make lemonade?",
+              "Lemon",
+              "Lime",
+              "Orange",
+              "Grapefruit"
+            ],
+            [
+              "Which fruit is dried to make a prune?",
+              "Plum",
+              "Apricot",
+              "Peach",
+              "Cherry"
+            ],
+            [
+              "Which beans are roasted and ground to make chocolate?",
+              "Cacao beans",
+              "Coffee beans",
+              "Vanilla beans",
+              "Soybeans"
+            ]
+          ],
+          [
+            [
+              "Traditional hummus is typically made with this legume.",
+              "Chickpea / garbanzo bean",
+              "Lentil",
+              "Black bean",
+              "Split pea"
+            ],
+            [
+              "What main ingredient gives traditional green pesto most of its color?",
+              "Basil",
+              "Parsley",
+              "Mint",
+              "Spinach"
+            ],
+            [
+              "Burrata originated in which country?",
+              "Italy",
+              "France",
+              "Spain",
+              "Greece"
+            ],
+            [
+              "Which Japanese soup uses fermented soybean paste for its namesake ingredient?",
+              "Miso soup",
+              "Tom yum",
+              "Pho",
+              "Borscht"
+            ]
+          ],
+          [
+            [
+              "This Korean dish is often made with fermented napa cabbage and chili.",
+              "Kimchi",
+              "Miso soup",
+              "Pad Thai",
+              "Pho"
+            ],
+            [
+              "What is the main ingredient in falafel made in the common chickpea style?",
+              "Chickpeas",
+              "Black beans",
+              "Green lentils",
+              "Split peas"
+            ],
+            [
+              "What is the thin pastry used in many versions of baklava?",
+              "Phyllo",
+              "Shortcrust",
+              "Choux",
+              "Puff pastry"
+            ],
+            [
+              "What spice comes from the dried stigmas of a crocus?",
+              "Saffron",
+              "Turmeric",
+              "Cardamom",
+              "Cumin"
+            ]
+          ],
+          [
+            [
+              "This Spanish rice dish takes its name from the pan it’s cooked in.",
+              "Paella",
+              "Risotto",
+              "Jambalaya",
+              "Pilaf"
+            ],
+            [
+              "What Japanese term describes the savory taste commonly associated with glutamate?",
+              "Umami",
+              "Matcha",
+              "Miso",
+              "Tamari"
+            ],
+            [
+              "What is the name of the Indian technique of briefly frying spices in hot oil or ghee to release their flavor?",
+              "Tempering",
+              "Braising",
+              "Poaching",
+              "Blanching"
+            ],
+            [
+              "What French term means vegetables cut into thin matchsticks?",
+              "Julienne",
+              "Brunoise",
+              "Chiffonade",
+              "Concassé"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Around the World",
+        "tiers": [
+          [
+            [
+              "This city is home to the Eiffel Tower.",
+              "Paris",
+              "Rome",
+              "Berlin",
+              "Madrid"
+            ],
+            [
+              "Which city is home to the Colosseum?",
+              "Rome",
+              "Athens",
+              "Madrid",
+              "Lisbon"
+            ],
+            [
+              "Which country is shaped like a boot extending into the Mediterranean?",
+              "Italy",
+              "Portugal",
+              "Greece",
+              "Spain"
+            ],
+            [
+              "In what country would you find the Great Pyramid of Giza?",
+              "Egypt",
+              "Jordan",
+              "Morocco",
+              "Turkey"
+            ]
+          ],
+          [
+            [
+              "In the common seven-continent model, this is the only continent that shares its name with a country.",
+              "Australia",
+              "Asia",
+              "Africa",
+              "Europe"
+            ],
+            [
+              "Which country is home to the Taj Mahal?",
+              "India",
+              "Pakistan",
+              "Nepal",
+              "Bangladesh"
+            ],
+            [
+              "What is the largest ocean on Earth?",
+              "Pacific Ocean",
+              "Atlantic Ocean",
+              "Indian Ocean",
+              "Arctic Ocean"
+            ],
+            [
+              "What is the capital of Japan?",
+              "Tokyo",
+              "Kyoto",
+              "Osaka",
+              "Sapporo"
+            ]
+          ],
+          [
+            [
+              "This strait links the Atlantic Ocean to the Mediterranean Sea, between Spain and Morocco.",
+              "Strait of Gibraltar",
+              "Strait of Hormuz",
+              "Bering Strait",
+              "English Channel"
+            ],
+            [
+              "Which European river flows through Vienna and Budapest?",
+              "Danube",
+              "Rhine",
+              "Seine",
+              "Thames"
+            ],
+            [
+              "Which African country has a Mediterranean coastline and the city of Alexandria?",
+              "Egypt",
+              "Kenya",
+              "Ethiopia",
+              "Senegal"
+            ],
+            [
+              "Which country is home to the archaeological site of Machu Picchu?",
+              "Peru",
+              "Bolivia",
+              "Ecuador",
+              "Chile"
+            ]
+          ],
+          [
+            [
+              "This city, the capital of New Zealand, sits at the southern tip of the North Island.",
+              "Wellington",
+              "Auckland",
+              "Christchurch",
+              "Dunedin"
+            ],
+            [
+              "What is the capital of Canada?",
+              "Ottawa",
+              "Toronto",
+              "Vancouver",
+              "Montreal"
+            ],
+            [
+              "Which country has the cities Porto and Lisbon?",
+              "Portugal",
+              "Spain",
+              "Italy",
+              "France"
+            ],
+            [
+              "Which narrow waterway separates the European and Asian sides of Istanbul?",
+              "Bosphorus",
+              "English Channel",
+              "Bering Strait",
+              "Strait of Gibraltar"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Space Lab",
+        "tiers": [
+          [
+            [
+              "Which planet has the hottest surface?",
+              "Venus",
+              "Mercury",
+              "Mars",
+              "Earth"
+            ],
+            [
+              "Which planet orbits farthest from the Sun?",
+              "Neptune",
+              "Uranus",
+              "Jupiter",
+              "Saturn"
+            ]
+          ],
+          [
+            [
+              "Which planet has moons named Phobos and Deimos?",
+              "Mars",
+              "Jupiter",
+              "Saturn",
+              "Earth"
+            ],
+            [
+              "The Great Red Spot is a storm on which planet?",
+              "Jupiter",
+              "Neptune",
+              "Mars",
+              "Uranus"
+            ]
+          ],
+          [
+            [
+              "Which ice giant rotates almost on its side?",
+              "Uranus",
+              "Neptune",
+              "Jupiter",
+              "Saturn"
+            ],
+            [
+              "Which planet does Titan orbit?",
+              "Saturn",
+              "Neptune",
+              "Jupiter",
+              "Uranus"
+            ]
+          ],
+          [
+            [
+              "Which planet completes an orbit in about 88 Earth days?",
+              "Mercury",
+              "Venus",
+              "Mars",
+              "Earth"
+            ],
+            [
+              "Which planet has the greatest average density?",
+              "Earth",
+              "Mercury",
+              "Jupiter",
+              "Venus"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Ocean Science",
+        "tiers": [
+          [
+            [
+              "What is the regular rise and fall of sea level called?",
+              "Tides",
+              "Current",
+              "Tsunami",
+              "Upwelling"
+            ],
+            [
+              "Which reef builder is a colony of tiny animals?",
+              "Coral",
+              "Tides",
+              "Current",
+              "Salinity"
+            ]
+          ],
+          [
+            [
+              "The Gulf Stream is an example of what?",
+              "Current",
+              "Tides",
+              "Tsunami",
+              "Upwelling"
+            ],
+            [
+              "Which ocean is encircled by the Ring of Fire?",
+              "Pacific",
+              "Indian",
+              "Atlantic",
+              "Arctic"
+            ]
+          ],
+          [
+            [
+              "What measures the concentration of dissolved salts in water?",
+              "Salinity",
+              "Turbidity",
+              "Acidity",
+              "Depth"
+            ],
+            [
+              "An underwater earthquake can trigger which series of long waves?",
+              "Tsunami",
+              "Tides",
+              "Current",
+              "Upwelling"
+            ]
+          ],
+          [
+            [
+              "Where is Challenger Deep located?",
+              "Mariana Trench",
+              "Java Trench",
+              "Puerto Rico Trench",
+              "Tonga Trench"
+            ],
+            [
+              "What brings cold, nutrient-rich deep water to the surface along a coast?",
+              "Upwelling",
+              "Tides",
+              "Salinity",
+              "Tsunami"
+            ]
+          ]
+        ]
+      }
+    ],
+    "tie": [
+      [
+        "How many squares are on a standard chessboard?",
+        "64",
+        "49",
+        "72",
+        "100"
+      ],
+      [
+        "How many letters are in the standard English alphabet?",
+        "26",
+        "24",
+        "25",
+        "27"
+      ],
+      [
+        "How many seconds are in five minutes?",
+        "300",
+        "150",
+        "250",
+        "500"
+      ],
+      [
+        "How many zeroes are in one million?",
+        "6",
+        "5",
+        "7",
+        "8"
+      ],
+      [
+        "Which moon is the largest in our solar system?",
+        "Ganymede",
+        "Titan",
+        "Europa",
+        "Triton"
+      ]
+    ]
+  },
+  {
+    "key": "classic",
+    "label": "Pakistan",
+    "categories": [
+      {
+        "name": "Places & Landmarks",
+        "tiers": [
+          [
+            [
+              "What is the capital of Pakistan?",
+              "Islamabad",
+              "Lahore",
+              "Karachi",
+              "Quetta"
+            ],
+            [
+              "Which Pakistani city is the capital of Sindh?",
+              "Karachi",
+              "Hyderabad",
+              "Sukkur",
+              "Larkana"
+            ],
+            [
+              "What sea lies south of Pakistan?",
+              "Arabian Sea",
+              "Red Sea",
+              "Black Sea",
+              "Caspian Sea"
+            ],
+            [
+              "In which city is the Badshahi Mosque?",
+              "Lahore",
+              "Peshawar",
+              "Multan",
+              "Islamabad"
+            ]
+          ],
+          [
+            [
+              "Which province covers the largest area in Pakistan?",
+              "Balochistan",
+              "Punjab",
+              "Sindh",
+              "Khyber Pakhtunkhwa"
+            ],
+            [
+              "What is Pakistan’s highest mountain?",
+              "K2",
+              "Nanga Parbat",
+              "Rakaposhi",
+              "Tirich Mir"
+            ],
+            [
+              "Which city is home to the Faisal Mosque?",
+              "Islamabad",
+              "Lahore",
+              "Karachi",
+              "Gwadar"
+            ],
+            [
+              "Which river is known as the Sindhu or Darya-e-Sindh?",
+              "Indus",
+              "Jhelum",
+              "Chenab",
+              "Ravi"
+            ]
+          ],
+          [
+            [
+              "Which ancient Indus Valley city lies near Larkana in Sindh?",
+              "Mohenjo-daro",
+              "Harappa",
+              "Taxila",
+              "Takht-i-Bahi"
+            ],
+            [
+              "Which city is the capital of Balochistan?",
+              "Quetta",
+              "Gwadar",
+              "Turbat",
+              "Khuzdar"
+            ],
+            [
+              "Which mountain pass historically linked Peshawar’s valley with Afghanistan?",
+              "Khyber Pass",
+              "Bolan Pass",
+              "Lowari Pass",
+              "Khunjerab Pass"
+            ],
+            [
+              "Which district is home to Pakistan’s largest salt mine?",
+              "Jhelum",
+              "Lahore",
+              "Sialkot",
+              "Kasur"
+            ]
+          ],
+          [
+            [
+              "Which Sindh city lies near one of the world’s largest historic burial grounds?",
+              "Thatta",
+              "Sukkur",
+              "Shikarpur",
+              "Larkana"
+            ],
+            [
+              "In which mountain range is K2?",
+              "Karakoram",
+              "Hindu Kush",
+              "Sulaiman Range",
+              "Salt Range"
+            ],
+            [
+              "Which ruler built the great 16th-century fort near Dina?",
+              "Sher Shah Suri",
+              "Akbar",
+              "Shah Jahan",
+              "Jahangir"
+            ],
+            [
+              "Which province contains the ancient Buddhist monastery ruins near Mardan?",
+              "Khyber Pakhtunkhwa",
+              "Punjab",
+              "Sindh",
+              "Balochistan"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "History & Symbols",
+        "tiers": [
+          [
+            [
+              "On which date is Pakistan’s Independence Day celebrated?",
+              "14 August",
+              "23 March",
+              "25 December",
+              "9 November"
+            ],
+            [
+              "Who is known as Quaid-e-Azam?",
+              "Muhammad Ali Jinnah",
+              "Allama Iqbal",
+              "Liaquat Ali Khan",
+              "Sir Syed Ahmad Khan"
+            ],
+            [
+              "Which animal is Pakistan’s national animal?",
+              "Markhor",
+              "Snow leopard",
+              "Chinkara",
+              "Blackbuck"
+            ],
+            [
+              "Which is Pakistan’s national language?",
+              "Urdu",
+              "Punjabi",
+              "Sindhi",
+              "Pashto"
+            ]
+          ],
+          [
+            [
+              "In which year did Pakistan become independent?",
+              "1947",
+              "1940",
+              "1956",
+              "1973"
+            ],
+            [
+              "Which is Pakistan’s national flower?",
+              "Jasmine",
+              "Rose",
+              "Lotus",
+              "Marigold"
+            ],
+            [
+              "Which date is celebrated as Pakistan Day?",
+              "23 March",
+              "14 August",
+              "6 September",
+              "25 December"
+            ],
+            [
+              "Which two shapes are on the green field of Pakistan’s flag?",
+              "A crescent and star",
+              "A sun and moon",
+              "Two stars",
+              "A crescent and flower"
+            ]
+          ],
+          [
+            [
+              "Who was Pakistan’s first prime minister?",
+              "Liaquat Ali Khan",
+              "Khawaja Nazimuddin",
+              "Muhammad Ali Bogra",
+              "Zulfikar Ali Bhutto"
+            ],
+            [
+              "Which city hosted the meeting associated with the 1940 Pakistan Resolution?",
+              "Lahore",
+              "Karachi",
+              "Dhaka",
+              "Peshawar"
+            ],
+            [
+              "Which tree is Pakistan’s national tree?",
+              "Deodar cedar",
+              "Neem",
+              "Banyan",
+              "Date palm"
+            ],
+            [
+              "Which bird is Pakistan’s national bird?",
+              "Chukar partridge",
+              "Peacock",
+              "Shaheen falcon",
+              "Pigeon"
+            ]
+          ],
+          [
+            [
+              "Who wrote the words of Pakistan’s national anthem?",
+              "Hafeez Jalandhari",
+              "Allama Iqbal",
+              "Faiz Ahmed Faiz",
+              "Josh Malihabadi"
+            ],
+            [
+              "Who composed the tune of Pakistan’s national anthem?",
+              "Ahmed G. Chagla",
+              "Sohail Rana",
+              "Nisar Bazmi",
+              "Khwaja Khurshid Anwar"
+            ],
+            [
+              "In which year did Pakistan’s first constitution take effect?",
+              "1956",
+              "1947",
+              "1962",
+              "1973"
+            ],
+            [
+              "Who introduced the Objectives Resolution in Pakistan’s Constituent Assembly in 1949?",
+              "Liaquat Ali Khan",
+              "Khawaja Nazimuddin",
+              "Muhammad Ali Jinnah",
+              "Iskander Mirza"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Food & Traditions",
+        "tiers": [
+          [
+            [
+              "What is lassi usually made from?",
+              "Yogurt",
+              "Coconut water",
+              "Black tea",
+              "Orange juice"
+            ],
+            [
+              "What is the main grain in biryani?",
+              "Rice",
+              "Millet",
+              "Oats",
+              "Barley"
+            ],
+            [
+              "What do people traditionally fly at Basant?",
+              "Kites",
+              "Paper planes",
+              "Helium balloons",
+              "Paper lanterns"
+            ],
+            [
+              "What is the traditional outfit with loose trousers and a long shirt called?",
+              "Shalwar kameez",
+              "Ajrak",
+              "Sherwani",
+              "Peshawari chappal"
+            ]
+          ],
+          [
+            [
+              "Which bread is traditionally served with sarson ka saag?",
+              "Makki ki roti",
+              "Sheermal",
+              "Roghni naan",
+              "Bakarkhani"
+            ],
+            [
+              "What is the main ingredient in chana chaat?",
+              "Chickpeas",
+              "Rice",
+              "Semolina",
+              "Wheat flour"
+            ],
+            [
+              "What is churi or choori in a traditional Punjabi context?",
+              "Crumbled roti mixed with ghee and sugar",
+              "A sour yogurt drink",
+              "A lentil fritter",
+              "A spicy rice dish"
+            ],
+            [
+              "What kind of clothing item is a Peshawari chappal?",
+              "Footwear",
+              "A cap",
+              "A shawl",
+              "A waistcoat"
+            ]
+          ],
+          [
+            [
+              "Chapli kebab is especially associated with which province?",
+              "Khyber Pakhtunkhwa",
+              "Sindh",
+              "Punjab",
+              "Balochistan"
+            ],
+            [
+              "Which traditional textile is especially associated with Sindh and known for block-printed patterns?",
+              "Ajrak",
+              "Pashmina",
+              "Jamdani",
+              "Plain muslin"
+            ],
+            [
+              "Sajji, often made by roasting whole chicken or lamb, is most closely associated with which province?",
+              "Balochistan",
+              "Sindh",
+              "Khyber Pakhtunkhwa",
+              "Punjab"
+            ],
+            [
+              "What is the popular term for the cash gift children often receive at Eid?",
+              "Eidi",
+              "Mehr",
+              "Zakat",
+              "Fitrana"
+            ]
+          ],
+          [
+            [
+              "Who wrote the famous Punjabi verse retelling of Heer Ranjha?",
+              "Waris Shah",
+              "Bulleh Shah",
+              "Sultan Bahu",
+              "Khawaja Ghulam Farid"
+            ],
+            [
+              "Ho Jamalo is a folk song and dance associated chiefly with which region?",
+              "Sindh",
+              "Punjab",
+              "Balochistan",
+              "Gilgit-Baltistan"
+            ],
+            [
+              "What sport is played at the famous Shandur festival?",
+              "Polo",
+              "Kabaddi",
+              "Cricket",
+              "Football"
+            ],
+            [
+              "Which rice dish balances sweet and savory flavors with carrots and raisins and is also popular in northwestern Pakistan?",
+              "Kabuli pulao",
+              "Sindhi biryani",
+              "Zarda",
+              "Khichri"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Pakistan’s Icons",
+        "tiers": [
+          [
+            [
+              "Which sport made Imran Khan a World Cup-winning captain in 1992?",
+              "Cricket",
+              "Field hockey",
+              "Football",
+              "Squash"
+            ],
+            [
+              "Which Pakistani band recorded “Dil Dil Pakistan”?",
+              "Vital Signs",
+              "Junoon",
+              "Strings",
+              "Awaz"
+            ],
+            [
+              "Who was known as Malika-e-Tarannum?",
+              "Noor Jehan",
+              "Nazia Hassan",
+              "Abida Parveen",
+              "Nayyara Noor"
+            ],
+            [
+              "Which sport is Jahangir Khan famous for?",
+              "Squash",
+              "Cricket",
+              "Tennis",
+              "Field hockey"
+            ]
+          ],
+          [
+            [
+              "Which country did Pakistan beat in the 1992 men’s Cricket World Cup final?",
+              "England",
+              "Australia",
+              "Sri Lanka",
+              "New Zealand"
+            ],
+            [
+              "Nusrat Fateh Ali Khan is best known for performing which kind of music?",
+              "Qawwali",
+              "Opera",
+              "Jazz",
+              "Ghazal"
+            ],
+            [
+              "Which singer is associated with the song “Aap Jaisa Koi”?",
+              "Nazia Hassan",
+              "Noor Jehan",
+              "Abida Parveen",
+              "Hadiqa Kiani"
+            ],
+            [
+              "In what event did Arshad Nadeem win gold at the 2024 Paris Olympics?",
+              "Javelin throw",
+              "Discus throw",
+              "Long jump",
+              "Shot put"
+            ]
+          ],
+          [
+            [
+              "Which actor played Dr. Zoya in the PTV classic Dhoop Kinare?",
+              "Marina Khan",
+              "Shehnaz Sheikh",
+              "Bushra Ansari",
+              "Badar Khalil"
+            ],
+            [
+              "Which country did Pakistan beat in the 2009 men’s T20 World Cup final?",
+              "Sri Lanka",
+              "India",
+              "England",
+              "Australia"
+            ],
+            [
+              "Who sang “Ko Ko Korina” for the film Armaan?",
+              "Ahmed Rushdi",
+              "Mehdi Hassan",
+              "Alam Lohar",
+              "Sohail Rana"
+            ],
+            [
+              "Who wrote the PTV dramas Tanhaiyaan and Ankahi?",
+              "Haseena Moin",
+              "Fatima Surayya Bajia",
+              "Bano Qudsia",
+              "Umera Ahmed"
+            ]
+          ],
+          [
+            [
+              "Which country did Pakistan defeat in the 2017 ICC Champions Trophy final?",
+              "India",
+              "England",
+              "South Africa",
+              "Sri Lanka"
+            ],
+            [
+              "Which Pakistani band released a hit rock anthem linked to the 1996 Cricket World Cup?",
+              "Junoon",
+              "Vital Signs",
+              "Strings",
+              "Awaz"
+            ],
+            [
+              "Who won the 1979 Nobel Prize in Physics as Pakistan’s first Nobel laureate?",
+              "Abdus Salam",
+              "Abdul Qadeer Khan",
+              "Salimuzzaman Siddiqui",
+              "Ishfaq Ahmad"
+            ],
+            [
+              "Which Pakistani bowler was player of the match in the 1992 men’s Cricket World Cup final?",
+              "Wasim Akram",
+              "Waqar Younis",
+              "Aaqib Javed",
+              "Mushtaq Ahmed"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Pakistan Atlas",
+        "tiers": [
+          [
+            [
+              "Which city is the capital of Khyber Pakhtunkhwa?",
+              "Peshawar",
+              "Gwadar",
+              "Multan",
+              "Sialkot"
+            ],
+            [
+              "Which port city sits on the Makran coast?",
+              "Gwadar",
+              "Peshawar",
+              "Multan",
+              "Sialkot"
+            ]
+          ],
+          [
+            [
+              "Which province contains Rawalpindi and Murree?",
+              "Punjab",
+              "Sindh",
+              "Balochistan",
+              "Khyber Pakhtunkhwa"
+            ],
+            [
+              "In which province is the Indus Delta?",
+              "Sindh",
+              "Punjab",
+              "Balochistan",
+              "Khyber Pakhtunkhwa"
+            ]
+          ],
+          [
+            [
+              "Which city is home to the shrine of Shah Rukn-e-Alam?",
+              "Multan",
+              "Peshawar",
+              "Sialkot",
+              "Faisalabad"
+            ],
+            [
+              "Which city is famous for hand-stitched football exports?",
+              "Sialkot",
+              "Peshawar",
+              "Gwadar",
+              "Multan"
+            ]
+          ],
+          [
+            [
+              "Which town lends its name to a famous Salt Range mine?",
+              "Khewra",
+              "Peshawar",
+              "Multan",
+              "Sialkot"
+            ],
+            [
+              "Which textile city was once called Lyallpur?",
+              "Faisalabad",
+              "Peshawar",
+              "Multan",
+              "Sialkot"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Living Heritage",
+        "tiers": [
+          [
+            [
+              "Which gardens share a UNESCO listing with Lahore Fort?",
+              "Shalamar Gardens",
+              "Nishat Bagh",
+              "Bagh-e-Jinnah",
+              "Jinnah Gardens"
+            ],
+            [
+              "Which ancient city near Islamabad includes the ruins of Sirkap?",
+              "Taxila",
+              "Takht-i-Bahi",
+              "Makli",
+              "Rohtas Fort"
+            ]
+          ],
+          [
+            [
+              "Which Buddhist monastery stands on a hill near Mardan?",
+              "Takht-i-Bahi",
+              "Shalamar Gardens",
+              "Makli",
+              "Rohtas Fort"
+            ],
+            [
+              "Which historic cemetery is renowned for its carved tombs in Sindh?",
+              "Makli",
+              "Taxila",
+              "Takht-i-Bahi",
+              "Rohtas Fort"
+            ]
+          ],
+          [
+            [
+              "Which fort near Dina contains the Sohail Gate?",
+              "Rohtas Fort",
+              "Shalamar Gardens",
+              "Takht-i-Bahi",
+              "Makli"
+            ],
+            [
+              "Which community celebrates Chilam Joshi in Chitral?",
+              "Kalasha",
+              "Balti",
+              "Hazara",
+              "Brahui"
+            ]
+          ],
+          [
+            [
+              "Which traditional practice tracks the Sun and stars in the Chitral valleys?",
+              "Suri Jagek",
+              "Basant",
+              "Attan",
+              "Dhamal"
+            ],
+            [
+              "Which ancient cultural region is associated with Buddhist art at Taxila?",
+              "Gandhara",
+              "Makran",
+              "Thar",
+              "Pothohar"
+            ]
+          ]
+        ]
+      }
+    ],
+    "tie": [
+      [
+        "How many provinces does Pakistan have?",
+        "4",
+        "3",
+        "5",
+        "6"
+      ],
+      [
+        "What is the currency of Pakistan?",
+        "Pakistani rupee",
+        "Taka",
+        "Riyal",
+        "Dinar"
+      ],
+      [
+        "Who is recognized as Pakistan’s national poet?",
+        "Allama Iqbal",
+        "Faiz Ahmed Faiz",
+        "Mirza Ghalib",
+        "Ahmad Faraz"
+      ],
+      [
+        "In which city is the Minar-e-Pakistan?",
+        "Lahore",
+        "Karachi",
+        "Islamabad",
+        "Sialkot"
+      ],
+      [
+        "Which city lies across the Ravi from Shahdara Bagh?",
+        "Lahore",
+        "Karachi",
+        "Quetta",
+        "Sukkur"
+      ]
+    ]
+  },
+  {
+    "key": "dramas",
+    "label": "Pakistani Dramas",
+    "categories": [
+      {
+        "name": "PTV Classics",
+        "tiers": [
+          [
+            [
+              "Which PTV classic tells the story of sisters Zara and Sanya?",
+              "Tanhaiyaan",
+              "Ankahi",
+              "Waris",
+              "Dhoop Kinare"
+            ],
+            [
+              "Which classic centers on doctors in a Karachi hospital?",
+              "Dhoop Kinare",
+              "Waris",
+              "Alif Noon",
+              "Ankahi"
+            ],
+            [
+              "In which PTV series did Zakoota Jin and Bill Batori appear?",
+              "Ainak Wala Jin",
+              "Tanhaiyaan",
+              "Ankahi",
+              "Alif Noon"
+            ],
+            [
+              "Which series follows three friends who join the Pakistan Army?",
+              "Alpha Bravo Charlie",
+              "Waris",
+              "Dhoop Kinare",
+              "Parchaiyan"
+            ],
+            [
+              "Which comedy featured the contrasting friends Allan and Nannha?",
+              "Alif Noon",
+              "Aangan Terha",
+              "Ankahi",
+              "Taleem-e-Balighan"
+            ]
+          ],
+          [
+            [
+              "What kind of family is at the center of the PTV serial Waris?",
+              "A landowning family",
+              "A family of doctors",
+              "A family of musicians",
+              "A family of actors"
+            ],
+            [
+              "Which actress played Dr. Zoya in Dhoop Kinare?",
+              "Marina Khan",
+              "Shehnaz Sheikh",
+              "Badar Khalil",
+              "Sahira Kazmi"
+            ],
+            [
+              "Who played Sana Murad in Ankahi?",
+              "Shehnaz Sheikh",
+              "Marina Khan",
+              "Azra Sherwani",
+              "Bushra Ansari"
+            ],
+            [
+              "In Tanhaiyaan, which city do the sisters move to when they go to live with their aunt?",
+              "Karachi",
+              "Lahore",
+              "Multan",
+              "Peshawar"
+            ],
+            [
+              "Why is the genie sent to Earth at the start of Ainak Wala Jin?",
+              "To get his eyesight fixed",
+              "To find a missing book",
+              "To learn how to fly",
+              "To become a teacher"
+            ]
+          ],
+          [
+            [
+              "What was the title of the 2012 follow-up to Tanhaiyaan?",
+              "Tanhaiyan Naye Silsilay",
+              "Suno Chanda 2",
+              "Fairy Tale 2",
+              "Khuda Aur Mohabbat 3"
+            ],
+            [
+              "What is the name of Sana Murad’s younger brother in Ankahi?",
+              "Jibran",
+              "Faraz",
+              "Timmy",
+              "Mobi"
+            ],
+            [
+              "Which actor played Dr. Ahmer opposite Dr. Zoya in Dhoop Kinare?",
+              "Rahat Kazmi",
+              "Javed Sheikh",
+              "Asif Raza Mir",
+              "Qazi Wajid"
+            ],
+            [
+              "Who directed the army drama Alpha Bravo Charlie?",
+              "Shoaib Mansoor",
+              "Shahzad Khalil",
+              "Sahira Kazmi",
+              "Nadeem Baig"
+            ],
+            [
+              "Who played Nannha in the PTV comedy Alif Noon?",
+              "Rafi Khawar",
+              "Kamal Ahmed Rizvi",
+              "Saleem Nasir",
+              "Jamshed Ansari"
+            ]
+          ],
+          [
+            [
+              "Which Henry James novel was adapted into the PTV drama Parchaiyan?",
+              "The Portrait of a Lady",
+              "The Golden Bowl",
+              "The Ambassadors",
+              "Washington Square"
+            ],
+            [
+              "Who wrote the classic satire Taleem-e-Balighan?",
+              "Khawaja Moinuddin",
+              "Haseena Moin",
+              "Saima Akram Chaudhry",
+              "Umera Ahmed"
+            ],
+            [
+              "Who played Qutbuddin Qabacha in Tanhaiyaan?",
+              "Behroze Sabzwari",
+              "Jamshed Ansari",
+              "Asif Raza Mir",
+              "Qazi Wajid"
+            ],
+            [
+              "Who played Captain Kashif Kirmani in Alpha Bravo Charlie?",
+              "Abdullah Mehmood",
+              "Rahat Kazmi",
+              "Firdous Jamal",
+              "Mehboob Alam"
+            ],
+            [
+              "Ankahi was co-directed by Shoaib Mansoor and which other director?",
+              "Mohsin Ali",
+              "Shahzad Khalil",
+              "Sahira Kazmi",
+              "Sarmad Khoosat"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Modern Hits",
+        "tiers": [
+          [
+            [
+              "Which drama features Khirad as its lead character?",
+              "Humsafar",
+              "Parizaad",
+              "Jaan Nisar",
+              "Waris"
+            ],
+            [
+              "Kashaf and Zaroon are the central couple in which drama?",
+              "Zindagi Gulzar Hai",
+              "Tere Bin",
+              "Pyarey Afzal",
+              "Suno Chanda"
+            ],
+            [
+              "Which romantic drama pairs Meerab with Murtasim?",
+              "Tere Bin",
+              "Khaani",
+              "Diyar-e-Dil",
+              "Fairy Tale"
+            ],
+            [
+              "In which Ramadan comedy do Arsal and Jiya clash in a joint family?",
+              "Suno Chanda",
+              "Ishq Jalebi",
+              "Chupke Chupke",
+              "Fairy Tale"
+            ],
+            [
+              "Which drama follows cousins Meenu and Faazi?",
+              "Chupke Chupke",
+              "Suno Chanda",
+              "Ishq Jalebi",
+              "Jaan Nisar"
+            ]
+          ],
+          [
+            [
+              "Which drama features Dr. Zubia and Dr. Asfandyar?",
+              "Yaqeen Ka Safar",
+              "Udaari",
+              "Mann Mayal",
+              "Zindagi Gulzar Hai"
+            ],
+            [
+              "Which drama follows gaming enthusiast Mustafa and studious Sharjeena?",
+              "Kabhi Main Kabhi Tum",
+              "Parwarish",
+              "Ishq Murshid",
+              "Meem Se Mohabbat"
+            ],
+            [
+              "Which HUM drama follows Umeed and Farjaad?",
+              "Fairy Tale",
+              "Meem Se Mohabbat",
+              "Chupke Chupke",
+              "Suno Chanda"
+            ],
+            [
+              "Which drama brings a joint family together around Muhammad Boota’s catering business?",
+              "Ishq Jalebi",
+              "Suno Chanda",
+              "Chupke Chupke",
+              "Fairy Tale"
+            ],
+            [
+              "Which drama features Roshi meeting Talha during an internship?",
+              "Meem Se Mohabbat",
+              "Parwarish",
+              "Tere Bin",
+              "Jaan Nisar"
+            ]
+          ],
+          [
+            [
+              "In which drama does Afzal write secret letters to express his feelings?",
+              "Pyarey Afzal",
+              "Jaan-e-Jahan",
+              "Parizaad",
+              "Khaani"
+            ],
+            [
+              "Which drama follows Dua and Nosherwan Ghaznavi?",
+              "Jaan Nisar",
+              "Jaan-e-Jahan",
+              "Khaani",
+              "Tere Bin"
+            ],
+            [
+              "Which drama features Arsh and Ameera?",
+              "Udaari",
+              "Yaqeen Ka Safar",
+              "Diyar-e-Dil",
+              "Mann Mayal"
+            ],
+            [
+              "Which drama features Manahil and Salahuddin?",
+              "Mann Mayal",
+              "Udaari",
+              "Diyar-e-Dil",
+              "Jaan Nisar"
+            ],
+            [
+              "Which drama features Zubia and Saim, played by Dananeer Mobeen and Khushhal Khan?",
+              "Muhabbat Gumshuda Meri",
+              "Meem Se Mohabbat",
+              "Yaqeen Ka Safar",
+              "Fairy Tale"
+            ]
+          ],
+          [
+            [
+              "In Parizaad, what subject does Parizaad initially tutor a neighbor in?",
+              "Urdu",
+              "Physics",
+              "Mathematics",
+              "History"
+            ],
+            [
+              "What is Wali’s ambition in Parwarish?",
+              "To make a career in music",
+              "To become a doctor",
+              "To become a pilot",
+              "To own a hotel"
+            ],
+            [
+              "What is Khaani’s real name in the drama of the same name?",
+              "Sanam Khan",
+              "Raima Khan",
+              "Dua",
+              "Mahnoor"
+            ],
+            [
+              "In Khuda Aur Mohabbat season 3, who falls in love with Mahi?",
+              "Farhad",
+              "Mir Hadi",
+              "Nosherwan",
+              "Shamsher"
+            ],
+            [
+              "Who is Hania to Roomi in Meray Paas Tum Ho?",
+              "His teacher",
+              "His sister",
+              "His aunt",
+              "His neighbor"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Stars & Roles",
+        "tiers": [
+          [
+            [
+              "Who played Khirad in Humsafar?",
+              "Mahira Khan",
+              "Sanam Saeed",
+              "Yumna Zaidi",
+              "Ayeza Khan"
+            ],
+            [
+              "Who played Kashaf in Zindagi Gulzar Hai?",
+              "Sanam Saeed",
+              "Sanam Baloch",
+              "Maya Ali",
+              "Sajal Aly"
+            ],
+            [
+              "Who played Mustafa in Kabhi Main Kabhi Tum?",
+              "Fahad Mustafa",
+              "Fawad Khan",
+              "Wahaj Ali",
+              "Humayun Saeed"
+            ],
+            [
+              "Who played Danish in Meray Paas Tum Ho?",
+              "Humayun Saeed",
+              "Adnan Siddiqui",
+              "Danish Taimoor",
+              "Fahad Mustafa"
+            ],
+            [
+              "Who played Murtasim in Tere Bin?",
+              "Wahaj Ali",
+              "Bilal Abbas Khan",
+              "Ahad Raza Mir",
+              "Ahmed Ali Akbar"
+            ]
+          ],
+          [
+            [
+              "Who played the title character in Parizaad?",
+              "Ahmed Ali Akbar",
+              "Imran Ashraf",
+              "Bilal Abbas Khan",
+              "Hamza Ali Abbasi"
+            ],
+            [
+              "Who plays Shibra in Ishq Murshid?",
+              "Durefishan Saleem",
+              "Hiba Bukhari",
+              "Sehar Khan",
+              "Hania Aamir"
+            ],
+            [
+              "Which actress plays Umeed in Fairy Tale?",
+              "Sehar Khan",
+              "Aena Khan",
+              "Iqra Aziz",
+              "Aina Asif"
+            ],
+            [
+              "Who plays Roshi in Meem Se Mohabbat?",
+              "Dananeer Mobeen",
+              "Aina Asif",
+              "Hania Aamir",
+              "Hiba Bukhari"
+            ],
+            [
+              "Who played Mir Hadi in Khaani?",
+              "Feroze Khan",
+              "Danish Taimoor",
+              "Haroon Shahid",
+              "Wahaj Ali"
+            ]
+          ],
+          [
+            [
+              "Who plays Wali opposite Farah in Diyar-e-Dil?",
+              "Osman Khalid Butt",
+              "Farhan Saeed",
+              "Imran Ashraf",
+              "Hamza Sohail"
+            ],
+            [
+              "Who plays Mehak opposite Shamsher in Kaisi Teri Khudgarzi?",
+              "Durefishan Saleem",
+              "Sana Javed",
+              "Hiba Bukhari",
+              "Yumna Zaidi"
+            ],
+            [
+              "Who plays Shahana in Suno Chanda?",
+              "Nadia Afgan",
+              "Samina Ahmad",
+              "Farah Shah",
+              "Tara Mahmood"
+            ],
+            [
+              "Who plays Jahangir, Wali’s father, in Parwarish?",
+              "Naumaan Ijaz",
+              "Javed Sheikh",
+              "Sajid Hasan",
+              "Arshad Mahmood"
+            ],
+            [
+              "Who plays Shehram in Jaan-e-Jahan?",
+              "Hamza Ali Abbasi",
+              "Hamza Sohail",
+              "Fahad Mustafa",
+              "Danish Taimoor"
+            ]
+          ],
+          [
+            [
+              "Who played Haya in Tere Bin?",
+              "Sabeena Farooq",
+              "Hira Soomro",
+              "Yumna Zaidi",
+              "Fazila Qazi"
+            ],
+            [
+              "Who plays Rubab, Adeel’s boss, in Kabhi Main Kabhi Tum?",
+              "Naeema Butt",
+              "Maya Khan",
+              "Bushra Ansari",
+              "Hania Aamir"
+            ],
+            [
+              "Who plays Mohid, Talha’s young son, in Meem Se Mohabbat?",
+              "Abu Huraira",
+              "Sami Khan",
+              "Shees Sajji Gul",
+              "Aadi Khan"
+            ],
+            [
+              "Who played Roomi, Danish and Mehwish’s son, in Meray Paas Tum Ho?",
+              "Shees Sajji Gul",
+              "Abu Huraira",
+              "Sami Khan",
+              "Aadi Khan"
+            ],
+            [
+              "Who plays Mishi in Chupke Chupke?",
+              "Aymen Saleem",
+              "Ayeza Khan",
+              "Mira Sethi",
+              "Hira Soomro"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Behind the Scenes",
+        "tiers": [
+          [
+            [
+              "Who sang the famous Humsafar title track?",
+              "Quratulain Baloch",
+              "Hadiqa Kiani",
+              "Nayyara Noor",
+              "Aima Baig"
+            ],
+            [
+              "Who sang the Meray Paas Tum Ho title song?",
+              "Rahat Fateh Ali Khan",
+              "Ali Zafar",
+              "Sahir Ali Bagga",
+              "Atif Aslam"
+            ],
+            [
+              "Which drama uses the title track “Tera Mera Hai Pyar Amar”?",
+              "Ishq Murshid",
+              "Tere Bin",
+              "Khaani",
+              "Jaan Nisar"
+            ],
+            [
+              "Which drama features the song “Chal Diye Tum Kahan”?",
+              "Kabhi Main Kabhi Tum",
+              "Parwarish",
+              "Meem Se Mohabbat",
+              "Fairy Tale"
+            ],
+            [
+              "Who wrote the novel behind Parizaad?",
+              "Hashim Nadeem",
+              "Umera Ahmed",
+              "Farhat Ishtiaq",
+              "Khalil-ur-Rehman Qamar"
+            ]
+          ],
+          [
+            [
+              "Who wrote the novel that Humsafar was adapted from?",
+              "Farhat Ishtiaq",
+              "Umera Ahmed",
+              "Haseena Moin",
+              "Asma Nabeel"
+            ],
+            [
+              "Who wrote Zindagi Gulzar Hai?",
+              "Umera Ahmed",
+              "Farhat Ishtiaq",
+              "Saima Akram Chaudhry",
+              "Haseena Moin"
+            ],
+            [
+              "Who directed Humsafar?",
+              "Sarmad Khoosat",
+              "Nadeem Baig",
+              "Farooq Rind",
+              "Shahzad Kashmiri"
+            ],
+            [
+              "Who wrote the drama Meray Paas Tum Ho?",
+              "Khalil-ur-Rehman Qamar",
+              "Farhat Ishtiaq",
+              "Hashim Nadeem",
+              "Radain Shah"
+            ],
+            [
+              "Who wrote Suno Chanda and Ishq Jalebi?",
+              "Saima Akram Chaudhry",
+              "Nooran Makhdoom",
+              "Sarah Majeed",
+              "Kiran Siddiqui"
+            ]
+          ],
+          [
+            [
+              "Who directed Ishq Murshid?",
+              "Farooq Rind",
+              "Shahzad Kashmiri",
+              "Badar Mehmood",
+              "Anjum Shehzad"
+            ],
+            [
+              "Who wrote Tere Bin, starring Yumna Zaidi and Wahaj Ali?",
+              "Nooran Makhdoom",
+              "Farhat Ishtiaq",
+              "Rehana Aftab",
+              "Asma Nabeel"
+            ],
+            [
+              "Who directed both Pyarey Afzal and Meray Paas Tum Ho?",
+              "Nadeem Baig",
+              "Sarmad Khoosat",
+              "Siraj ul Haq",
+              "Mohsin Mirza"
+            ],
+            [
+              "Who directed the 1980s hospital drama Dhoop Kinare?",
+              "Sahira Kazmi",
+              "Sultana Siddiqui",
+              "Shahzad Khalil",
+              "Marina Khan"
+            ],
+            [
+              "Which group is credited with the vocals for “Chal Diye Tum Kahan”?",
+              "AUR",
+              "Jal",
+              "Fuzön",
+              "Strings"
+            ]
+          ],
+          [
+            [
+              "Who wrote the ghazal used as Humsafar’s theme?",
+              "Naseer Turabi",
+              "Faiz Ahmed Faiz",
+              "Ahmed Faraz",
+              "Parveen Shakir"
+            ],
+            [
+              "Who composed Khaani’s original soundtrack?",
+              "Sahir Ali Bagga",
+              "Shani Arshad",
+              "Ahmed Jahanzeb",
+              "Naveed Naushad"
+            ],
+            [
+              "Who wrote Fairy Tale 2?",
+              "Sarah Majeed",
+              "Farhat Ishtiaq",
+              "Saima Akram Chaudhry",
+              "Kiran Siddiqui"
+            ],
+            [
+              "Who directed Khuda Aur Mohabbat season 3?",
+              "Syed Wajahat Hussain",
+              "Siraj ul Haq",
+              "Badar Mehmood",
+              "Ali Hassan"
+            ],
+            [
+              "Who directed Parizaad?",
+              "Shahzad Kashmiri",
+              "Farooq Rind",
+              "Sarmad Khoosat",
+              "Aehsun Talish"
+            ]
+          ]
+        ]
+      }
+    ],
+    "tie": [
+      [
+        "In Ishq Murshid, what name does Shahmeer use when he disguises himself?",
+        "Fazal Bakhsh",
+        "Mir Hadi",
+        "Arsal",
+        "Basim"
+      ],
+      [
+        "What career does Maya want in Parwarish?",
+        "Doctor",
+        "Journalist",
+        "Musician",
+        "Lawyer"
+      ],
+      [
+        "Who wrote Khaani?",
+        "Asma Nabeel",
+        "Nooran Makhdoom",
+        "Umera Ahmed",
+        "Rehana Aftab"
+      ],
+      [
+        "Which singer performed the Dhoop Kinare song “Hansi Khanakti Hui”?",
+        "Nayyara Noor",
+        "Tina Sani",
+        "Hadiqa Kiani",
+        "Abida Parveen"
+      ],
+      [
+        "Who played Shamsher in Kaisi Teri Khudgarzi?",
+        "Danish Taimoor",
+        "Feroze Khan",
+        "Wahaj Ali",
+        "Bilal Abbas Khan"
+      ]
+    ]
+  }
+]
