@@ -2378,5 +2378,957 @@
     "۷",
     "۱۰",
     "۱۴"
+  ],
+  "Which vehicle runs on railway tracks?": [
+    "کون سی سواری پٹری پر چلتی ہے؟",
+    "ریل گاڑی",
+    "کشتی",
+    "ہوائی جہاز",
+    "ہیلی کاپٹر"
+  ],
+  "Which one can you row across a pond?": [
+    "تالاب پار کرنے کے لیے چپو سے کیا چلا سکتے ہیں؟",
+    "کشتی",
+    "سائیکل",
+    "آبدوز",
+    "تین پہیوں والی سائیکل"
+  ],
+  "Which two-wheeler moves when you pedal?": [
+    "پیڈل چلانے سے کون سی دو پہیوں والی سواری چلتی ہے؟",
+    "سائیکل",
+    "ہوائی جہاز",
+    "ہیلی کاپٹر",
+    "گرم ہوا کا غبارہ"
+  ],
+  "Which vehicle has wings and takes off from a runway?": [
+    "کون سی سواری پروں کی مدد سے رن وے سے اڑتی ہے؟",
+    "ہوائی جہاز",
+    "آبدوز",
+    "تین پہیوں والی سائیکل",
+    "ریل گاڑی"
+  ],
+  "Which vessel can travel deep under the sea?": [
+    "کون سی سواری سمندر کی گہرائی میں سفر کر سکتی ہے؟",
+    "آبدوز",
+    "ہیلی کاپٹر",
+    "گرم ہوا کا غبارہ",
+    "کشتی"
+  ],
+  "Which aircraft has long blades spinning above it?": [
+    "کس ہوائی سواری کے اوپر لمبے پر گھومتے ہیں؟",
+    "ہیلی کاپٹر",
+    "تین پہیوں والی سائیکل",
+    "ریل گاڑی",
+    "سائیکل"
+  ],
+  "Which pedal ride has one front wheel and two back wheels?": [
+    "کس سواری کے آگے ایک اور پیچھے دو پہیے اور چلانے کے لیے پیڈل ہیں؟",
+    "تین پہیوں والی سائیکل",
+    "گرم ہوا کا غبارہ",
+    "کشتی",
+    "ہوائی جہاز"
+  ],
+  "Which ride lifts a basket by heating the air above it?": [
+    "کون سی سواری ٹوکری کے اوپر ہوا گرم کر کے اوپر اٹھتی ہے؟",
+    "گرم ہوا کا غبارہ",
+    "ریل گاڑی",
+    "سائیکل",
+    "آبدوز"
+  ],
+  "Who bakes bread to sell?": [
+    "فروخت کے لیے روٹی کون پکاتا ہے؟",
+    "نان بائی",
+    "استاد",
+    "آگ بجھانے والا",
+    "جانوروں کا ڈاکٹر"
+  ],
+  "Who gives lessons to a class at school?": [
+    "اسکول میں بچوں کو سبق کون پڑھاتا ہے؟",
+    "استاد",
+    "دانتوں کا ڈاکٹر",
+    "لائبریرین",
+    "درزی"
+  ],
+  "Who checks your teeth for cavities?": [
+    "دانتوں میں کیڑا کون دیکھتا ہے؟",
+    "دانتوں کا ڈاکٹر",
+    "آگ بجھانے والا",
+    "جانوروں کا ڈاکٹر",
+    "معمار"
+  ],
+  "Who uses a big hose to put out a house fire?": [
+    "گھر کی آگ بجھانے کے لیے بڑا پائپ کون استعمال کرتا ہے؟",
+    "آگ بجھانے والا",
+    "لائبریرین",
+    "درزی",
+    "نان بائی"
+  ],
+  "Who helps you borrow books at the library?": [
+    "لائبریری سے کتابیں لینے میں کون مدد کرتا ہے؟",
+    "لائبریرین",
+    "جانوروں کا ڈاکٹر",
+    "معمار",
+    "استاد"
+  ],
+  "Who treats a sick kitten?": [
+    "بیمار بلی کے بچے کا علاج کون کرتا ہے؟",
+    "جانوروں کا ڈاکٹر",
+    "درزی",
+    "نان بائی",
+    "دانتوں کا ڈاکٹر"
+  ],
+  "Who measures you to sew a new suit?": [
+    "نیا سوٹ سینے کے لیے ناپ کون لیتا ہے؟",
+    "درزی",
+    "معمار",
+    "استاد",
+    "آگ بجھانے والا"
+  ],
+  "Who designs a building before it is built?": [
+    "عمارت بننے سے پہلے اس کا نقشہ کون تیار کرتا ہے؟",
+    "معمار",
+    "نان بائی",
+    "دانتوں کا ڈاکٹر",
+    "لائبریرین"
+  ],
+  "Which crunchy orange root might a rabbit nibble?": [
+    "خرگوش کون سی نارنجی اور کرکری جڑ کتر سکتا ہے؟",
+    "گاجر",
+    "اسٹرابیری",
+    "کدو",
+    "کیکٹس"
+  ],
+  "Which red berry has tiny specks like seeds on the outside?": [
+    "کس سرخ بیری کی سطح پر چھوٹے چھوٹے بیج جیسے دانے ہوتے ہیں؟",
+    "اسٹرابیری",
+    "سورج مکھی",
+    "مٹر",
+    "آلو"
+  ],
+  "Which tall yellow flower has the sun in its name?": [
+    "کس لمبے پیلے پھول کا نام سورج سے ملتا ہے؟",
+    "سورج مکھی",
+    "کدو",
+    "کیکٹس",
+    "مکئی"
+  ],
+  "Which round orange squash can you carve into a lantern?": [
+    "کس گول نارنجی سبزی کو تراش کر لالٹین بنا سکتے ہیں؟",
+    "کدو",
+    "مٹر",
+    "آلو",
+    "گاجر"
+  ],
+  "Which little green ball grows in a row inside a pod?": [
+    "کون سا چھوٹا سبز دانہ پھلی میں قطار میں اگتا ہے؟",
+    "مٹر",
+    "کیکٹس",
+    "مکئی",
+    "اسٹرابیری"
+  ],
+  "Which spiny plant stores water in its thick stem?": [
+    "کون سا کانٹے دار پودا اپنے موٹے تنے میں پانی جمع کرتا ہے؟",
+    "کیکٹس",
+    "آلو",
+    "گاجر",
+    "سورج مکھی"
+  ],
+  "Which underground vegetable has little buds called eyes?": [
+    "زمین کے اندر اگنے والی کس سبزی کی کونپلوں کو آنکھیں کہتے ہیں؟",
+    "آلو",
+    "مکئی",
+    "اسٹرابیری",
+    "کدو"
+  ],
+  "Which crop has rows of kernels on a cob?": [
+    "کس فصل کے بھٹے پر دانوں کی قطاریں ہوتی ہیں؟",
+    "مکئی",
+    "گاجر",
+    "سورج مکھی",
+    "مٹر"
+  ],
+  "How many shoes make one pair?": [
+    "ایک جوڑی میں کتنے جوتے ہوتے ہیں؟",
+    "۲",
+    "۵",
+    "۷",
+    "۸"
+  ],
+  "Count one hand’s fingers and thumb together.": [
+    "ایک ہاتھ کی انگلیاں اور انگوٹھا ملا کر کتنے ہیں؟",
+    "۵",
+    "۶",
+    "۱۲",
+    "۱۵"
+  ],
+  "Three birds land beside three more. How many birds now?": [
+    "تین پرندوں کے پاس تین اور آ بیٹھے۔ اب کتنے ہیں؟",
+    "۶",
+    "۷",
+    "۸",
+    "۹"
+  ],
+  "Nine grapes minus two grapes leaves how many?": [
+    "نو انگوروں میں سے دو نکالیں تو کتنے بچیں گے؟",
+    "۷",
+    "۱۲",
+    "۱۵",
+    "۲"
+  ],
+  "How many eggs are in a dozen?": [
+    "ایک درجن میں کتنے انڈے ہوتے ہیں؟",
+    "۱۲",
+    "۸",
+    "۹",
+    "۵"
+  ],
+  "Double four. What do you get?": [
+    "چار کا دگنا کتنا ہے؟",
+    "۸",
+    "۱۵",
+    "۲",
+    "۶"
+  ],
+  "What comes next in 3, 6, 9, 12, …?": [
+    "۳، ۶، ۹، ۱۲ کے بعد کیا آئے گا؟",
+    "۱۵",
+    "۹",
+    "۵",
+    "۷"
+  ],
+  "You share 18 stickers equally between two friends. How many each?": [
+    "۱۸ اسٹیکر دو دوستوں میں برابر بانٹیں تو ہر ایک کو کتنے ملیں گے؟",
+    "۹",
+    "۲",
+    "۶",
+    "۱۲"
+  ],
+  "How many days are in a week?": [
+    "ایک ہفتے میں کتنے دن ہوتے ہیں؟",
+    "۷",
+    "۵",
+    "۸",
+    "۱۰"
+  ],
+  "Which month comes right after March?": [
+    "مارچ کے فوراً بعد کون سا مہینہ آتا ہے؟",
+    "اپریل",
+    "مئی",
+    "جون",
+    "فروری"
+  ],
+  "Which city is the capital of Spain?": [
+    "اسپین کا دارالحکومت کون سا شہر ہے؟",
+    "میڈرڈ",
+    "برلن",
+    "بینکاک",
+    "انقرہ"
+  ],
+  "Which city is Germany’s capital?": [
+    "جرمنی کا دارالحکومت کون سا شہر ہے؟",
+    "برلن",
+    "سیول",
+    "نیروبی",
+    "برازیلیا"
+  ],
+  "Which city is South Korea’s capital?": [
+    "جنوبی کوریا کا دارالحکومت کون سا شہر ہے؟",
+    "سیول",
+    "بینکاک",
+    "انقرہ",
+    "رباط"
+  ],
+  "Which city is the capital of Thailand?": [
+    "تھائی لینڈ کا دارالحکومت کون سا شہر ہے؟",
+    "بینکاک",
+    "نیروبی",
+    "برازیلیا",
+    "میڈرڈ"
+  ],
+  "Which capital city shares its name with a national park in Kenya?": [
+    "کینیا کے کس دارالحکومت کا نام ایک قومی پارک کا بھی ہے؟",
+    "نیروبی",
+    "انقرہ",
+    "رباط",
+    "برلن"
+  ],
+  "Istanbul is larger, but which city is Türkiye’s capital?": [
+    "استنبول بڑا ہے مگر ترکی کا دارالحکومت کون سا شہر ہے؟",
+    "انقرہ",
+    "برازیلیا",
+    "میڈرڈ",
+    "سیول"
+  ],
+  "Which planned city became Brazil’s capital in 1960?": [
+    "کون سا منصوبہ بند شہر ۱۹۶۰ میں برازیل کا دارالحکومت بنا؟",
+    "برازیلیا",
+    "رباط",
+    "برلن",
+    "بینکاک"
+  ],
+  "Which city on the Atlantic is Morocco’s capital?": [
+    "بحر اوقیانوس کے ساحل پر مراکش کا دارالحکومت کون سا شہر ہے؟",
+    "رباط",
+    "میڈرڈ",
+    "سیول",
+    "نیروبی"
+  ],
+  "Whose flag has a red maple leaf in the center?": [
+    "کس ملک کے پرچم کے درمیان میپل کا سرخ پتا ہے؟",
+    "کینیڈا",
+    "جاپان",
+    "لبنان",
+    "بھوٹان"
+  ],
+  "Which flag is just a red disc on a white field?": [
+    "کس پرچم پر سفید پس منظر میں صرف ایک سرخ دائرہ ہے؟",
+    "جاپان",
+    "برازیل",
+    "نیپال",
+    "جنوبی کوریا"
+  ],
+  "Which flag has a yellow diamond and a blue globe on green?": [
+    "کس سبز پرچم پر زرد لوزی اور نیلا کرہ ہے؟",
+    "برازیل",
+    "لبنان",
+    "بھوٹان",
+    "بیلیز"
+  ],
+  "Which flag shows a green cedar between two red stripes?": [
+    "کس پرچم پر دو سرخ پٹیوں کے درمیان سبز دیودار ہے؟",
+    "لبنان",
+    "نیپال",
+    "جنوبی کوریا",
+    "کینیڈا"
+  ],
+  "Which national flag is made of two stacked triangular pennants?": [
+    "کون سا قومی پرچم اوپر نیچے دو تکونی جھنڈیوں سے بنا ہے؟",
+    "نیپال",
+    "بھوٹان",
+    "بیلیز",
+    "جاپان"
+  ],
+  "Which country’s yellow and orange flag features a white dragon?": [
+    "کس ملک کے زرد اور نارنجی پرچم پر سفید اژدہا ہے؟",
+    "بھوٹان",
+    "جنوبی کوریا",
+    "کینیڈا",
+    "برازیل"
+  ],
+  "Whose flag has four black trigrams around a red and blue circle?": [
+    "کس پرچم پر سرخ اور نیلے دائرے کے گرد سیاہ لکیروں کے چار مجموعے ہیں؟",
+    "جنوبی کوریا",
+    "بیلیز",
+    "جاپان",
+    "لبنان"
+  ],
+  "Which Central American flag depicts two people holding tools beside a shield?": [
+    "وسطی امریکا کے کس پرچم پر ڈھال کے ساتھ دو افراد اوزار تھامے ہوئے ہیں؟",
+    "بیلیز",
+    "کینیڈا",
+    "برازیل",
+    "نیپال"
+  ],
+  "Which country would you visit to walk on the Great Wall near Beijing?": [
+    "بیجنگ کے قریب عظیم دیوار پر چلنے کے لیے کس ملک جائیں گے؟",
+    "چین",
+    "یونان",
+    "اردن",
+    "چلی"
+  ],
+  "Which country is home to the Parthenon in Athens?": [
+    "ایتھنز میں پارتھینون کس ملک میں واقع ہے؟",
+    "یونان",
+    "میکسیکو",
+    "کمبوڈیا",
+    "ایتھوپیا"
+  ],
+  "Where can you visit the Maya city of Chichén Itzá?": [
+    "مایا تہذیب کا شہر چیچن اتزا کس ملک میں ہے؟",
+    "میکسیکو",
+    "اردن",
+    "چلی",
+    "ازبکستان"
+  ],
+  "Which country is home to Petra’s rock-cut Treasury?": [
+    "پیٹرا کی چٹان تراش کر بنائی گئی عمارت الخزنہ کس ملک میں ہے؟",
+    "اردن",
+    "کمبوڈیا",
+    "ایتھوپیا",
+    "چین"
+  ],
+  "In which country is the temple complex of Angkor Wat?": [
+    "انگکور واٹ کے مندر کس ملک میں ہیں؟",
+    "کمبوڈیا",
+    "چلی",
+    "ازبکستان",
+    "یونان"
+  ],
+  "Rapa Nui, famous for its giant moai statues, belongs to which country?": [
+    "موآئی کے بڑے مجسموں والا جزیرہ راپا نوئی کس ملک کا حصہ ہے؟",
+    "چلی",
+    "ایتھوپیا",
+    "چین",
+    "میکسیکو"
+  ],
+  "Which African country has the rock-hewn churches of Lalibela?": [
+    "لالی بیلا کے چٹانوں میں تراشے گئے گرجا گھر کس افریقی ملک میں ہیں؟",
+    "ایتھوپیا",
+    "ازبکستان",
+    "یونان",
+    "اردن"
+  ],
+  "Which country contains Samarkand’s Registan Square?": [
+    "سمرقند کا میدان ریگستان کس ملک میں ہے؟",
+    "ازبکستان",
+    "چین",
+    "میکسیکو",
+    "کمبوڈیا"
+  ],
+  "Which river flows under London’s Tower Bridge?": [
+    "لندن کے ٹاور برج کے نیچے کون سا دریا بہتا ہے؟",
+    "ٹیمز",
+    "نیل",
+    "مسی سپی",
+    "میکونگ"
+  ],
+  "Which river runs through Cairo?": [
+    "قاہرہ سے کون سا دریا گزرتا ہے؟",
+    "نیل",
+    "سین",
+    "ایمازون",
+    "زمبیزی"
+  ],
+  "Which river divides Paris into the Left and Right Banks?": [
+    "کون سا دریا پیرس کو دائیں اور بائیں کناروں میں بانٹتا ہے؟",
+    "سین",
+    "مسی سپی",
+    "میکونگ",
+    "رائن"
+  ],
+  "Which river flows past New Orleans on its way to the Gulf?": [
+    "خلیج کی طرف جاتے ہوئے کون سا دریا نیو اورلینز سے گزرتا ہے؟",
+    "مسی سپی",
+    "ایمازون",
+    "زمبیزی",
+    "ٹیمز"
+  ],
+  "Which South American river carries the most water into the Atlantic?": [
+    "جنوبی امریکا کا کون سا دریا بحر اوقیانوس میں سب سے زیادہ پانی ڈالتا ہے؟",
+    "ایمازون",
+    "میکونگ",
+    "رائن",
+    "نیل"
+  ],
+  "Which river forms a vast delta in southern Vietnam?": [
+    "جنوبی ویت نام میں کون سا دریا بڑا ڈیلٹا بناتا ہے؟",
+    "میکونگ",
+    "زمبیزی",
+    "ٹیمز",
+    "سین"
+  ],
+  "Victoria Falls lies on which river?": [
+    "وکٹوریہ آبشار کس دریا پر ہے؟",
+    "زمبیزی",
+    "رائن",
+    "نیل",
+    "مسی سپی"
+  ],
+  "Which river passes through Basel and Cologne before reaching the Netherlands?": [
+    "کون سا دریا نیدرلینڈز پہنچنے سے پہلے بازل اور کولون سے گزرتا ہے؟",
+    "رائن",
+    "ٹیمز",
+    "سین",
+    "ایمازون"
+  ],
+  "Which direction is halfway between south and west?": [
+    "جنوب اور مغرب کے عین درمیان کون سی سمت ہے؟",
+    "جنوب مغرب",
+    "جنوب مشرق",
+    "شمال مشرق",
+    "شمال مغرب"
+  ],
+  "What is the latitude of the equator?": [
+    "خط استوا کا عرض بلد کتنا ہے؟",
+    "۰ درجے",
+    "۲۳٫۵ درجے",
+    "۴۵ درجے",
+    "۹۰ درجے"
+  ],
+  "What is a cloud that forms at ground level called?": [
+    "زمین کی سطح پر بننے والے بادل کو کیا کہتے ہیں؟",
+    "دھند",
+    "اولے",
+    "اوس",
+    "پالا"
+  ],
+  "What falls from a thunderstorm as balls of ice?": [
+    "گرج چمک والے بادلوں سے برف کے گولوں کی شکل میں کیا گرتا ہے؟",
+    "اولے",
+    "اوس",
+    "پالا",
+    "دھند"
+  ],
+  "What are the tiny liquid drops that form on cool grass overnight?": [
+    "رات بھر ٹھنڈی گھاس پر بننے والے پانی کے ننھے قطروں کو کیا کہتے ہیں؟",
+    "اوس",
+    "پالا",
+    "دھند",
+    "اولے"
+  ],
+  "What icy coating forms when water vapor turns directly to ice on cold surfaces?": [
+    "ٹھنڈی سطح پر آبی بخارات براہ راست برف بن جائیں تو اس تہہ کو کیا کہتے ہیں؟",
+    "پالا",
+    "دھند",
+    "اولے",
+    "اوس"
+  ],
+  "Which clouds look like thin, wispy feathers high in the sky?": [
+    "بلندی پر باریک پروں جیسے بادل کون سے ہیں؟",
+    "سائرس",
+    "کیومولس",
+    "اسٹریٹس",
+    "کیومولونمبس"
+  ],
+  "Which fair-weather clouds look like cotton heaps with flat bases?": [
+    "صاف موسم میں ہموار نچلی سطح والے روئی کے ڈھیر جیسے بادل کون سے ہیں؟",
+    "کیومولس",
+    "اسٹریٹس",
+    "کیومولونمبس",
+    "سائرس"
+  ],
+  "Which low clouds spread out like a uniform gray blanket?": [
+    "کون سے نچلے بادل یکساں سرمئی چادر کی طرح پھیلتے ہیں؟",
+    "اسٹریٹس",
+    "کیومولونمبس",
+    "سائرس",
+    "کیومولس"
+  ],
+  "Which towering thundercloud often has an anvil-shaped top?": [
+    "گرج چمک والے کس بلند بادل کا اوپری حصہ اکثر سندان جیسا ہوتا ہے؟",
+    "کیومولونمبس",
+    "سائرس",
+    "کیومولس",
+    "اسٹریٹس"
+  ],
+  "Which element has the symbol O?": [
+    "کس عنصر کی علامت O ہے؟",
+    "آکسیجن",
+    "ہیلیم",
+    "ہائیڈروجن",
+    "لوہا"
+  ],
+  "Which nonflammable element lifts party balloons?": [
+    "کون سی آگ نہ پکڑنے والی گیس پارٹی کے غبارے اوپر اٹھاتی ہے؟",
+    "ہیلیم",
+    "کاربن",
+    "نائٹروجن",
+    "ٹنگسٹن"
+  ],
+  "Diamond and graphite are forms of which element?": [
+    "ہیرا اور گریفائٹ کس عنصر کی دو شکلیں ہیں؟",
+    "کاربن",
+    "ہائیڈروجن",
+    "لوہا",
+    "سوڈیم"
+  ],
+  "Which element has atomic number one?": [
+    "کس عنصر کا ایٹمی نمبر ایک ہے؟",
+    "ہائیڈروجن",
+    "نائٹروجن",
+    "ٹنگسٹن",
+    "آکسیجن"
+  ],
+  "Which element makes up about 78% of dry air by volume?": [
+    "خشک ہوا کے حجم کا تقریباً ۷۸ فیصد کون سا عنصر ہے؟",
+    "نائٹروجن",
+    "لوہا",
+    "سوڈیم",
+    "ہیلیم"
+  ],
+  "Which element has the symbol Fe?": [
+    "کس عنصر کی علامت Fe ہے؟",
+    "لوہا",
+    "ٹنگسٹن",
+    "آکسیجن",
+    "کاربن"
+  ],
+  "Which metal, symbol W, is used in traditional light bulb filaments?": [
+    "روایتی بلب کے باریک تار میں W علامت والی کون سی دھات استعمال ہوتی ہے؟",
+    "ٹنگسٹن",
+    "سوڈیم",
+    "ہیلیم",
+    "ہائیڈروجن"
+  ],
+  "Which element gets its symbol Na from the name natrium?": [
+    "کس عنصر کی علامت Na لفظ نیٹریم سے بنی ہے؟",
+    "سوڈیم",
+    "آکسیجن",
+    "کاربن",
+    "نائٹروجن"
+  ],
+  "In which organs does oxygen from inhaled air enter the blood?": [
+    "سانس سے آنے والی آکسیجن کن اعضا میں خون میں شامل ہوتی ہے؟",
+    "پھیپھڑے",
+    "دماغ",
+    "معدہ",
+    "جگر"
+  ],
+  "Which organ inside the skull helps you think?": [
+    "کھوپڑی کے اندر کون سا عضو سوچنے میں مدد دیتا ہے؟",
+    "دماغ",
+    "جلد",
+    "گردے",
+    "لبلبہ"
+  ],
+  "Which organ covers the outside of your body?": [
+    "جسم کو باہر سے کون سا عضو ڈھانپتا ہے؟",
+    "جلد",
+    "معدہ",
+    "جگر",
+    "چھوٹی آنت"
+  ],
+  "Which muscular sac churns food with acid after you swallow?": [
+    "نگلنے کے بعد کون سی عضلاتی تھیلی کھانے کو تیزاب میں ملاتی ہے؟",
+    "معدہ",
+    "گردے",
+    "لبلبہ",
+    "پھیپھڑے"
+  ],
+  "Which paired organs filter blood to make urine?": [
+    "کون سے دو اعضا خون کو چھان کر پیشاب بناتے ہیں؟",
+    "گردے",
+    "جگر",
+    "چھوٹی آنت",
+    "دماغ"
+  ],
+  "Which organ produces bile?": [
+    "صفرا کون سا عضو بناتا ہے؟",
+    "جگر",
+    "لبلبہ",
+    "پھیپھڑے",
+    "جلد"
+  ],
+  "Which organ contains the cells that produce insulin?": [
+    "انسولین پیدا کرنے والے خلیے کس عضو میں ہوتے ہیں؟",
+    "لبلبہ",
+    "چھوٹی آنت",
+    "دماغ",
+    "معدہ"
+  ],
+  "Where do most nutrients from digested food enter the body’s circulation?": [
+    "ہضم شدہ غذا کے زیادہ تر غذائی اجزا کہاں سے جسم کی گردش میں شامل ہوتے ہیں؟",
+    "چھوٹی آنت",
+    "پھیپھڑے",
+    "جلد",
+    "گردے"
+  ],
+  "Which is the tallest living land animal?": [
+    "خشکی پر سب سے لمبا زندہ جانور کون سا ہے؟",
+    "زرافہ",
+    "آکٹوپس",
+    "شتر مرغ",
+    "سمندری گھوڑا"
+  ],
+  "Which sea animal has eight arms lined with suckers?": [
+    "کس سمندری جانور کے آٹھ بازوؤں پر چوسنے والے حلقے ہوتے ہیں؟",
+    "آکٹوپس",
+    "چمگادڑ",
+    "گرگٹ",
+    "پینگولن"
+  ],
+  "Which mammal flies by flapping its own wings?": [
+    "کون سا ممالیہ اپنے پر پھڑپھڑا کر اڑتا ہے؟",
+    "چمگادڑ",
+    "شتر مرغ",
+    "سمندری گھوڑا",
+    "ایکسا لوٹل"
+  ],
+  "Which is the largest living bird?": [
+    "آج دنیا کا سب سے بڑا پرندہ کون سا ہے؟",
+    "شتر مرغ",
+    "گرگٹ",
+    "پینگولن",
+    "زرافہ"
+  ],
+  "Which lizard can aim its two eyes in different directions?": [
+    "کون سی چھپکلی دونوں آنکھیں الگ الگ سمتوں میں گھما سکتی ہے؟",
+    "گرگٹ",
+    "سمندری گھوڑا",
+    "ایکسا لوٹل",
+    "آکٹوپس"
+  ],
+  "In which fish does the male carry young in a brood pouch?": [
+    "کس مچھلی کا نر بچوں کو اپنی تھیلی میں رکھتا ہے؟",
+    "سمندری گھوڑا",
+    "پینگولن",
+    "زرافہ",
+    "چمگادڑ"
+  ],
+  "Which mammal wears overlapping scales made of keratin?": [
+    "کس ممالیہ کے جسم پر کیراٹن کے تہہ دار چھلکے ہوتے ہیں؟",
+    "پینگولن",
+    "ایکسا لوٹل",
+    "آکٹوپس",
+    "شتر مرغ"
+  ],
+  "Which Mexican salamander normally keeps its feathery external gills as an adult?": [
+    "میکسیکو کا کون سا سیلامینڈر بالغ ہونے پر بھی عموماً پروں جیسے بیرونی گلپھڑے رکھتا ہے؟",
+    "ایکسا لوٹل",
+    "زرافہ",
+    "چمگادڑ",
+    "گرگٹ"
+  ],
+  "A batter hits a legal ball over the boundary without a bounce. What is the shot worth?": [
+    "بلے باز درست گیند کو بغیر ٹپے باؤنڈری کے پار بھیجے تو کتنے رنز ملتے ہیں؟",
+    "چھکا",
+    "چوکا",
+    "تین",
+    "دو"
+  ],
+  "A clean drive bounces once and reaches the rope. What boundary does the batter score?": [
+    "شاٹ ایک ٹپے کے بعد باؤنڈری تک پہنچے تو بلے باز کو کیا ملتا ہے؟",
+    "چوکا",
+    "چھکا",
+    "تین",
+    "دو"
+  ],
+  "What do fans call a batter’s score when dismissed for zero?": [
+    "صفر پر آؤٹ ہونے کو کرکٹ کی زبان میں کیا کہتے ہیں؟",
+    "ڈک",
+    "سنچری",
+    "میڈن اوور",
+    "گگلی"
+  ],
+  "What milestone does a batter reach at 100 runs in one innings?": [
+    "ایک اننگز میں ۱۰۰ رنز مکمل کرنے کو کیا کہتے ہیں؟",
+    "سنچری",
+    "ہیٹ ٹرک",
+    "یارکر",
+    "چھکا"
+  ],
+  "What does a bowler achieve by taking wickets on three consecutive deliveries?": [
+    "مسلسل تین گیندوں پر وکٹیں لینے کو کیا کہتے ہیں؟",
+    "ہیٹ ٹرک",
+    "میڈن اوور",
+    "گگلی",
+    "چوکا"
+  ],
+  "What is a completed over with no runs charged to the bowler called?": [
+    "جس مکمل اوور میں بولر کے کھاتے میں کوئی رن نہ جائے اسے کیا کہتے ہیں؟",
+    "میڈن اوور",
+    "یارکر",
+    "چھکا",
+    "ڈک"
+  ],
+  "What delivery is aimed to pitch right at the batter’s feet?": [
+    "بلے باز کے قدموں میں ٹپہ دینے والی گیند کیا کہلاتی ہے؟",
+    "یارکر",
+    "گگلی",
+    "چوکا",
+    "سنچری"
+  ],
+  "What is a right-arm leg-spinner’s surprise ball that turns like an off-break?": [
+    "دائیں ہاتھ کے لیگ اسپنر کی آف بریک کی طرح گھومنے والی گیند کیا کہلاتی ہے؟",
+    "گگلی",
+    "چھکا",
+    "ڈک",
+    "ہیٹ ٹرک"
+  ],
+  "Which chess piece moves in an L shape?": [
+    "شطرنج کا کون سا مہرہ انگریزی حرف L کی طرح چلتا ہے؟",
+    "گھوڑا",
+    "بادشاہ",
+    "فیل",
+    "وزیر"
+  ],
+  "Which piece must you protect from checkmate?": [
+    "شہ مات سے کس مہرے کو بچانا ہوتا ہے؟",
+    "بادشاہ",
+    "فیل",
+    "رخ",
+    "پیادہ"
+  ],
+  "Which piece slides only diagonally and stays on one square color?": [
+    "کون سا مہرہ صرف ترچھا چلتا اور ایک ہی رنگ کے خانوں پر رہتا ہے؟",
+    "فیل",
+    "رخ",
+    "وزیر",
+    "گھوڑا"
+  ],
+  "Which piece slides along ranks and files but never diagonally?": [
+    "کون سا مہرہ سیدھی قطار یا کالم میں چلتا ہے مگر ترچھا نہیں؟",
+    "رخ",
+    "وزیر",
+    "پیادہ",
+    "بادشاہ"
+  ],
+  "Which piece combines the sliding moves of a rook and a bishop?": [
+    "کون سا مہرہ رخ اور فیل دونوں کی چال چل سکتا ہے؟",
+    "وزیر",
+    "پیادہ",
+    "گھوڑا",
+    "فیل"
+  ],
+  "Which piece must be promoted when it reaches the farthest rank?": [
+    "آخری قطار تک پہنچ کر کس مہرے کو لازماً دوسرے مہرے میں بدلنا ہوتا ہے؟",
+    "پیادہ",
+    "گھوڑا",
+    "بادشاہ",
+    "رخ"
+  ],
+  "What move repositions the king and a rook in one turn?": [
+    "کس چال میں بادشاہ اور رخ ایک ہی باری میں جگہ بدلتے ہیں؟",
+    "قلعہ بندی",
+    "پات",
+    "شہ مات",
+    "ترقی"
+  ],
+  "What is a draw where the player to move has no legal move and is not in check?": [
+    "جب باری والے کھلاڑی کو شہ بھی نہ ہو اور کوئی جائز چال بھی نہ ہو تو اس برابری کو کیا کہتے ہیں؟",
+    "پات",
+    "قلعہ بندی",
+    "شہ مات",
+    "ترقی"
+  ],
+  "Which sport has goalkeepers, throw-ins and the FIFA World Cup?": [
+    "کس کھیل میں گول کیپر، تھرو اِن اور فیفا ورلڈ کپ ہوتے ہیں؟",
+    "فٹ بال",
+    "باسکٹ بال",
+    "گالف",
+    "والی بال"
+  ],
+  "In which sport can you score with a slam dunk?": [
+    "کس کھیل میں سلیم ڈنک سے پوائنٹ ملتا ہے؟",
+    "باسکٹ بال",
+    "بیڈمنٹن",
+    "ٹینس",
+    "کرلنگ"
+  ],
+  "Which racket sport uses a shuttlecock?": [
+    "ریکٹ کے کس کھیل میں شٹل کاک استعمال ہوتی ہے؟",
+    "بیڈمنٹن",
+    "گالف",
+    "والی بال",
+    "فٹسال"
+  ],
+  "Which sport scores holes using terms like birdie and bogey?": [
+    "کس کھیل میں ہر ہول کا اسکور برڈی اور بوگی جیسے الفاظ سے بتایا جاتا ہے؟",
+    "گالف",
+    "ٹینس",
+    "کرلنگ",
+    "فٹ بال"
+  ],
+  "Which sport features Wimbledon and a score of 40–40 called deuce?": [
+    "ومبلڈن کس کھیل کا مقابلہ ہے جس میں ۴۰ برابر کو ڈیوس کہتے ہیں؟",
+    "ٹینس",
+    "والی بال",
+    "فٹسال",
+    "باسکٹ بال"
+  ],
+  "Which net sport uses a libero and a move called a spike?": [
+    "جال والے کس کھیل میں لیبیرو اور اسپائک ہوتے ہیں؟",
+    "والی بال",
+    "کرلنگ",
+    "فٹ بال",
+    "بیڈمنٹن"
+  ],
+  "Which sport involves sweeping ice in front of a sliding stone?": [
+    "کس کھیل میں پھسلتے پتھر کے سامنے برف پر جھاڑو پھیری جاتی ہے؟",
+    "کرلنگ",
+    "فٹسال",
+    "باسکٹ بال",
+    "گالف"
+  ],
+  "Which indoor form of football has five players per side including the goalkeeper?": [
+    "فٹ بال کی کس انڈور قسم میں گول کیپر سمیت ہر ٹیم کے پانچ کھلاڑی ہوتے ہیں؟",
+    "فٹسال",
+    "فٹ بال",
+    "بیڈمنٹن",
+    "ٹینس"
+  ],
+  "Which keyboard instrument uses hammers to strike strings?": [
+    "چابیوں والے کس ساز میں چھوٹی ہتھوڑیاں تاروں پر ضرب لگاتی ہیں؟",
+    "پیانو",
+    "طبلہ",
+    "ہارپ",
+    "بانسری"
+  ],
+  "Which South Asian instrument is a pair of hand drums of different sizes?": [
+    "جنوبی ایشیا کا کون سا ساز مختلف جسامت کے دو ڈھولوں پر مشتمل ہے جو ہاتھ سے بجتے ہیں؟",
+    "طبلہ",
+    "وائلن",
+    "ٹرومبون",
+    "اوبو"
+  ],
+  "Which high-pitched four-string instrument is usually bowed under the chin?": [
+    "چار تاروں والا کون سا اونچی آواز کا ساز ٹھوڑی کے نیچے رکھ کر گز سے بجایا جاتا ہے؟",
+    "وائلن",
+    "ہارپ",
+    "بانسری",
+    "ستار"
+  ],
+  "Which large triangular string instrument is plucked with both hands in an orchestra?": [
+    "آرکسٹرا میں کون سا بڑا تکونی تاروں والا ساز دونوں ہاتھوں سے چھیڑا جاتا ہے؟",
+    "ہارپ",
+    "ٹرومبون",
+    "اوبو",
+    "پیانو"
+  ],
+  "Which brass instrument is famous for its long moving slide?": [
+    "پیتل کا کون سا ساز اپنی لمبی آگے پیچھے ہوتی نالی کے لیے مشہور ہے؟",
+    "ٹرومبون",
+    "بانسری",
+    "ستار",
+    "طبلہ"
+  ],
+  "Which orchestral woodwind is held sideways and played across a hole without a reed?": [
+    "آرکسٹرا کا کون سا ساز آڑا پکڑ کر بغیر ریڈ کے سوراخ پر پھونک مار کر بجایا جاتا ہے؟",
+    "بانسری",
+    "اوبو",
+    "پیانو",
+    "وائلن"
+  ],
+  "Which double-reed instrument traditionally gives the orchestra its tuning A?": [
+    "دوہری ریڈ والا کون سا ساز روایتی طور پر آرکسٹرا کو سُر ملانے کے لیے اے کا سُر دیتا ہے؟",
+    "اوبو",
+    "ستار",
+    "طبلہ",
+    "ہارپ"
+  ],
+  "Which long-necked South Asian instrument has movable frets and sympathetic strings?": [
+    "جنوبی ایشیا کے کس لمبی گردن والے ساز کے پردے کھسک سکتے ہیں اور اس میں طرب کے تار ہوتے ہیں؟",
+    "ستار",
+    "پیانو",
+    "وائلن",
+    "ٹرومبون"
+  ],
+  "How many valid balls make a standard cricket over?": [
+    "کرکٹ کے ایک عام اوور میں کتنی درست گیندیں ہوتی ہیں؟",
+    "۶",
+    "۵",
+    "۷",
+    "۸"
+  ],
+  "In football, how many yards is the penalty mark from the goal line?": [
+    "فٹ بال میں پینلٹی کا نشان گول لائن سے کتنے گز دور ہوتا ہے؟",
+    "۱۲",
+    "۱۰",
+    "۱۵",
+    "۱۸"
+  ],
+  "What do we call water vapor turning into liquid droplets?": [
+    "آبی بخارات کے مائع قطروں میں بدلنے کو کیا کہتے ہیں؟",
+    "تکثیف",
+    "پگھلنا",
+    "جمنا",
+    "تصعید"
+  ],
+  "Which dwarf planet lies in the asteroid belt between Mars and Jupiter?": [
+    "مریخ اور مشتری کے درمیان سیارچوں کی پٹی میں کون سا بونا سیارہ ہے؟",
+    "سیریز",
+    "پلوٹو",
+    "ایرس",
+    "ہاؤمیا"
   ]
 }

@@ -2,6 +2,23 @@ import assert from 'node:assert/strict';
 import {DatabaseSync} from 'node:sqlite';
 import {readFileSync} from 'node:fs';
 import app from '../dist/server/index.js';
+const bank=JSON.parse(readFileSync('worker/clues.json','utf8'));
+const urdu=JSON.parse(readFileSync('worker/urdu.json','utf8'));
+const questions=bank.flatMap(b=>[...b.categories.flatMap(c=>c.tiers.flat()),...b.tie]);
+assert.equal(questions.length,476);
+const byPrompt=new Map(questions.map(row=>[row[0],row]));
+const seen=[new Set(),new Set()];
+for(const row of questions){
+ [row,urdu[row[0]]].forEach((entries,i)=>{
+   assert.equal(entries.length,5);
+   assert(entries.every(s=>s.trim()));
+   assert.equal(new Set(entries.slice(1)).size,4);
+   const normalized=entries[0].toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
+   assert(!seen[i].has(normalized),entries[0]);
+   seen[i].add(normalized);
+ });
+}
+console.log('PASS 476 distinct prompts and four choices each in English and Urdu.');
 const sql=new DatabaseSync(':memory:');
 sql.exec(readFileSync('drizzle/0000_rooms.sql','utf8'));
 const DB={batch:items=>items.map(i=>i.run()),prepare:q=>({bind:(...args)=>({first:()=>sql.prepare(q).get(...args),run:()=>({meta:sql.prepare(q).run(...args)})})})};
@@ -16,7 +33,7 @@ async function req(path,key='',data,expected=200){
 const {code,key}=await req('/rooms','',{});
 const host='/host/'+code,player='/p/'+code;
 let s=await req('/state/'+code,key);
-assert.equal(s.catalog.length,22);
+assert.equal(s.catalog.length,38);
 const act=async(action,value,turn=s.boardTurn)=>s=await req(host,key,{action,value,turn});
 const configure=(ids,seconds)=>act('configure',{ids,seconds});
 const prompts=new Set();
@@ -32,6 +49,8 @@ async function play(){
  for(let i=0;i<n;i++){
   await act('select',i);
   const {category,turn,clue}=s.active;
+  assert.equal(s.active.clueUr,urdu[clue][0]);
+  assert.deepEqual(s.active.choicesUr,s.active.choices.map(choice=>urdu[clue][byPrompt.get(clue).indexOf(choice)]));
   assert.equal(category,s.categories[Math.floor(i/4)]);
   assert(!prompts.has(clue),clue);prompts.add(clue);
   await act('open',null,turn);
@@ -62,9 +81,11 @@ while(s.remainingSets||s.prepared){await play();if(s.remainingSets)await act('re
 await deny([0,14],15);
 await act('recycle',0);
 assert.equal(s.remainingSets,5);
-for(const i of [1,2,3]){
+for(const i of [1,2,3,4,5,6,7]){
  await act('switch',i);
+ if(i>=4)assert.equal(s.remainingSets,2);
  while(s.remainingSets||s.prepared){await play();if(s.remainingSets)await act('reset',i)}
 }
+assert.equal(prompts.size,420);
 console.log('PASS custom 8/12/16, timer settings, stale edit rejection, score flow, presets and '+prompts.size+' distinct prompts.');
 

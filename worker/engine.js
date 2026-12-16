@@ -1,6 +1,6 @@
 const secret=()=>crypto.randomUUID().replaceAll("-","");
 const randomInt=n=>Math.floor(crypto.getRandomValues(new Uint32Array(1))[0]*n/4294967296);
-const dramaBoard = boards.findIndex(board=>board.key==='dramas');
+
 // Each original category appears four times and each new one twice.
 const rotation = [[0,1,3,4],[2,0,1,5],[3,2,4,0],[1,2,5,3],[0,1,2,3]];
 
@@ -27,7 +27,7 @@ function shuffle(items) {
   return ordered;
 }
 function categoryIds(board,index) {
-  return board===dramaBoard?[0,1,2,3]:rotation[index%rotation.length];
+  return boards[board].categories.length===4?[0,1,2,3]:rotation[index%rotation.length];
 }
 function newHistory(board) {
   const pools=boards[board].categories.flatMap(c=>c.tiers).concat([boards[board].tie]);

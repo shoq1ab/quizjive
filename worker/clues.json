@@ -2696,5 +2696,1197 @@
         "Bilal Abbas Khan"
       ]
     ]
+  },
+  {
+    "key": "play",
+    "label": "Little Stars",
+    "categories": [
+      {
+        "name": "On the Move",
+        "tiers": [
+          [
+            [
+              "Which vehicle runs on railway tracks?",
+              "Train",
+              "Boat",
+              "Airplane",
+              "Helicopter"
+            ],
+            [
+              "Which one can you row across a pond?",
+              "Boat",
+              "Bicycle",
+              "Submarine",
+              "Tricycle"
+            ]
+          ],
+          [
+            [
+              "Which two-wheeler moves when you pedal?",
+              "Bicycle",
+              "Airplane",
+              "Helicopter",
+              "Hot-air balloon"
+            ],
+            [
+              "Which vehicle has wings and takes off from a runway?",
+              "Airplane",
+              "Submarine",
+              "Tricycle",
+              "Train"
+            ]
+          ],
+          [
+            [
+              "Which vessel can travel deep under the sea?",
+              "Submarine",
+              "Helicopter",
+              "Hot-air balloon",
+              "Boat"
+            ],
+            [
+              "Which aircraft has long blades spinning above it?",
+              "Helicopter",
+              "Tricycle",
+              "Train",
+              "Bicycle"
+            ]
+          ],
+          [
+            [
+              "Which pedal ride has one front wheel and two back wheels?",
+              "Tricycle",
+              "Hot-air balloon",
+              "Boat",
+              "Airplane"
+            ],
+            [
+              "Which ride lifts a basket by heating the air above it?",
+              "Hot-air balloon",
+              "Train",
+              "Bicycle",
+              "Submarine"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Who Helps?",
+        "tiers": [
+          [
+            [
+              "Who bakes bread to sell?",
+              "Baker",
+              "Teacher",
+              "Firefighter",
+              "Vet"
+            ],
+            [
+              "Who gives lessons to a class at school?",
+              "Teacher",
+              "Dentist",
+              "Librarian",
+              "Tailor"
+            ]
+          ],
+          [
+            [
+              "Who checks your teeth for cavities?",
+              "Dentist",
+              "Firefighter",
+              "Vet",
+              "Architect"
+            ],
+            [
+              "Who uses a big hose to put out a house fire?",
+              "Firefighter",
+              "Librarian",
+              "Tailor",
+              "Baker"
+            ]
+          ],
+          [
+            [
+              "Who helps you borrow books at the library?",
+              "Librarian",
+              "Vet",
+              "Architect",
+              "Teacher"
+            ],
+            [
+              "Who treats a sick kitten?",
+              "Vet",
+              "Tailor",
+              "Baker",
+              "Dentist"
+            ]
+          ],
+          [
+            [
+              "Who measures you to sew a new suit?",
+              "Tailor",
+              "Architect",
+              "Teacher",
+              "Firefighter"
+            ],
+            [
+              "Who designs a building before it is built?",
+              "Architect",
+              "Baker",
+              "Dentist",
+              "Librarian"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Garden Hunt",
+        "tiers": [
+          [
+            [
+              "Which crunchy orange root might a rabbit nibble?",
+              "Carrot",
+              "Strawberry",
+              "Pumpkin",
+              "Cactus"
+            ],
+            [
+              "Which red berry has tiny specks like seeds on the outside?",
+              "Strawberry",
+              "Sunflower",
+              "Pea",
+              "Potato"
+            ]
+          ],
+          [
+            [
+              "Which tall yellow flower has the sun in its name?",
+              "Sunflower",
+              "Pumpkin",
+              "Cactus",
+              "Corn"
+            ],
+            [
+              "Which round orange squash can you carve into a lantern?",
+              "Pumpkin",
+              "Pea",
+              "Potato",
+              "Carrot"
+            ]
+          ],
+          [
+            [
+              "Which little green ball grows in a row inside a pod?",
+              "Pea",
+              "Cactus",
+              "Corn",
+              "Strawberry"
+            ],
+            [
+              "Which spiny plant stores water in its thick stem?",
+              "Cactus",
+              "Potato",
+              "Carrot",
+              "Sunflower"
+            ]
+          ],
+          [
+            [
+              "Which underground vegetable has little buds called eyes?",
+              "Potato",
+              "Corn",
+              "Strawberry",
+              "Pumpkin"
+            ],
+            [
+              "Which crop has rows of kernels on a cob?",
+              "Corn",
+              "Carrot",
+              "Sunflower",
+              "Pea"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Number Ninjas",
+        "tiers": [
+          [
+            [
+              "How many shoes make one pair?",
+              "2",
+              "5",
+              "7",
+              "8"
+            ],
+            [
+              "Count one hand’s fingers and thumb together.",
+              "5",
+              "6",
+              "12",
+              "15"
+            ]
+          ],
+          [
+            [
+              "Three birds land beside three more. How many birds now?",
+              "6",
+              "7",
+              "8",
+              "9"
+            ],
+            [
+              "Nine grapes minus two grapes leaves how many?",
+              "7",
+              "12",
+              "15",
+              "2"
+            ]
+          ],
+          [
+            [
+              "How many eggs are in a dozen?",
+              "12",
+              "8",
+              "9",
+              "5"
+            ],
+            [
+              "Double four. What do you get?",
+              "8",
+              "15",
+              "2",
+              "6"
+            ]
+          ],
+          [
+            [
+              "What comes next in 3, 6, 9, 12, …?",
+              "15",
+              "9",
+              "5",
+              "7"
+            ],
+            [
+              "You share 18 stickers equally between two friends. How many each?",
+              "9",
+              "2",
+              "6",
+              "12"
+            ]
+          ]
+        ]
+      }
+    ],
+    "tie": [
+      [
+        "How many days are in a week?",
+        "7",
+        "5",
+        "8",
+        "10"
+      ],
+      [
+        "Which month comes right after March?",
+        "April",
+        "May",
+        "June",
+        "February"
+      ]
+    ]
+  },
+  {
+    "key": "world",
+    "label": "World Tour",
+    "categories": [
+      {
+        "name": "Capital Hop",
+        "tiers": [
+          [
+            [
+              "Which city is the capital of Spain?",
+              "Madrid",
+              "Berlin",
+              "Bangkok",
+              "Ankara"
+            ],
+            [
+              "Which city is Germany’s capital?",
+              "Berlin",
+              "Seoul",
+              "Nairobi",
+              "Brasília"
+            ]
+          ],
+          [
+            [
+              "Which city is South Korea’s capital?",
+              "Seoul",
+              "Bangkok",
+              "Ankara",
+              "Rabat"
+            ],
+            [
+              "Which city is the capital of Thailand?",
+              "Bangkok",
+              "Nairobi",
+              "Brasília",
+              "Madrid"
+            ]
+          ],
+          [
+            [
+              "Which capital city shares its name with a national park in Kenya?",
+              "Nairobi",
+              "Ankara",
+              "Rabat",
+              "Berlin"
+            ],
+            [
+              "Istanbul is larger, but which city is Türkiye’s capital?",
+              "Ankara",
+              "Brasília",
+              "Madrid",
+              "Seoul"
+            ]
+          ],
+          [
+            [
+              "Which planned city became Brazil’s capital in 1960?",
+              "Brasília",
+              "Rabat",
+              "Berlin",
+              "Bangkok"
+            ],
+            [
+              "Which city on the Atlantic is Morocco’s capital?",
+              "Rabat",
+              "Madrid",
+              "Seoul",
+              "Nairobi"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Flag Files",
+        "tiers": [
+          [
+            [
+              "Whose flag has a red maple leaf in the center?",
+              "Canada",
+              "Japan",
+              "Lebanon",
+              "Bhutan"
+            ],
+            [
+              "Which flag is just a red disc on a white field?",
+              "Japan",
+              "Brazil",
+              "Nepal",
+              "South Korea"
+            ]
+          ],
+          [
+            [
+              "Which flag has a yellow diamond and a blue globe on green?",
+              "Brazil",
+              "Lebanon",
+              "Bhutan",
+              "Belize"
+            ],
+            [
+              "Which flag shows a green cedar between two red stripes?",
+              "Lebanon",
+              "Nepal",
+              "South Korea",
+              "Canada"
+            ]
+          ],
+          [
+            [
+              "Which national flag is made of two stacked triangular pennants?",
+              "Nepal",
+              "Bhutan",
+              "Belize",
+              "Japan"
+            ],
+            [
+              "Which country’s yellow and orange flag features a white dragon?",
+              "Bhutan",
+              "South Korea",
+              "Canada",
+              "Brazil"
+            ]
+          ],
+          [
+            [
+              "Whose flag has four black trigrams around a red and blue circle?",
+              "South Korea",
+              "Belize",
+              "Japan",
+              "Lebanon"
+            ],
+            [
+              "Which Central American flag depicts two people holding tools beside a shield?",
+              "Belize",
+              "Canada",
+              "Brazil",
+              "Nepal"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Postcard Places",
+        "tiers": [
+          [
+            [
+              "Which country would you visit to walk on the Great Wall near Beijing?",
+              "China",
+              "Greece",
+              "Jordan",
+              "Chile"
+            ],
+            [
+              "Which country is home to the Parthenon in Athens?",
+              "Greece",
+              "Mexico",
+              "Cambodia",
+              "Ethiopia"
+            ]
+          ],
+          [
+            [
+              "Where can you visit the Maya city of Chichén Itzá?",
+              "Mexico",
+              "Jordan",
+              "Chile",
+              "Uzbekistan"
+            ],
+            [
+              "Which country is home to Petra’s rock-cut Treasury?",
+              "Jordan",
+              "Cambodia",
+              "Ethiopia",
+              "China"
+            ]
+          ],
+          [
+            [
+              "In which country is the temple complex of Angkor Wat?",
+              "Cambodia",
+              "Chile",
+              "Uzbekistan",
+              "Greece"
+            ],
+            [
+              "Rapa Nui, famous for its giant moai statues, belongs to which country?",
+              "Chile",
+              "Ethiopia",
+              "China",
+              "Mexico"
+            ]
+          ],
+          [
+            [
+              "Which African country has the rock-hewn churches of Lalibela?",
+              "Ethiopia",
+              "Uzbekistan",
+              "Greece",
+              "Jordan"
+            ],
+            [
+              "Which country contains Samarkand’s Registan Square?",
+              "Uzbekistan",
+              "China",
+              "Mexico",
+              "Cambodia"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "River Routes",
+        "tiers": [
+          [
+            [
+              "Which river flows under London’s Tower Bridge?",
+              "Thames",
+              "Nile",
+              "Mississippi",
+              "Mekong"
+            ],
+            [
+              "Which river runs through Cairo?",
+              "Nile",
+              "Seine",
+              "Amazon",
+              "Zambezi"
+            ]
+          ],
+          [
+            [
+              "Which river divides Paris into the Left and Right Banks?",
+              "Seine",
+              "Mississippi",
+              "Mekong",
+              "Rhine"
+            ],
+            [
+              "Which river flows past New Orleans on its way to the Gulf?",
+              "Mississippi",
+              "Amazon",
+              "Zambezi",
+              "Thames"
+            ]
+          ],
+          [
+            [
+              "Which South American river carries the most water into the Atlantic?",
+              "Amazon",
+              "Mekong",
+              "Rhine",
+              "Nile"
+            ],
+            [
+              "Which river forms a vast delta in southern Vietnam?",
+              "Mekong",
+              "Zambezi",
+              "Thames",
+              "Seine"
+            ]
+          ],
+          [
+            [
+              "Victoria Falls lies on which river?",
+              "Zambezi",
+              "Rhine",
+              "Nile",
+              "Mississippi"
+            ],
+            [
+              "Which river passes through Basel and Cologne before reaching the Netherlands?",
+              "Rhine",
+              "Thames",
+              "Seine",
+              "Amazon"
+            ]
+          ]
+        ]
+      }
+    ],
+    "tie": [
+      [
+        "Which direction is halfway between south and west?",
+        "Southwest",
+        "Southeast",
+        "Northeast",
+        "Northwest"
+      ],
+      [
+        "What is the latitude of the equator?",
+        "0°",
+        "23.5°",
+        "45°",
+        "90°"
+      ]
+    ]
+  },
+  {
+    "key": "science",
+    "label": "Science Lab",
+    "categories": [
+      {
+        "name": "Weather Watch",
+        "tiers": [
+          [
+            [
+              "What is a cloud that forms at ground level called?",
+              "Fog",
+              "Hail",
+              "Dew",
+              "Frost"
+            ],
+            [
+              "What falls from a thunderstorm as balls of ice?",
+              "Hail",
+              "Dew",
+              "Frost",
+              "Fog"
+            ]
+          ],
+          [
+            [
+              "What are the tiny liquid drops that form on cool grass overnight?",
+              "Dew",
+              "Frost",
+              "Fog",
+              "Hail"
+            ],
+            [
+              "What icy coating forms when water vapor turns directly to ice on cold surfaces?",
+              "Frost",
+              "Fog",
+              "Hail",
+              "Dew"
+            ]
+          ],
+          [
+            [
+              "Which clouds look like thin, wispy feathers high in the sky?",
+              "Cirrus",
+              "Cumulus",
+              "Stratus",
+              "Cumulonimbus"
+            ],
+            [
+              "Which fair-weather clouds look like cotton heaps with flat bases?",
+              "Cumulus",
+              "Stratus",
+              "Cumulonimbus",
+              "Cirrus"
+            ]
+          ],
+          [
+            [
+              "Which low clouds spread out like a uniform gray blanket?",
+              "Stratus",
+              "Cumulonimbus",
+              "Cirrus",
+              "Cumulus"
+            ],
+            [
+              "Which towering thundercloud often has an anvil-shaped top?",
+              "Cumulonimbus",
+              "Cirrus",
+              "Cumulus",
+              "Stratus"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Element Match",
+        "tiers": [
+          [
+            [
+              "Which element has the symbol O?",
+              "Oxygen",
+              "Helium",
+              "Hydrogen",
+              "Iron"
+            ],
+            [
+              "Which nonflammable element lifts party balloons?",
+              "Helium",
+              "Carbon",
+              "Nitrogen",
+              "Tungsten"
+            ]
+          ],
+          [
+            [
+              "Diamond and graphite are forms of which element?",
+              "Carbon",
+              "Hydrogen",
+              "Iron",
+              "Sodium"
+            ],
+            [
+              "Which element has atomic number one?",
+              "Hydrogen",
+              "Nitrogen",
+              "Tungsten",
+              "Oxygen"
+            ]
+          ],
+          [
+            [
+              "Which element makes up about 78% of dry air by volume?",
+              "Nitrogen",
+              "Iron",
+              "Sodium",
+              "Helium"
+            ],
+            [
+              "Which element has the symbol Fe?",
+              "Iron",
+              "Tungsten",
+              "Oxygen",
+              "Carbon"
+            ]
+          ],
+          [
+            [
+              "Which metal, symbol W, is used in traditional light bulb filaments?",
+              "Tungsten",
+              "Sodium",
+              "Helium",
+              "Hydrogen"
+            ],
+            [
+              "Which element gets its symbol Na from the name natrium?",
+              "Sodium",
+              "Oxygen",
+              "Carbon",
+              "Nitrogen"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Inside Us",
+        "tiers": [
+          [
+            [
+              "In which organs does oxygen from inhaled air enter the blood?",
+              "Lungs",
+              "Brain",
+              "Stomach",
+              "Liver"
+            ],
+            [
+              "Which organ inside the skull helps you think?",
+              "Brain",
+              "Skin",
+              "Kidneys",
+              "Pancreas"
+            ]
+          ],
+          [
+            [
+              "Which organ covers the outside of your body?",
+              "Skin",
+              "Stomach",
+              "Liver",
+              "Small intestine"
+            ],
+            [
+              "Which muscular sac churns food with acid after you swallow?",
+              "Stomach",
+              "Kidneys",
+              "Pancreas",
+              "Lungs"
+            ]
+          ],
+          [
+            [
+              "Which paired organs filter blood to make urine?",
+              "Kidneys",
+              "Liver",
+              "Small intestine",
+              "Brain"
+            ],
+            [
+              "Which organ produces bile?",
+              "Liver",
+              "Pancreas",
+              "Lungs",
+              "Skin"
+            ]
+          ],
+          [
+            [
+              "Which organ contains the cells that produce insulin?",
+              "Pancreas",
+              "Small intestine",
+              "Brain",
+              "Stomach"
+            ],
+            [
+              "Where do most nutrients from digested food enter the body’s circulation?",
+              "Small intestine",
+              "Lungs",
+              "Skin",
+              "Kidneys"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Wild Wonders",
+        "tiers": [
+          [
+            [
+              "Which is the tallest living land animal?",
+              "Giraffe",
+              "Octopus",
+              "Ostrich",
+              "Seahorse"
+            ],
+            [
+              "Which sea animal has eight arms lined with suckers?",
+              "Octopus",
+              "Bat",
+              "Chameleon",
+              "Pangolin"
+            ]
+          ],
+          [
+            [
+              "Which mammal flies by flapping its own wings?",
+              "Bat",
+              "Ostrich",
+              "Seahorse",
+              "Axolotl"
+            ],
+            [
+              "Which is the largest living bird?",
+              "Ostrich",
+              "Chameleon",
+              "Pangolin",
+              "Giraffe"
+            ]
+          ],
+          [
+            [
+              "Which lizard can aim its two eyes in different directions?",
+              "Chameleon",
+              "Seahorse",
+              "Axolotl",
+              "Octopus"
+            ],
+            [
+              "In which fish does the male carry young in a brood pouch?",
+              "Seahorse",
+              "Pangolin",
+              "Giraffe",
+              "Bat"
+            ]
+          ],
+          [
+            [
+              "Which mammal wears overlapping scales made of keratin?",
+              "Pangolin",
+              "Axolotl",
+              "Octopus",
+              "Ostrich"
+            ],
+            [
+              "Which Mexican salamander normally keeps its feathery external gills as an adult?",
+              "Axolotl",
+              "Giraffe",
+              "Bat",
+              "Chameleon"
+            ]
+          ]
+        ]
+      }
+    ],
+    "tie": [
+      [
+        "What do we call water vapor turning into liquid droplets?",
+        "Condensation",
+        "Melting",
+        "Freezing",
+        "Sublimation"
+      ],
+      [
+        "Which dwarf planet lies in the asteroid belt between Mars and Jupiter?",
+        "Ceres",
+        "Pluto",
+        "Eris",
+        "Haumea"
+      ]
+    ]
+  },
+  {
+    "key": "games",
+    "label": "Game Night",
+    "categories": [
+      {
+        "name": "Cricket Calls",
+        "tiers": [
+          [
+            [
+              "A batter hits a legal ball over the boundary without a bounce. What is the shot worth?",
+              "Six",
+              "Four",
+              "Three",
+              "Two"
+            ],
+            [
+              "A clean drive bounces once and reaches the rope. What boundary does the batter score?",
+              "Four",
+              "Six",
+              "Three",
+              "Two"
+            ]
+          ],
+          [
+            [
+              "What do fans call a batter’s score when dismissed for zero?",
+              "Duck",
+              "Century",
+              "Maiden over",
+              "Googly"
+            ],
+            [
+              "What milestone does a batter reach at 100 runs in one innings?",
+              "Century",
+              "Hat-trick",
+              "Yorker",
+              "Six"
+            ]
+          ],
+          [
+            [
+              "What does a bowler achieve by taking wickets on three consecutive deliveries?",
+              "Hat-trick",
+              "Maiden over",
+              "Googly",
+              "Four"
+            ],
+            [
+              "What is a completed over with no runs charged to the bowler called?",
+              "Maiden over",
+              "Yorker",
+              "Six",
+              "Duck"
+            ]
+          ],
+          [
+            [
+              "What delivery is aimed to pitch right at the batter’s feet?",
+              "Yorker",
+              "Googly",
+              "Four",
+              "Century"
+            ],
+            [
+              "What is a right-arm leg-spinner’s surprise ball that turns like an off-break?",
+              "Googly",
+              "Six",
+              "Duck",
+              "Hat-trick"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Chess Club",
+        "tiers": [
+          [
+            [
+              "Which chess piece moves in an L shape?",
+              "Knight",
+              "King",
+              "Bishop",
+              "Queen"
+            ],
+            [
+              "Which piece must you protect from checkmate?",
+              "King",
+              "Bishop",
+              "Rook",
+              "Pawn"
+            ]
+          ],
+          [
+            [
+              "Which piece slides only diagonally and stays on one square color?",
+              "Bishop",
+              "Rook",
+              "Queen",
+              "Knight"
+            ],
+            [
+              "Which piece slides along ranks and files but never diagonally?",
+              "Rook",
+              "Queen",
+              "Pawn",
+              "King"
+            ]
+          ],
+          [
+            [
+              "Which piece combines the sliding moves of a rook and a bishop?",
+              "Queen",
+              "Pawn",
+              "Knight",
+              "Bishop"
+            ],
+            [
+              "Which piece must be promoted when it reaches the farthest rank?",
+              "Pawn",
+              "Knight",
+              "King",
+              "Rook"
+            ]
+          ],
+          [
+            [
+              "What move repositions the king and a rook in one turn?",
+              "Castling",
+              "Stalemate",
+              "Checkmate",
+              "Promotion"
+            ],
+            [
+              "What is a draw where the player to move has no legal move and is not in check?",
+              "Stalemate",
+              "Castling",
+              "Checkmate",
+              "Promotion"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Name the Sport",
+        "tiers": [
+          [
+            [
+              "Which sport has goalkeepers, throw-ins and the FIFA World Cup?",
+              "Football",
+              "Basketball",
+              "Golf",
+              "Volleyball"
+            ],
+            [
+              "In which sport can you score with a slam dunk?",
+              "Basketball",
+              "Badminton",
+              "Tennis",
+              "Curling"
+            ]
+          ],
+          [
+            [
+              "Which racket sport uses a shuttlecock?",
+              "Badminton",
+              "Golf",
+              "Volleyball",
+              "Futsal"
+            ],
+            [
+              "Which sport scores holes using terms like birdie and bogey?",
+              "Golf",
+              "Tennis",
+              "Curling",
+              "Football"
+            ]
+          ],
+          [
+            [
+              "Which sport features Wimbledon and a score of 40–40 called deuce?",
+              "Tennis",
+              "Volleyball",
+              "Futsal",
+              "Basketball"
+            ],
+            [
+              "Which net sport uses a libero and a move called a spike?",
+              "Volleyball",
+              "Curling",
+              "Football",
+              "Badminton"
+            ]
+          ],
+          [
+            [
+              "Which sport involves sweeping ice in front of a sliding stone?",
+              "Curling",
+              "Futsal",
+              "Basketball",
+              "Golf"
+            ],
+            [
+              "Which indoor form of football has five players per side including the goalkeeper?",
+              "Futsal",
+              "Football",
+              "Badminton",
+              "Tennis"
+            ]
+          ]
+        ]
+      },
+      {
+        "name": "Sound Check",
+        "tiers": [
+          [
+            [
+              "Which keyboard instrument uses hammers to strike strings?",
+              "Piano",
+              "Tabla",
+              "Harp",
+              "Flute"
+            ],
+            [
+              "Which South Asian instrument is a pair of hand drums of different sizes?",
+              "Tabla",
+              "Violin",
+              "Trombone",
+              "Oboe"
+            ]
+          ],
+          [
+            [
+              "Which high-pitched four-string instrument is usually bowed under the chin?",
+              "Violin",
+              "Harp",
+              "Flute",
+              "Sitar"
+            ],
+            [
+              "Which large triangular string instrument is plucked with both hands in an orchestra?",
+              "Harp",
+              "Trombone",
+              "Oboe",
+              "Piano"
+            ]
+          ],
+          [
+            [
+              "Which brass instrument is famous for its long moving slide?",
+              "Trombone",
+              "Flute",
+              "Sitar",
+              "Tabla"
+            ],
+            [
+              "Which orchestral woodwind is held sideways and played across a hole without a reed?",
+              "Flute",
+              "Oboe",
+              "Piano",
+              "Violin"
+            ]
+          ],
+          [
+            [
+              "Which double-reed instrument traditionally gives the orchestra its tuning A?",
+              "Oboe",
+              "Sitar",
+              "Tabla",
+              "Harp"
+            ],
+            [
+              "Which long-necked South Asian instrument has movable frets and sympathetic strings?",
+              "Sitar",
+              "Piano",
+              "Violin",
+              "Trombone"
+            ]
+          ]
+        ]
+      }
+    ],
+    "tie": [
+      [
+        "How many valid balls make a standard cricket over?",
+        "6",
+        "5",
+        "7",
+        "8"
+      ],
+      [
+        "In football, how many yards is the penalty mark from the goal line?",
+        "12",
+        "10",
+        "15",
+        "18"
+      ]
+    ]
   }
 ]

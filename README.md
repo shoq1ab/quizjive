@@ -13,7 +13,20 @@ Host a quiz from a laptop or tablet. Players scan a QR code or enter the room co
 3. Start the round and pick a tile. Everyone can change their answer until voting closes. Each correct player earns the tile value.
 4. The next pick rotates among players with the fewest turns, favoring correct answers within that group.
 
-QuizJive includes 340 bilingual questions across 22 categories. The built-in answer key is public in this repository. Hosts can save multiple custom games in their browser. Export a game to move it between devices. Export files include the answers.
+QuizJive includes 476 bilingual questions (448 regular questions and 28 tie-breakers) across 38 categories. The built-in answer key is public in this repository. Hosts can save multiple custom games in their browser. Export a game to move it between devices. Export files include the answers.
+
+## More boards
+
+Each of these collections includes two 16-question rounds and two tie-breakers. Choose a whole board in the lobby or combine individual topics in the editor. Question history is shared across presets and mixes within a room. A new room starts a fresh history.
+
+| Collection | Categories |
+| --- | --- |
+| Little Stars | On the Move, Who Helps?, Garden Hunt, Number Ninjas |
+| World Tour | Capital Hop, Flag Files, Postcard Places, River Routes |
+| Science Lab | Weather Watch, Element Match, Inside Us, Wild Wonders |
+| Game Night | Cricket Calls, Chess Club, Name the Sport, Sound Check |
+
+Selected references for these original questions include [UNESCO on Petra](https://whc.unesco.org/en/list/326/), [NASA on Ceres](https://science.nasa.gov/dwarf-planets/ceres/facts/), [San Diego Zoo on axolotls](https://animals.sandiegozoo.org/animals/axolotl), [FIDE chess rules](https://handbook.fide.com/chapter/E012023), [IFAB field dimensions](https://theifab.com/laws/2025-26/the-field-of-play/) and [Philharmonia on the oboe](https://philharmonia.co.uk/resources/instruments/oboe/).
 
 ## Themes
 
