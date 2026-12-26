@@ -47,7 +47,7 @@ const sc=await act(c,'switch',null,4);
 assert.equal(sc.remainingSets,0);
 await act(c,'start',sc.boardTurn,null,400);
 await hit('/host/'+c.code,a.key,{action:'clearHistory',turn:sc.boardTurn},403);
-await act(c,'configure',sc.boardTurn,{ids:[40,50],seconds:30},400);
+await act(c,'configure',sc.boardTurn,{ids:[40,50,51,52],seconds:30},400);
 const cleared=await act(c,'clearHistory',sc.boardTurn);
 assert.equal(cleared.dealt,0);
 const d=await create();

@@ -133,7 +133,11 @@ function reset(board, deck) {
   for (const player of players.values()) player.score = 0;
 }
 
-if(!game)reset(0);
+if(!game){
+  reset(0);
+  const pool=shuffle(catalog().filter(c=>c.b!==2&&c.b!==3));
+  game.custom={ids:pool.sort((a,b)=>Number(!!b.left)-Number(!!a.left)).slice(0,4).map(c=>c.id)};
+}
 function ranking(limit=players.size) {
   return [...players.values()].sort((a,b)=>b.score-a.score || a.name.localeCompare(b.name))
     .slice(0,limit).map(publicPlayer);
@@ -207,7 +211,8 @@ function leaveResults() {
   if(game.done.length===total() && !game.finished) finish();
 }
 function view(role, ip, adapters, player) {
-  const title=game.spec?.title??(game.custom?'Custom mix':boards[game.board].label);
+  const pakistan=game.custom?game.custom.ids.every(id=>id>=20&&id<40):[2,3].includes(game.board);
+  const title=game.spec?.title??(pakistan?'Pakistan':'General trivia');
   const categories=currentCategories();
   const a=game.active;
   const host=role==='host', phone=role==='player';
@@ -227,7 +232,7 @@ function view(role, ip, adapters, player) {
     }),
     ...(host ? {sharedHistory:!!data.profile,
       dealt:boards.reduce((n,_,b)=>n+inventory(b).used.reduce((sum,count)=>sum+4*count,0),0),
-      boards:boards.map(({label})=>({label})),
+      boards:[{label:'General'},{label:'Pakistan'}],
       spec:game.spec,prepared:!!game.deck&&!game.started,catalog:catalog(),custom:game.custom,seconds:game.seconds||45,
       questionSet:game.deck?.number,remainingSets:game.spec?0:game.custom?Math.min(...currentCategories().map(c=>c.left)):roundsLeft(game.board),
       networks:adapters,ip,projectorUrl:base(ip)+'/screen/'+room,remoteHostUrl:hostUrl(ip)} : {})
@@ -264,9 +269,9 @@ function act({action,value,turn}) {
   if(action==='configure'){
     if(turn!==game.boardTurn||a||game.started&&!game.finished)throw Error('The board has changed.');
     const {ids,seconds}=value||{};
-    if(!Array.isArray(ids)||ids.length<2||ids.length>4||new Set(ids).size!==ids.length||
+    if(!Array.isArray(ids)||ids.length<4||ids.length>8||new Set(ids).size!==ids.length||
        ![15,30,45,60].includes(seconds)||selected(ids).some(c=>!c?.left))
-      throw Error('Choose 2–4 different categories with unused questions.');
+      throw Error('Choose 4–8 different categories with unused questions.');
     reset(Math.floor(ids[0]/10));
     game.custom={ids};game.seconds=seconds;return;
   }

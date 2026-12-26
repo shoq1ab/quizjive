@@ -725,7 +725,7 @@ const uiUr={
   'Little Explorers':'ننھے سیاح','Shape Detectives':'شکلیں پہچانیں','Space Lab':'خلائی سائنس',
   'Ocean Science':'سمندری سائنس','Pakistan Atlas':'پاکستان کا نقشہ','Living Heritage':'ثقافتی ورثہ',
   'QuizJive':'کوئز جائیو',
-  'Juniors':'ننھے کھلاڑی','Mixed Bag':'مختلف موضوعات','Pakistan':'پاکستان',
+  'General trivia':'عام معلومات','General':'عام معلومات','Pakistan':'پاکستان',
   'Pakistani Dramas':'پاکستانی ڈرامے',
   'Scores':'اسکور','Settings':'ترتیبات','Close':'بند کریں','Back':'واپس','Previous':'پچھلا','Next':'اگلا',
   'Scan to join':'شامل ہونے کے لیے اسکین کریں','Sound':'آواز',
@@ -801,7 +801,7 @@ const chooserText=s=>s.chooser?'<p class="award">'+both(s.chooser+' picks the ne
   '</p>':(s.active?.phase==='revealed'&&s.active.eligibleCount===0&&!s.finished&&s.done.length<s.total?'<p class="muted">'+
     both('Host picks the next tile.','اگلا سوال میزبان چنے گا۔')+'</p>':'');
 function board(s,canPick){
-  return '<section class="board" data-cols="'+s.categories.length+'" aria-label="'+spoken('Trivia board','سوالات کا بورڈ')+'">'+s.categories.map((category,i)=>'<div class="category c'+i+'" style="--rows:'+(s.sizes?.[i]??4)+'"><h2><span>'+both(category)+'</span></h2>'+
+  return '<section class="board '+(s.categories.length>4?'wide-board':'')+'" style="--cols:'+s.categories.length+'" data-cols="'+s.categories.length+'" aria-label="'+spoken('Trivia board','سوالات کا بورڈ')+'">'+s.categories.map((category,i)=>'<div class="category c'+(i%4)+'" style="--rows:'+(s.sizes?.[i]??4)+'"><h2><span>'+both(category)+'</span></h2>'+
     [0,1,2,3].slice(0,s.sizes?.[i]??4).map(j=>{
       const id=i*4+j, used=s.done.includes(id), pts=(j+1)*100;
       return '<button class="tile '+(used?'used':'')+'" data-action="select" data-value="'+id+'" '+(used||!canPick?'disabled':'')+
@@ -942,22 +942,17 @@ function playerView(s){
 }
 function questionStatus(s){
   if(s.spec)return 'Your game · '+s.total+' questions';
-  if(s.custom)return s.remainingSets+' more full mixes available';
+  if(s.custom)return count(s.remainingSets,'fresh set')+' available';
   return [s.questionSet&&'Question set '+s.questionSet,
     s.remainingSets>0 ? s.remainingSets+' unused '+(s.remainingSets===1?'set':'sets') :
-      s.remainingSets===0 ? (s.board===3?'All drama question sets have been dealt.':'All sets played.') : ''].filter(Boolean).join(' · ');
+      s.remainingSets===0 ? 'All sets played.' : ''].filter(Boolean).join(' · ');
 }
 /* SETUP JS */
-function boardTabs(s){
-  return '<div class="board-tabs" role="group" aria-label="Trivia boards">'+s.boards.map(({label},i)=>
-    '<button type="button" aria-pressed="'+(!s.spec&&!s.custom&&i===s.board)+'" data-action="switch" data-value="'+i+
-    '" class="'+(!s.custom&&i===s.board?'':'secondary')+'">'+both(label)+'</button>').join('')+'</div>';
-}
 function boardView(s){
   if(host&&!s.boards) return '<section><h1>'+both('Host controls')+'</h1><p>'+both('Open your private host link to manage this room.')+'</p></section>';
   if(host&&!s.started)return lobby(s);
   const canDeal=s.remainingSets!==0;
-  const tabs=host&&!s.active&&s.finished?boardTabs(s):'';
+  const tabs='';
   const controls=host&&!s.active?'<div class="round-controls">'+
     (!s.started&&(s.questionSet||canDeal)?btn('Start round','start'):'')+
     (s.started&&!s.active&&!s.finished?btn('End round','finish','','secondary'):'')+
@@ -993,7 +988,7 @@ function settingsView(s){
   const other=host?network(s)+'<div class="tool-actions">'+btn('Open on iPad','tool-page','ipad','secondary')+
     (s.active&&s.remainingSets!==0?btn('New questions','reset',s.board,'secondary'):'')+
     (!s.active&&(!s.started||s.finished)&&s.playerCount?btn('Clear players','clear','','secondary'):'')+
-    (s.started&&!s.finished||s.active?btn('Boards','tool-page','boards','secondary'):''):
+    btn('Host tour','guide','','secondary'):
     '<div class="tool-actions">'+btn('Show opening screen','intro','','secondary')+
     (!reducedMotion.matches?btn(motionPaused?'Resume animations':'Pause animations','motion','','secondary'):'')+
     (document.fullscreenEnabled?btn(document.fullscreenElement?'Exit full screen':'Full screen','fullscreen','','secondary'):'');
@@ -1016,8 +1011,8 @@ function renderTools(){
     '<span>'+both((scorePage+1)+' / '+pages,digitsUr(scorePage+1)+' / '+digitsUr(pages))+'</span>'+
     (scorePage<pages-1?btn('Next','score-page',1,'secondary'):'<span></span>')+'</nav>':'');
   const contents=toolPage==='mix'?mixView(s):toolPage==='ipad'?hostQrView(s)+notice():toolPage==='join'?qr(s,false):toolPage==='scores'?scores:toolPage==='sound'?soundView():
-    toolPage==='boards'?boardTabs(s):settingsView(s)+notice();
-  const dismiss=toolPage==='sound'||toolPage==='boards'||toolPage==='ipad'&&toolTrigger!=='ipad'?btn('Back','tool-page','settings','secondary'):btn('Close','close-tools','','secondary');
+    settingsView(s)+notice();
+  const dismiss=toolPage==='sound'||toolPage==='ipad'&&toolTrigger!=='ipad'?btn('Back','tool-page','settings','secondary'):btn('Close','close-tools','','secondary');
   const html='<header class="tools-heading"><h2 id="tools-title">'+both(title)+'</h2>'+dismiss+'</header>'+contents;
   if(html===lastTools)return;
   const focused=tools.contains(document.activeElement)?document.activeElement:null;
@@ -1178,6 +1173,8 @@ async function handleGameClick(e){
   const button=e.target.closest('button[data-action]');
   if(!button||button.disabled)return;
   const {action:name,value}=button.dataset;
+  if(host&&name==='guide'){showGuide();return}
+  if(host&&['size','bank-mode'].includes(name)){await changeBoard(name,Number(value));return}
   if(host&&name==='clearHistory'){
     if(!confirm('Reset all built-in question history'+(state.sharedHistory?' across rooms created in this browser':' in this room')+'? Previously dealt questions can return. Saved games and scores stay intact.'))return;
     await action(name);

@@ -13,7 +13,7 @@ function field(label,key,value,max,placeholder=''){
 function beginStudio(mode){
  sessionStorage.setItem(visitedKey,'1');
  const game=mode==='edit'?structuredClone(state.spec||{title:state.title,seconds:state.seconds,topics:state.categories.map(name=>({id:state.catalog.find(c=>c.name===name).id}))}):null;
- editor={step:game?1:0,game,id:null,turn:state.boardTurn,cat:0,q:0,group:0};
+ editor={step:game?1:0,game,id:null,turn:state.boardTurn,cat:0,q:0,group:state.title==='Pakistan'?1:0,size:Math.max(4,state.categories.length)};
  drawStudio();
 }
 function checkStudio(){
@@ -37,7 +37,10 @@ function exitStudio(){
  editor=null;last='';render();
 }
 function openDraft(game,id=null,step=1){
- Object.assign(editor,{game:structuredClone(game),id,step,cat:0,q:0,group:0});
+ const bank=game.topics.find(t=>t.id!==undefined);
+ Object.assign(editor,{game:structuredClone(game),id,step,cat:0,q:0});
+ if(bank)editor.group=topicGroup(state.catalog.find(c=>c.id===bank.id));
+ if(game.topics.length>=4)editor.size=game.topics.length;
  keepDraft();drawStudio();
 }
 function saveGame(copy=false){
@@ -50,8 +53,9 @@ function saveGame(copy=false){
 }
 function startPanel(){
  const list=loadGames();
- return '<h1 tabindex="-1">What are we playing?</h1><p>Make a game, choose a ready-made board or open a saved one.</p>'+
- '<div class="paths">'+control('new','Write my own','','make')+control('bank','Pick from '+state.catalog.length+' topics','','pick')+control('quick','Quick play','','fast')+'</div>'+
+ return '<h1 tabindex="-1">Set up your game</h1><p>Pick a theme and board size. Quick play chooses the categories for you.</p>'+optionsPanel(editor.group,editor.size,'edit')+
+ '<div class="intro-guide">'+btn('Take the host tour','guide','','secondary')+'<small>Learn the controls in four steps.</small></div>'+
+ '<div class="paths">'+control('new','Write my own','','make')+control('bank','Choose topics','','pick')+control('quick','Quick play','','fast')+'</div>'+
  historyPanel(state)+
  (localStorage.getItem(draftKey)?control('resume','Continue draft','','quiet'):'')+
  '<div class="line shelf"><h2>My games ('+list.length+')</h2>'+control('import','Import game','','quiet')+'</div>'+
@@ -60,15 +64,16 @@ function startPanel(){
  (list.length?list.map(({game},i)=>'<div class="saved"><div><strong>'+esc(game.title)+'</strong><small>'+count(game.topics.length,'category').replace('categorys','categories')+' · '+count(sumQuestions(game),'question')+'</small></div><div>'+
  control('play','Play',i)+control('edit','Edit',i,'quiet')+control('export','Export',i,'quiet')+control('delete','Delete',i,'quiet')+'</div></div>').join(''):'<div class="empty">Your saved games will appear here.</div>');
 }
+function wSize(){return editor.size||4}
 function topicPanel(g){
- const full=g.topics.length>=4;
- return '<h1 tabindex="-1">Build your board</h1><p>Choose up to four categories. Mix your own with ready-made topics.</p>'+
+ const full=g.topics.length>=8;
+ return '<h1 tabindex="-1">Build your board</h1><p>Select 4–8 categories. You can combine your own questions with the topic bank.</p>'+
  field('Game title','title',g.title,42,'Friday trivia night')+
- '<div class="editor-cols"><div><div class="line"><h2>Categories · '+g.topics.length+'/4</h2>'+control('add','+ Create','','quiet',full)+'</div>'+
+ '<div class="editor-cols"><div><div class="line"><h2>Categories · '+g.topics.length+'/8</h2>'+control('add','+ Create','','quiet',full)+'</div>'+
  g.topics.map((t,i)=>'<div class="cat-row"><span class="num">'+(i+1)+'</span>'+(t.questions?field('Category '+(i+1),'name'+i,t.name,30,'Your category'):'<strong>'+esc(catName(t))+'</strong>')+control('remove','Remove',i,'quiet')+'</div>').join('')+
  (!g.topics.length?'<div class="empty">Create your first category or pick a topic.</div>':'')+'</div>'+
- '<div><h2>Topic bank</h2><select aria-label="Topic collection" data-field="group">'+state.boards.map((b,i)=>'<option value="'+i+'" '+(i===editor.group?'selected':'')+'>'+esc(b.label)+'</option>').join('')+'</select>'+
- '<div class="bank-list">'+state.catalog.filter(c=>c.b===editor.group).map(c=>{
+ '<div><h2>Topic bank</h2>'+control('fill','Fill to '+wSize()+' categories','','quiet',g.topics.length>=wSize())+'<select aria-label="Topic collection" data-field="group">'+state.boards.map((b,i)=>'<option value="'+i+'" '+(i===editor.group?'selected':'')+'>'+esc(b.label)+'</option>').join('')+'</select>'+
+ '<div class="bank-list">'+topicPool(state,editor.group).map(c=>{
  const chosen=g.topics.some(t=>t.id===c.id);
  return control('stock',(chosen?'✓ ':!c.left?'Used · ':'+ ')+c.name,c.id,chosen?'chosen':'quiet',!chosen&&(full||!c.left));
  }).join('')+'</div></div></div>';
@@ -101,7 +106,7 @@ function drawStudio(){
 function moveStep(n){editor.step=n;drawStudio();app.querySelector('h1')?.focus({preventScroll:true});window.scrollTo(0,0)}
 function verifyTopics(g){
  if(!g.title.trim())throw Error('Give your game a title.');
- if(!g.topics.length)throw Error('Choose at least one category.');
+ if(g.topics.length<4&&!editor.id)throw Error('Choose at least four categories.');
  if(g.topics.some(t=>!catName(t).trim()))throw Error('Name each category.');
  if(new Set(g.topics.map(t=>catName(t).trim().toLowerCase())).size!==g.topics.length)throw Error('Give each category a different name.');
 }
@@ -118,7 +123,14 @@ app.addEventListener('input',e=>{
  const k=e.target.dataset.field,v=e.target.value;
  if(!editor||!k)return;
  const g=editor.game;
- if(k==='group'){editor.group=Number(v);drawStudio();return}
+ if(k==='group'){
+   const next=Number(v);
+   if(next===editor.group)return;
+   const own=g.topics.filter(t=>t.questions);
+   if(own.length<g.topics.length&&!confirm('Switch question themes? Selected bank topics will be removed. Your own questions stay.')){e.target.value=editor.group;return}
+   if(g.title==='Pakistan'||g.title==='General trivia')g.title=next?'Pakistan':'General trivia';
+   g.topics=own;editor.group=next;keepDraft();drawStudio();return;
+ }
  if(k==='title')g.title=v;
  else if(k.startsWith('name'))g.topics[+k.at(-1)].name=v;
  else{
@@ -137,7 +149,7 @@ app.addEventListener('change',async e=>{
  }
  if(e.target.id==='game-file'&&e.target.files[0]){
    try{
-    const file=e.target.files[0];if(file.size>100000)throw Error('File too large.');
+    const file=e.target.files[0];if(file.size>196608)throw Error('File too large.');
     const game=validateGame(JSON.parse(await file.text()),state.catalog);
     openDraft(game,null,3);warnStudio('Imported. Select Save game to keep this copy.');
    }catch(err){warnStudio('Cannot import game. '+err.message)}
@@ -148,11 +160,22 @@ app.addEventListener('click',async e=>{
  if(!b||busy||!editor)return;
  const cmd=b.dataset.edit,i=Number(b.dataset.idx),w=editor,g=w.game,t=g?.topics[w.cat];
  try{
-  if(cmd==='quick'&&state.finished){openDraft({title:'Quick play',seconds:45,topics:state.catalog.filter(c=>c.left).slice(0,4).map(c=>({id:c.id}))},null,1);return}
-  if(cmd==='exit'||cmd==='quick'){exitStudio();return}
+  if(cmd==='bank-mode'||cmd==='size'){w[cmd==='size'?'size':'group']=i;drawStudio();return}
+  if(cmd==='quick'||cmd==='exit'&&w.step===0&&!state.finished&&!state.spec&&!state.prepared&&(w.size!==state.categories.length||w.group!==Number(state.title==='Pakistan'))){
+    if(state.prepared||state.finished){if(!confirm('Replace this round? Scores reset and reserved questions stay used.'))return}
+    const ids=randomTopics(state,w.group,w.size);
+    busy=true;generation++;
+    try{update(await request('/host/'+code,{action:'configure',turn:w.turn,value:{ids,seconds:45}}));error='';exitStudio()}
+    finally{busy=false}
+    return;
+  }
+  if(cmd==='exit'){exitStudio();return}
   if(cmd==='import'){document.getElementById('game-file').click();return}
   if(cmd==='resume'){const d=JSON.parse(localStorage.getItem(draftKey));openDraft(d.game,d.id);return}
-  if(cmd==='new'||cmd==='bank'){const next=newGame();if(cmd==='bank')next.topics=[];openDraft(next);return}
+  if(cmd==='new'||cmd==='bank'){const next=newGame();if(cmd==='bank'){
+     next.topics=[];next.title=w.group?'Pakistan':'General trivia';
+   }else next.topics=Array.from({length:w.size},()=>({name:'',questions:[blankQuestion()]}));
+   openDraft(next);return}
   if(['play','edit','export','delete'].includes(cmd)){
    const list=loadGames(),item=list[i];
    if(cmd==='delete'){if(confirm('Delete “'+item.game.title+'” from this browser?')){list.splice(i,1);localStorage.setItem(libraryKey,JSON.stringify(list));if(JSON.parse(localStorage.getItem(draftKey)||'null')?.id===item.id)localStorage.removeItem(draftKey);drawStudio()}return}
@@ -174,9 +197,13 @@ app.addEventListener('click',async e=>{
     if(next>=0){w.cat=next;w.q=0;moveStep(2);return}
     checkQuestions(g);validateGame(g,state.catalog);moveStep(3);return;
   }
-  if(cmd==='add'&&g.topics.length<4)g.topics.push({name:'',questions:[blankQuestion()]});
+  if(cmd==='fill'){
+    const ids=randomTopics(state,w.group,w.size-g.topics.length,g.topics.map(c=>c.id));
+    g.topics.push(...ids.map(id=>({id})));
+  }
+  if(cmd==='add'&&g.topics.length<8)g.topics.push({name:'',questions:[blankQuestion()]});
   if(cmd==='remove'){if(g.topics[i].questions&&!confirm('Remove this category and its questions?'))return;g.topics.splice(i,1)}
-  if(cmd==='stock'){if(g.topics.some(c=>c.id===i))g.topics=g.topics.filter(c=>c.id!==i);else if(g.topics.length<4)g.topics.push({id:i})}
+  if(cmd==='stock'){if(g.topics.some(c=>c.id===i))g.topics=g.topics.filter(c=>c.id!==i);else if(g.topics.length<8)g.topics.push({id:i})}
   if(cmd==='time')g.seconds=i;
   if(cmd==='more'&&t.questions.length<4){t.questions.push(blankQuestion());w.q=t.questions.length-1}
   if(cmd==='cut'&&confirm('Remove this question?')){t.questions.splice(w.q,1);w.q=Math.max(0,w.q-1)}

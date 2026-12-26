@@ -62,13 +62,17 @@ export default {async fetch(req,env){
  if(post){
   if(req.headers.get('Origin')&&req.headers.get('Origin')!==origin)return fail(403,'Invalid origin.');
   if(!req.headers.get('Content-Type')?.startsWith('application/json'))return fail(415,'JSON required.');
-  const limit=/^\/host\/[A-Z2-9]{8}$/.test(path)?65536:2048;
+  const limit=/^\/host\/[A-Z2-9]{8}$/.test(path)?196608:2048;
   if(Number(req.headers.get('Content-Length'))>limit)return fail(413,'Too large.');
   try{const text=await req.text();if(text.length>limit)throw Error();body=JSON.parse(text);if(!body||typeof body!=='object'||Array.isArray(body))throw Error()}catch{return fail(400,'Invalid request.')}
   if(path==='/rooms'){
    const key=secret(),alphabet='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
    const code=Array.from(crypto.getRandomValues(new Uint8Array(8)),x=>alphabet[x%32]).join('');
    const data={hostKey:key,profile:await historyProfile(body.historyKey),theme:themes.some(t=>t.id===body.theme)?body.theme:"paper",players:new Map(),tokens:new Map(),histories:new Map(),serial:0};
+   if(data.profile){
+     const saved=await DB.prepare('SELECT queues FROM host_history WHERE profile=?').bind(data.profile).first();
+     if(saved)data.histories=unpack(saved.queues);
+   }
    run(data,origin,code,'/state',key);
    await DB.batch([DB.prepare('DELETE FROM rooms WHERE expires <= ?').bind(Date.now()),DB.prepare('INSERT INTO rooms VALUES(?,?,0,?)').bind(code,Date.now()+86400000,pack(data)),
      DB.prepare('INSERT INTO daily_usage(day_utc,rooms_created) VALUES(?,1) ON CONFLICT(day_utc) DO UPDATE SET rooms_created=rooms_created+1').bind(dayUTC())]);

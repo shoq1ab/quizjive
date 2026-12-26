@@ -7,7 +7,7 @@ function validateGame(value,catalog,requireFresh=false){
  const title=clean(value?.title,42,'Game title');
  const seconds=value.seconds;
  if(![15,30,45,60].includes(seconds))throw Error('Select a voting time.');
- if(!Array.isArray(value.topics)||!value.topics.length||value.topics.length>4)throw Error('Add 1–4 categories.');
+ if(!Array.isArray(value.topics)||!value.topics.length||value.topics.length>8)throw Error('Add up to 8 categories.');
  const names=new Set(),prompts=new Set();
  const topics=value.topics.map((t,i)=>{
   const bank=t?.id!==undefined?catalog.find(c=>c.id===t.id):null;

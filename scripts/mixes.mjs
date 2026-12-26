@@ -39,7 +39,7 @@ const act=async(action,value,turn=s.boardTurn)=>s=await req(host,key,{action,val
 const configure=(ids,seconds)=>act('configure',{ids,seconds});
 const prompts=new Set();
 const deny=(ids,seconds,turn=s.boardTurn)=>req(host,key,{action:'configure',value:{ids,seconds},turn},400);
-for(const [ids,t] of [[[1],30],[[1,2,3,4,5],15],[[1,1],30],[[1,99],45],[[1,2],33]])await deny(ids,t);
+for(const [ids,t] of [[[1],30],[[1,2,3],15],[[0,1,2,3,4,5,10,11,12],15],[[1,1],30],[[1,99],45],[[1,2],33]])await deny(ids,t);
 const user=await req(player+'/join','',{name:'Pilot'});
 await req(host,user.token,{action:'configure',value:{ids:[1,2],seconds:30},turn:s.boardTurn},403);
 async function play(){
@@ -66,7 +66,7 @@ async function play(){
   assert.equal(s.finished,i===n-1);
  }
 }
-for(const [ids,seconds] of [[[0,14],15],[[0,21,30],30],[[0,11,23,33],60]]){
+for(const [ids,seconds] of [[[0,14,10,11],15],[[0,21,30,31],30],[[0,11,23,33],60]]){
  const old=s.boardTurn;
  await configure(ids,seconds);
  assert.equal(s.total,ids.length*4);
@@ -79,7 +79,7 @@ for(const [ids,seconds] of [[[0,14],15],[[0,21,30],30],[[0,11,23,33],60]]){
 await act('switch',0);
 assert.equal(s.seconds,45);
 while(s.remainingSets||s.prepared){await play();if(s.remainingSets)await act('reset',0)}
-await deny([0,14],15);
+await deny([0,14,10,11],15);
 await act('recycle',0);
 assert.equal(s.remainingSets,5);
 for(const i of [1,2,3,4,5,6,7]){
@@ -87,6 +87,27 @@ for(const i of [1,2,3,4,5,6,7]){
  if(i>=4)assert.equal(s.remainingSets,2);
  while(s.remainingSets||s.prepared){await play();if(s.remainingSets)await act('reset',i)}
 }
-assert.equal(prompts.size,420);
-console.log('PASS custom 8/12/16, timer settings, stale edit rejection, score flow, presets and '+prompts.size+' distinct prompts.');
+assert.equal(prompts.size,432);
+for(const count of [4,5,6,7,8]){
+ const fresh=await req('/rooms','',{});
+ const path='/host/'+fresh.code,st='/state/'+fresh.code;
+ let r=await req(st,fresh.key);
+ assert.equal(r.title,'General trivia');
+ assert.equal(r.categories.length,4);
+ assert(r.custom.ids.every(id=>id<20||id>=40));
+ assert.deepEqual(r.boards.map(b=>b.label),['General','Pakistan']);
+ const ids=[20,30,21,31,22,32,23,33].slice(0,count);
+ const call=async(action,value)=>r=await req(path,fresh.key,{action,value,turn:r.active?.turn??r.boardTurn});
+ await call('configure',{ids,seconds:15});
+ assert.equal(r.title,'Pakistan');
+ assert.equal(r.total,count*4);
+ await call('start');
+ const last=count*4-1;
+ await call('select',last);
+ assert.equal(r.active.category,r.categories[count-1]);
+ assert.equal(r.active.points,400);
+ assert.equal((await req(st)).active.id,last);
+}
+console.log('PASS 4–8 categories, general pool, Pakistan theme, projector and final 400-point tile.');
+console.log('PASS custom rounds, timer settings, stale edit rejection, score flow, presets and '+prompts.size+' distinct prompts.');
 

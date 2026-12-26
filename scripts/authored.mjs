@@ -68,4 +68,17 @@ assert.equal(s.standings[0].score,0);
 await act('start');await act('select',11);
 assert.equal(s.active.category,'Animal Parade');
 assert.equal(s.active.points,400);
+if(!process.argv[2]){
+ const fresh=await req('/rooms','',{});
+ const key=fresh.key,h='/host/'+fresh.code;
+ const initial=await req('/state/'+fresh.code,key);
+ const topics=Array.from({length:8},(_,i)=>({name:'Topic '+i,questions:Array.from({length:4},(_,j)=>({...example.topics[0].questions[0],prompt:'Question '+i+' '+j}))}));
+ const publish={action:'publishGame',turn:initial.boardTurn,value:{...example,topics}};
+ await req(h,key,{...publish,value:{...example,topics:[...topics,{id:1}]}},400);
+ const big=await req(h,key,publish);
+ assert.equal(big.total,32);
+ const live=await req(h,key,{action:'start',turn:big.boardTurn});
+ const final=await req(h,key,{action:'select',turn:live.boardTurn,value:31});
+ assert.equal(final.active.clue,'Question 7 3');
+}
 console.log('PASS custom games, host-only answer key, invalid edits, bilingual answer shuffle, scoring, standings and mixed board.');

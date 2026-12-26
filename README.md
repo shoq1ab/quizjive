@@ -8,20 +8,22 @@ Host a quiz from a laptop or tablet. Players scan a QR code or enter the room co
 
 ## Play a round
 
-1. Choose **Host a game**. Write your own questions, mix topics from the bank or select **Quick play**.
+1. Choose **Host a game** and **Take the host tour** to practice. Pick General or Pakistan, select 4–8 categories, then use **Quick play**, **Choose topics** or **Write my own**.
 2. Set the voting time and open the lobby. Share the player link or room code. Keep the host link private.
 3. Start the round and pick a tile. Everyone can change their answer until voting closes. Each correct player earns the tile value.
 4. The next pick rotates among players with the fewest turns, favoring correct answers within that group.
 
 QuizJive includes 476 bilingual questions (448 regular questions and 28 tie-breakers) across 38 categories. The built-in answer key is public in this repository. Hosts can save multiple custom games in their browser. Export a game to move it between devices. Export files include the answers.
 
-## More boards
+## Question themes
 
-Each of these collections includes two 16-question rounds and two tie-breakers. Choose a whole board in the lobby or combine individual topics in the editor. ### Question history
+General combines 28 categories. Pakistan groups 10 categories covering trivia and TV dramas. Each built-in category adds four questions for 16–32 tiles. Saved games from earlier releases can still have fewer categories. Visual themes work with either question theme.
+
+### Question history
 
 Built-in questions are reserved when dealt, including boards prepared but never started. A random browser key links new rooms on the same site to the same shuffled queues, including tie-breakers. Presets, mixes and library games draw from the same bank. Handwritten questions stay fixed. A different browser, device, private session or cleared storage creates a separate history. Hosts using the same browser profile share one history.
 
-Use **Reset history** on the setup screen or under **Settings** between rounds. This makes all built-in questions available again. **Replay sets** resets one depleted collection. Existing deals, scores and saved games stay intact when resetting all history. A private host link grants control of that room and its shared history.
+Use **Reset history** on the setup screen or under **Settings** between rounds. This makes all built-in questions available again. Existing deals, scores and saved games stay intact when resetting all history. A private host link grants control of that room and its shared history.
 
 ### Developer metrics
 
@@ -33,7 +35,9 @@ For database administrators, query `SELECT * FROM developer_totals;` or `SELECT 
 
 Daily UTC counts include room creation, round starts, rounds receiving a first vote (games played), played rounds reaching their last regular reveal, player joins, questions opened and initial answers. Changes to a vote do not count again. Joins are not unique people. Tests using the live service count too. No player names, answer text or host keys are stored in the analytics table. Aggregate counters and the separate pseudonymous question queues outlive temporary rooms.
 
-| Collection | Categories |
+### Sample topics in General
+
+| Subject | Categories |
 | --- | --- |
 | Little Stars | On the Move, Who Helps?, Garden Hunt, Number Ninjas |
 | World Tour | Capital Hop, Flag Files, Postcard Places, River Routes |
