@@ -1174,7 +1174,7 @@ async function handleGameClick(e){
   if(!button||button.disabled)return;
   const {action:name,value}=button.dataset;
   if(host&&name==='guide'){showGuide();return}
-  if(host&&['size','bank-mode'].includes(name)){await changeBoard(name,Number(value));return}
+  if(host&&['size','bank-mode','difficulty'].includes(name)){await changeBoard(name,Number(value));return}
   if(host&&name==='clearHistory'){
     if(!confirm('Reset all built-in question history'+(state.sharedHistory?' across rooms created in this browser':' in this room')+'? Previously dealt questions can return. Saved games and scores stay intact.'))return;
     await action(name);

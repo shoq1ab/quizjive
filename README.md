@@ -13,11 +13,15 @@ Host a quiz from a laptop or tablet. Players scan a QR code or enter the room co
 3. Start the round and pick a tile. Everyone can change their answer until voting closes. Each correct player earns the tile value.
 4. The next pick rotates among players with the fewest turns, favoring correct answers within that group.
 
-QuizJive includes 476 bilingual questions (448 regular questions and 28 tie-breakers) across 38 categories. The built-in answer key is public in this repository. Hosts can save multiple custom games in their browser. Export a game to move it between devices. Export files include the answers.
+QuizJive includes 596 bilingual questions (568 regular questions and 28 tie-breakers) across 38 categories. The built-in answer key is public in this repository. Hosts can save multiple custom games in their browser. Export a game to move it between devices. Export files include the answers.
 
 ## Question themes
 
 General combines 28 categories. Pakistan groups 10 categories covering trivia and TV dramas. Each built-in category adds four questions for 16–32 tiles. Saved games from earlier releases can still have fewer categories. Visual themes work with either question theme.
+
+Choose **Easy**, **Medium**, **Hard** or **Mixed** during setup. Difficulty is relative to the topic. Mixed is the default and draws at least one question at each level per built-in category, ordered from easiest to hardest. The fourth comes from the largest remaining level. Single-level boards keep the same difficulty across all four point values. Saved games remember the setting. Handwritten questions and bonus tie-breakers are independent of difficulty. Switching levels keeps your history. A category needs four fresh questions matching your setting.
+
+Research references for the expansion include [NASA on Io](https://science.nasa.gov/jupiter/jupiter-moons/io/facts/), [NOAA on thermoclines](https://oceanservice.noaa.gov/facts/thermocline.html), the [National Assembly of Pakistan](https://www.na.gov.pk/en/content.php?id=75), [Guinness World Records on squash](https://www.guinnessworldrecords.com/world-records/84769-most-wins-of-the-british-open-squash-championships-male) and HUM TV’s credits for [Mann Jogi](https://hum.tv/dramas/mann-jogi/) and [Zard Patton Ka Bunn](https://hum.tv/dramas/zard-patton-ka-bunn/).
 
 ### Question history
 

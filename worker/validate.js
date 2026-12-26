@@ -1,4 +1,5 @@
 // Shared validation. Rebuild only the allowed fields before storing a game.
+const difficulties=['easy','medium','hard','mixed'];
 function validateGame(value,catalog,requireFresh=false){
  const clean=(v,n,label,optional=false)=>{
   if(typeof v!=='string'||v.trim().length>n||(!optional&&!v.trim()))throw Error(label+' needs '+(optional?'0':'1')+'–'+n+' characters.');
@@ -6,12 +7,14 @@ function validateGame(value,catalog,requireFresh=false){
  };
  const title=clean(value?.title,42,'Game title');
  const seconds=value.seconds;
+ const difficulty=value.difficulty??'mixed';
+ if(!difficulties.includes(difficulty))throw Error('Choose a difficulty.');
  if(![15,30,45,60].includes(seconds))throw Error('Select a voting time.');
  if(!Array.isArray(value.topics)||!value.topics.length||value.topics.length>8)throw Error('Add up to 8 categories.');
  const names=new Set(),prompts=new Set();
  const topics=value.topics.map((t,i)=>{
   const bank=t?.id!==undefined?catalog.find(c=>c.id===t.id):null;
-  if(t?.id!==undefined&&(!bank||requireFresh&&!bank.left))throw Error('Pick another topic or reset question history before building this game.');
+  if(t?.id!==undefined&&(!bank||requireFresh&&!(bank.levels?.[difficulty]??bank.left)))throw Error('Choose another difficulty, replace used topics or reset question history.');
   const name=bank?.name??clean(t?.name,30,'Category '+(i+1));
   const key=name.toLowerCase();
   if(names.has(key))throw Error('Use different category names.');
@@ -31,5 +34,5 @@ function validateGame(value,catalog,requireFresh=false){
    return {prompt,answers,correct:q.correct,urdu};
   })};
  });
- return {title,seconds,topics};
+ return {title,seconds,topics,difficulty};
 }

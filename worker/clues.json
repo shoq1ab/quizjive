@@ -126,6 +126,12 @@
               "Capybara"
             ]
           ]
+        ],
+        "levels": [
+          "eeee",
+          "mmmm",
+          "mmmm",
+          "hhhh"
         ]
       },
       {
@@ -251,6 +257,12 @@
               "8"
             ]
           ]
+        ],
+        "levels": [
+          "eeee",
+          "mmmm",
+          "mmmm",
+          "hhhh"
         ]
       },
       {
@@ -376,6 +388,12 @@
               "Button"
             ]
           ]
+        ],
+        "levels": [
+          "eeee",
+          "mmmm",
+          "mmmm",
+          "hhhh"
         ]
       },
       {
@@ -501,6 +519,12 @@
               "A plastic cup"
             ]
           ]
+        ],
+        "levels": [
+          "eeee",
+          "mmmm",
+          "mmmm",
+          "hhhh"
         ]
       },
       {
@@ -520,6 +544,13 @@
               "Beach",
               "River",
               "Desert"
+            ],
+            [
+              "What slow-moving mass of ice carves valleys?",
+              "Glacier",
+              "Canyon",
+              "Isthmus",
+              "Archipelago"
             ]
           ],
           [
@@ -536,6 +567,13 @@
               "Mountain",
               "River",
               "Valley"
+            ],
+            [
+              "What is a deep, narrow valley with steep sides called?",
+              "Canyon",
+              "Glacier",
+              "Isthmus",
+              "Archipelago"
             ]
           ],
           [
@@ -552,6 +590,13 @@
               "Mountain",
               "Desert",
               "Valley"
+            ],
+            [
+              "What narrow strip of land connects two larger land areas?",
+              "Isthmus",
+              "Glacier",
+              "Canyon",
+              "Archipelago"
             ]
           ],
           [
@@ -568,8 +613,21 @@
               "Mountain",
               "Island",
               "Valley"
+            ],
+            [
+              "What is the geographic term for a group of islands?",
+              "Archipelago",
+              "Glacier",
+              "Canyon",
+              "Isthmus"
             ]
           ]
+        ],
+        "levels": [
+          "eem",
+          "eem",
+          "mmh",
+          "hhh"
         ]
       },
       {
@@ -589,6 +647,13 @@
               "Circle",
               "Square",
               "Pentagon"
+            ],
+            [
+              "Which shape has eight sides?",
+              "Octagon",
+              "Rhombus",
+              "Trapezoid",
+              "Decagon"
             ]
           ],
           [
@@ -605,6 +670,13 @@
               "Circle",
               "Triangle",
               "Square"
+            ],
+            [
+              "Which quadrilateral must have four equal sides but need not have right angles?",
+              "Rhombus",
+              "Octagon",
+              "Trapezoid",
+              "Decagon"
             ]
           ],
           [
@@ -621,6 +693,13 @@
               "Cube",
               "Square",
               "Rectangle"
+            ],
+            [
+              "Which of these shapes can have exactly one pair of parallel sides?",
+              "Trapezoid",
+              "Octagon",
+              "Rhombus",
+              "Decagon"
             ]
           ],
           [
@@ -637,8 +716,21 @@
               "Triangle",
               "Square",
               "Pentagon"
+            ],
+            [
+              "A regular polygon has exterior angles of 36°. What is it?",
+              "Decagon",
+              "Octagon",
+              "Rhombus",
+              "Trapezoid"
             ]
           ]
+        ],
+        "levels": [
+          "eeh",
+          "eeh",
+          "mmh",
+          "mmh"
         ]
       }
     ],
@@ -807,6 +899,12 @@
               "Spike Lee"
             ]
           ]
+        ],
+        "levels": [
+          "eeee",
+          "mmmm",
+          "mmmm",
+          "hhhh"
         ]
       },
       {
@@ -932,6 +1030,12 @@
               "Stream"
             ]
           ]
+        ],
+        "levels": [
+          "eeee",
+          "mmmm",
+          "mmmm",
+          "hhhh"
         ]
       },
       {
@@ -1057,6 +1161,12 @@
               "Concassé"
             ]
           ]
+        ],
+        "levels": [
+          "eeee",
+          "mmmm",
+          "mmmm",
+          "hhhh"
         ]
       },
       {
@@ -1182,6 +1292,12 @@
               "Strait of Gibraltar"
             ]
           ]
+        ],
+        "levels": [
+          "eeee",
+          "mmmm",
+          "mmmm",
+          "hhhh"
         ]
       },
       {
@@ -1201,6 +1317,13 @@
               "Uranus",
               "Jupiter",
               "Saturn"
+            ],
+            [
+              "Which moon of Jupiter is the most volcanically active world in our solar system?",
+              "Io",
+              "Europa",
+              "Triton",
+              "Enceladus"
             ]
           ],
           [
@@ -1217,6 +1340,13 @@
               "Neptune",
               "Mars",
               "Uranus"
+            ],
+            [
+              "Which of these icy moons of Jupiter has a surface crisscrossed by reddish lines?",
+              "Europa",
+              "Io",
+              "Triton",
+              "Enceladus"
             ]
           ],
           [
@@ -1233,6 +1363,13 @@
               "Neptune",
               "Jupiter",
               "Uranus"
+            ],
+            [
+              "Which large moon orbits Neptune opposite to the planet’s rotation?",
+              "Triton",
+              "Io",
+              "Europa",
+              "Enceladus"
             ]
           ],
           [
@@ -1249,8 +1386,21 @@
               "Mercury",
               "Jupiter",
               "Venus"
+            ],
+            [
+              "Which Saturnian moon sprays icy plumes from fractures called tiger stripes?",
+              "Enceladus",
+              "Io",
+              "Europa",
+              "Triton"
             ]
           ]
+        ],
+        "levels": [
+          "eem",
+          "eem",
+          "mmh",
+          "hhh"
         ]
       },
       {
@@ -1270,6 +1420,13 @@
               "Tides",
               "Current",
               "Salinity"
+            ],
+            [
+              "Where does river water mix with the sea in a partly enclosed coastal area?",
+              "Estuary",
+              "Gyre",
+              "Thermocline",
+              "Halocline"
             ]
           ],
           [
@@ -1286,6 +1443,13 @@
               "Indian",
               "Atlantic",
               "Arctic"
+            ],
+            [
+              "What is a large circular system of ocean currents called?",
+              "Gyre",
+              "Estuary",
+              "Thermocline",
+              "Halocline"
             ]
           ],
           [
@@ -1302,6 +1466,13 @@
               "Tides",
               "Current",
               "Upwelling"
+            ],
+            [
+              "In which layer does ocean temperature change rapidly with depth?",
+              "Thermocline",
+              "Estuary",
+              "Gyre",
+              "Halocline"
             ]
           ],
           [
@@ -1318,8 +1489,21 @@
               "Tides",
               "Salinity",
               "Tsunami"
+            ],
+            [
+              "Which layer is defined by a sharp change in salinity with depth?",
+              "Halocline",
+              "Estuary",
+              "Gyre",
+              "Thermocline"
             ]
           ]
+        ],
+        "levels": [
+          "eem",
+          "eem",
+          "mmh",
+          "hhh"
         ]
       }
     ],
@@ -1396,6 +1580,13 @@
               "Peshawar",
               "Multan",
               "Islamabad"
+            ],
+            [
+              "In which city is Mazar-e-Quaid?",
+              "Karachi",
+              "Lahore",
+              "Bahawalpur",
+              "Hyderabad"
             ]
           ],
           [
@@ -1426,6 +1617,13 @@
               "Jhelum",
               "Chenab",
               "Ravi"
+            ],
+            [
+              "Which city’s old quarter contains the Wazir Khan Mosque?",
+              "Lahore",
+              "Karachi",
+              "Bahawalpur",
+              "Hyderabad"
             ]
           ],
           [
@@ -1456,6 +1654,13 @@
               "Lahore",
               "Sialkot",
               "Kasur"
+            ],
+            [
+              "In which city would you visit Noor Mahal?",
+              "Bahawalpur",
+              "Karachi",
+              "Lahore",
+              "Hyderabad"
             ]
           ],
           [
@@ -1486,8 +1691,21 @@
               "Punjab",
               "Sindh",
               "Balochistan"
+            ],
+            [
+              "Which city in Sindh is home to the tombs of the Talpur Mirs and Pacco Qillo?",
+              "Hyderabad",
+              "Karachi",
+              "Lahore",
+              "Bahawalpur"
             ]
           ]
+        ],
+        "levels": [
+          "eeeee",
+          "mmmme",
+          "mmmmm",
+          "hhhhh"
         ]
       },
       {
@@ -1521,6 +1739,13 @@
               "Punjabi",
               "Sindhi",
               "Pashto"
+            ],
+            [
+              "In which year did Pakistan’s current Constitution first come into force?",
+              "1973",
+              "1962",
+              "1949",
+              "1970"
             ]
           ],
           [
@@ -1551,6 +1776,13 @@
               "A sun and moon",
               "Two stars",
               "A crescent and flower"
+            ],
+            [
+              "Pakistan’s second constitution came into force in which year?",
+              "1962",
+              "1973",
+              "1949",
+              "1970"
             ]
           ],
           [
@@ -1581,6 +1813,13 @@
               "Peacock",
               "Shaheen falcon",
               "Pigeon"
+            ],
+            [
+              "In which year was the Objectives Resolution adopted?",
+              "1949",
+              "1973",
+              "1962",
+              "1970"
             ]
           ],
           [
@@ -1611,8 +1850,21 @@
               "Khawaja Nazimuddin",
               "Muhammad Ali Jinnah",
               "Iskander Mirza"
+            ],
+            [
+              "When did Pakistan hold its first nationwide direct general elections for the National Assembly?",
+              "1970",
+              "1973",
+              "1962",
+              "1949"
             ]
           ]
+        ],
+        "levels": [
+          "eeeee",
+          "mmmmm",
+          "mmmmh",
+          "hhhhh"
         ]
       },
       {
@@ -1646,6 +1898,13 @@
               "Ajrak",
               "Sherwani",
               "Peshawari chappal"
+            ],
+            [
+              "Which creamy dessert is traditionally made by simmering rice in milk?",
+              "Kheer",
+              "Jalebi",
+              "Zarda",
+              "Multani sohan halwa"
             ]
           ],
           [
@@ -1676,6 +1935,13 @@
               "A cap",
               "A shawl",
               "A waistcoat"
+            ],
+            [
+              "Which spiral sweet is fried and dipped in sugar syrup?",
+              "Jalebi",
+              "Kheer",
+              "Zarda",
+              "Multani sohan halwa"
             ]
           ],
           [
@@ -1706,6 +1972,13 @@
               "Mehr",
               "Zakat",
               "Fitrana"
+            ],
+            [
+              "Which festive rice dish is sweet, often yellow and garnished with nuts?",
+              "Zarda",
+              "Kheer",
+              "Jalebi",
+              "Multani sohan halwa"
             ]
           ],
           [
@@ -1736,8 +2009,21 @@
               "Sindhi biryani",
               "Zarda",
               "Khichri"
+            ],
+            [
+              "Which dense, nut-studded sweet is a signature souvenir of the City of Saints in Punjab?",
+              "Multani sohan halwa",
+              "Kheer",
+              "Jalebi",
+              "Zarda"
             ]
           ]
+        ],
+        "levels": [
+          "eeeee",
+          "mmmme",
+          "mmmmm",
+          "hhhhh"
         ]
       },
       {
@@ -1771,6 +2057,13 @@
               "Cricket",
               "Tennis",
               "Field hockey"
+            ],
+            [
+              "Which Pakistani shared the 2014 Nobel Peace Prize with Kailash Satyarthi?",
+              "Malala Yousafzai",
+              "Abdul Sattar Edhi",
+              "Fatima Jinnah",
+              "Faiz Ahmed Faiz"
             ]
           ],
           [
@@ -1801,15 +2094,22 @@
               "Discus throw",
               "Long jump",
               "Shot put"
+            ],
+            [
+              "Which humanitarian founded a charity known for its vast ambulance network across Pakistan?",
+              "Abdul Sattar Edhi",
+              "Malala Yousafzai",
+              "Fatima Jinnah",
+              "Faiz Ahmed Faiz"
             ]
           ],
           [
             [
-              "Which actor played Dr. Zoya in the PTV classic Dhoop Kinare?",
-              "Marina Khan",
-              "Shehnaz Sheikh",
-              "Bushra Ansari",
-              "Badar Khalil"
+              "Who won ten men’s British Open squash titles between 1982 and 1991?",
+              "Jahangir Khan",
+              "Jansher Khan",
+              "Hashim Khan",
+              "Azam Khan"
             ],
             [
               "Which country did Pakistan beat in the 2009 men’s T20 World Cup final?",
@@ -1831,6 +2131,13 @@
               "Fatima Surayya Bajia",
               "Bano Qudsia",
               "Umera Ahmed"
+            ],
+            [
+              "Which Pakistani leader was a dentist and contested the 1965 presidential election?",
+              "Fatima Jinnah",
+              "Malala Yousafzai",
+              "Abdul Sattar Edhi",
+              "Faiz Ahmed Faiz"
             ]
           ],
           [
@@ -1861,8 +2168,21 @@
               "Waqar Younis",
               "Aaqib Javed",
               "Mushtaq Ahmed"
+            ],
+            [
+              "Which poet wrote the collection Naqsh-e-Faryadi?",
+              "Faiz Ahmed Faiz",
+              "Malala Yousafzai",
+              "Abdul Sattar Edhi",
+              "Fatima Jinnah"
             ]
           ]
+        ],
+        "levels": [
+          "eeeee",
+          "mmmme",
+          "mmmmm",
+          "hhhhh"
         ]
       },
       {
@@ -1882,6 +2202,13 @@
               "Peshawar",
               "Multan",
               "Sialkot"
+            ],
+            [
+              "Which valley in Khyber Pakhtunkhwa is home to the ski area of Malam Jabba?",
+              "Swat",
+              "Hunza",
+              "Kaghan",
+              "Neelum"
             ]
           ],
           [
@@ -1898,6 +2225,13 @@
               "Punjab",
               "Balochistan",
               "Khyber Pakhtunkhwa"
+            ],
+            [
+              "Which valley is home to Karimabad and Baltit Fort?",
+              "Hunza",
+              "Swat",
+              "Kaghan",
+              "Neelum"
             ]
           ],
           [
@@ -1914,6 +2248,13 @@
               "Peshawar",
               "Gwadar",
               "Multan"
+            ],
+            [
+              "Naran and Lake Saif-ul-Muluk are in which valley?",
+              "Kaghan",
+              "Swat",
+              "Hunza",
+              "Neelum"
             ]
           ],
           [
@@ -1930,8 +2271,21 @@
               "Peshawar",
               "Multan",
               "Sialkot"
+            ],
+            [
+              "Which valley in Azad Kashmir includes the towns of Keran and Kel?",
+              "Neelum",
+              "Swat",
+              "Hunza",
+              "Kaghan"
             ]
           ]
+        ],
+        "levels": [
+          "eem",
+          "eem",
+          "mmh",
+          "hhh"
         ]
       },
       {
@@ -1951,6 +2305,13 @@
               "Takht-i-Bahi",
               "Makli",
               "Rohtas Fort"
+            ],
+            [
+              "In which language did Shah Abdul Latif Bhittai compose the poetry of Shah Jo Risalo?",
+              "Sindhi",
+              "Pashto",
+              "Punjabi",
+              "Balochi"
             ]
           ],
           [
@@ -1967,6 +2328,13 @@
               "Taxila",
               "Takht-i-Bahi",
               "Rohtas Fort"
+            ],
+            [
+              "Which language is associated with the poetry of Khushal Khan Khattak and Rahman Baba?",
+              "Pashto",
+              "Sindhi",
+              "Punjabi",
+              "Balochi"
             ]
           ],
           [
@@ -1983,6 +2351,13 @@
               "Balti",
               "Hazara",
               "Brahui"
+            ],
+            [
+              "Which language is used for the traditional folk verse form called boliyan at Punjab’s weddings?",
+              "Punjabi",
+              "Sindhi",
+              "Pashto",
+              "Balochi"
             ]
           ],
           [
@@ -1999,8 +2374,21 @@
               "Makran",
               "Thar",
               "Pothohar"
+            ],
+            [
+              "In which language did poet Gul Khan Nasir write the collection Gulbang?",
+              "Balochi",
+              "Sindhi",
+              "Pashto",
+              "Punjabi"
             ]
           ]
+        ],
+        "levels": [
+          "eee",
+          "mme",
+          "hhm",
+          "hhm"
         ]
       }
     ],
@@ -2084,6 +2472,13 @@
               "Aangan Terha",
               "Ankahi",
               "Taleem-e-Balighan"
+            ],
+            [
+              "Which PTV comedy featured Mr. Shamim and the staff of an Islamabad lodging house?",
+              "Guest House",
+              "Aangan Terha",
+              "Dhuwan",
+              "Khuda Ki Basti"
             ]
           ],
           [
@@ -2121,6 +2516,13 @@
               "To find a missing book",
               "To learn how to fly",
               "To become a teacher"
+            ],
+            [
+              "Which PTV comedy featured Akbar, a former classical dancer working in a household?",
+              "Aangan Terha",
+              "Guest House",
+              "Dhuwan",
+              "Khuda Ki Basti"
             ]
           ],
           [
@@ -2158,6 +2560,13 @@
               "Kamal Ahmed Rizvi",
               "Saleem Nasir",
               "Jamshed Ansari"
+            ],
+            [
+              "Which PTV crime serial was written by Ashir Azeem, who also played Azhar?",
+              "Dhuwan",
+              "Guest House",
+              "Aangan Terha",
+              "Khuda Ki Basti"
             ]
           ],
           [
@@ -2195,8 +2604,21 @@
               "Shahzad Khalil",
               "Sahira Kazmi",
               "Sarmad Khoosat"
+            ],
+            [
+              "Which classic PTV serial was adapted from a novel by Shaukat Siddiqui?",
+              "Khuda Ki Basti",
+              "Guest House",
+              "Aangan Terha",
+              "Dhuwan"
             ]
           ]
+        ],
+        "levels": [
+          "eeeeee",
+          "mmmmmm",
+          "mmmmmm",
+          "hhhhhh"
         ]
       },
       {
@@ -2237,6 +2659,13 @@
               "Suno Chanda",
               "Ishq Jalebi",
               "Jaan Nisar"
+            ],
+            [
+              "Which drama brings together village student Meenu and Dr. Nofil?",
+              "Zard Patton Ka Bunn",
+              "Qarz-e-Jaan",
+              "Mann Jogi",
+              "Ishq-e-Laa"
             ]
           ],
           [
@@ -2274,6 +2703,13 @@
               "Parwarish",
               "Tere Bin",
               "Jaan Nisar"
+            ],
+            [
+              "Which HUM drama follows Nishwa as she pursues justice for her family?",
+              "Qarz-e-Jaan",
+              "Zard Patton Ka Bunn",
+              "Mann Jogi",
+              "Ishq-e-Laa"
             ]
           ],
           [
@@ -2311,6 +2747,13 @@
               "Meem Se Mohabbat",
               "Yaqeen Ka Safar",
               "Fairy Tale"
+            ],
+            [
+              "Which drama follows Ibrahim and Aliya as they flee a violent crowd?",
+              "Mann Jogi",
+              "Zard Patton Ka Bunn",
+              "Qarz-e-Jaan",
+              "Ishq-e-Laa"
             ]
           ],
           [
@@ -2348,8 +2791,21 @@
               "His sister",
               "His aunt",
               "His neighbor"
+            ],
+            [
+              "Which drama connects the lives of Azlaan, Shanaya and Azka?",
+              "Ishq-e-Laa",
+              "Zard Patton Ka Bunn",
+              "Qarz-e-Jaan",
+              "Mann Jogi"
             ]
           ]
+        ],
+        "levels": [
+          "eeeeee",
+          "mmmmme",
+          "mmmmmm",
+          "hhhhhm"
         ]
       },
       {
@@ -2390,6 +2846,13 @@
               "Bilal Abbas Khan",
               "Ahad Raza Mir",
               "Ahmed Ali Akbar"
+            ],
+            [
+              "Who played Ashar opposite Mahira Khan in Humsafar?",
+              "Fawad Khan",
+              "Bilal Abbas Khan",
+              "Ahad Raza Mir",
+              "Hamza Sohail"
             ]
           ],
           [
@@ -2427,6 +2890,13 @@
               "Danish Taimoor",
               "Haroon Shahid",
               "Wahaj Ali"
+            ],
+            [
+              "Who played Shahmeer in Ishq Murshid?",
+              "Bilal Abbas Khan",
+              "Fawad Khan",
+              "Ahad Raza Mir",
+              "Hamza Sohail"
             ]
           ],
           [
@@ -2464,6 +2934,13 @@
               "Hamza Sohail",
               "Fahad Mustafa",
               "Danish Taimoor"
+            ],
+            [
+              "Which actor played Dr. Asfandyar in Yaqeen Ka Safar?",
+              "Ahad Raza Mir",
+              "Fawad Khan",
+              "Bilal Abbas Khan",
+              "Hamza Sohail"
             ]
           ],
           [
@@ -2501,8 +2978,21 @@
               "Ayeza Khan",
               "Mira Sethi",
               "Hira Soomro"
+            ],
+            [
+              "Which actor played Farjaad opposite Sehar Khan in Fairy Tale?",
+              "Hamza Sohail",
+              "Fawad Khan",
+              "Bilal Abbas Khan",
+              "Ahad Raza Mir"
             ]
           ]
+        ],
+        "levels": [
+          "eeeeee",
+          "mmmmme",
+          "mmmmmm",
+          "hhhhhm"
         ]
       },
       {
@@ -2543,6 +3033,13 @@
               "Umera Ahmed",
               "Farhat Ishtiaq",
               "Khalil-ur-Rehman Qamar"
+            ],
+            [
+              "Who wrote Zard Patton Ka Bunn?",
+              "Mustafa Afridi",
+              "Zafar Mairaj",
+              "Qaisera Hayat",
+              "Farhat Ishtiaq"
             ]
           ],
           [
@@ -2580,6 +3077,13 @@
               "Nooran Makhdoom",
               "Sarah Majeed",
               "Kiran Siddiqui"
+            ],
+            [
+              "Who wrote the screenplay for Mann Jogi?",
+              "Zafar Mairaj",
+              "Mustafa Afridi",
+              "Qaisera Hayat",
+              "Farhat Ishtiaq"
             ]
           ],
           [
@@ -2617,6 +3121,13 @@
               "Jal",
               "Fuzön",
               "Strings"
+            ],
+            [
+              "Who wrote Ishq-e-Laa for HUM TV?",
+              "Qaisera Hayat",
+              "Mustafa Afridi",
+              "Zafar Mairaj",
+              "Farhat Ishtiaq"
             ]
           ],
           [
@@ -2654,8 +3165,21 @@
               "Farooq Rind",
               "Sarmad Khoosat",
               "Aehsun Talish"
+            ],
+            [
+              "Which novelist wrote the story adapted as Diyar-e-Dil?",
+              "Farhat Ishtiaq",
+              "Mustafa Afridi",
+              "Zafar Mairaj",
+              "Qaisera Hayat"
             ]
           ]
+        ],
+        "levels": [
+          "eeeeee",
+          "mmmmmm",
+          "mmmmmh",
+          "hhhhhh"
         ]
       }
     ],
@@ -2718,6 +3242,13 @@
               "Bicycle",
               "Submarine",
               "Tricycle"
+            ],
+            [
+              "Which vehicle runs on rails laid along city streets?",
+              "Tram",
+              "Ferry",
+              "Hovercraft",
+              "Funicular"
             ]
           ],
           [
@@ -2734,6 +3265,13 @@
               "Submarine",
               "Tricycle",
               "Train"
+            ],
+            [
+              "Which boat regularly takes cars across a stretch of water?",
+              "Ferry",
+              "Tram",
+              "Hovercraft",
+              "Funicular"
             ]
           ],
           [
@@ -2750,6 +3288,13 @@
               "Tricycle",
               "Train",
               "Bicycle"
+            ],
+            [
+              "Which vehicle rides on a cushion of air over water or land?",
+              "Hovercraft",
+              "Tram",
+              "Ferry",
+              "Funicular"
             ]
           ],
           [
@@ -2766,8 +3311,21 @@
               "Train",
               "Bicycle",
               "Submarine"
+            ],
+            [
+              "Which hillside railway uses a cable to pull cars up a steep slope?",
+              "Funicular",
+              "Tram",
+              "Ferry",
+              "Hovercraft"
             ]
           ]
+        ],
+        "levels": [
+          "eem",
+          "eem",
+          "mmh",
+          "hhh"
         ]
       },
       {
@@ -2787,6 +3345,13 @@
               "Dentist",
               "Librarian",
               "Tailor"
+            ],
+            [
+              "Who repairs a leaking water pipe?",
+              "Plumber",
+              "Electrician",
+              "Cartographer",
+              "Archaeologist"
             ]
           ],
           [
@@ -2803,6 +3368,13 @@
               "Librarian",
               "Tailor",
               "Baker"
+            ],
+            [
+              "Who installs wiring for lights in a house?",
+              "Electrician",
+              "Plumber",
+              "Cartographer",
+              "Archaeologist"
             ]
           ],
           [
@@ -2819,6 +3391,13 @@
               "Tailor",
               "Baker",
               "Dentist"
+            ],
+            [
+              "Who makes maps of countries and coastlines?",
+              "Cartographer",
+              "Plumber",
+              "Electrician",
+              "Archaeologist"
             ]
           ],
           [
@@ -2835,8 +3414,21 @@
               "Baker",
               "Dentist",
               "Librarian"
+            ],
+            [
+              "Who studies past societies by excavating objects they left behind?",
+              "Archaeologist",
+              "Plumber",
+              "Electrician",
+              "Cartographer"
             ]
           ]
+        ],
+        "levels": [
+          "eee",
+          "mme",
+          "mmh",
+          "hhh"
         ]
       },
       {
@@ -2856,6 +3448,13 @@
               "Sunflower",
               "Pea",
               "Potato"
+            ],
+            [
+              "Which root has a peppery bite and can be long and white or round and red?",
+              "Radish",
+              "Broccoli",
+              "Asparagus",
+              "Artichoke"
             ]
           ],
           [
@@ -2872,6 +3471,13 @@
               "Pea",
               "Potato",
               "Carrot"
+            ],
+            [
+              "Which vegetable looks like a tiny tree with green flower buds?",
+              "Broccoli",
+              "Radish",
+              "Asparagus",
+              "Artichoke"
             ]
           ],
           [
@@ -2888,6 +3494,13 @@
               "Potato",
               "Carrot",
               "Sunflower"
+            ],
+            [
+              "Which perennial vegetable is harvested as tender spears before its ferny growth appears?",
+              "Asparagus",
+              "Radish",
+              "Broccoli",
+              "Artichoke"
             ]
           ],
           [
@@ -2904,8 +3517,21 @@
               "Carrot",
               "Sunflower",
               "Pea"
+            ],
+            [
+              "Which edible thistle has a tender heart inside a large flower bud?",
+              "Artichoke",
+              "Radish",
+              "Broccoli",
+              "Asparagus"
             ]
           ]
+        ],
+        "levels": [
+          "eem",
+          "eem",
+          "mmh",
+          "hhh"
         ]
       },
       {
@@ -2925,6 +3551,13 @@
               "6",
               "12",
               "15"
+            ],
+            [
+              "Four tables each have four chairs. How many chairs altogether?",
+              "16",
+              "18",
+              "24",
+              "21"
             ]
           ],
           [
@@ -2941,6 +3574,13 @@
               "12",
               "15",
               "2"
+            ],
+            [
+              "What is half of 36?",
+              "18",
+              "16",
+              "24",
+              "21"
             ]
           ],
           [
@@ -2957,6 +3597,13 @@
               "15",
               "2",
               "6"
+            ],
+            [
+              "How many hours are in three quarters of 32 hours?",
+              "24",
+              "16",
+              "18",
+              "21"
             ]
           ],
           [
@@ -2973,8 +3620,21 @@
               "2",
               "6",
               "12"
+            ],
+            [
+              "Add all the dots on a standard six-sided die. What is the total?",
+              "21",
+              "16",
+              "18",
+              "24"
             ]
           ]
+        ],
+        "levels": [
+          "eem",
+          "eem",
+          "mmh",
+          "hhh"
         ]
       }
     ],
@@ -3016,6 +3676,13 @@
               "Seoul",
               "Nairobi",
               "Brasília"
+            ],
+            [
+              "Which city is the capital of Portugal?",
+              "Lisbon",
+              "Hanoi",
+              "Thimphu",
+              "Tbilisi"
             ]
           ],
           [
@@ -3032,6 +3699,13 @@
               "Nairobi",
               "Brasília",
               "Madrid"
+            ],
+            [
+              "Which city is Vietnam’s capital?",
+              "Hanoi",
+              "Lisbon",
+              "Thimphu",
+              "Tbilisi"
             ]
           ],
           [
@@ -3048,6 +3722,13 @@
               "Brasília",
               "Madrid",
               "Seoul"
+            ],
+            [
+              "Which city is the capital of Bhutan?",
+              "Thimphu",
+              "Lisbon",
+              "Hanoi",
+              "Tbilisi"
             ]
           ],
           [
@@ -3064,8 +3745,21 @@
               "Madrid",
               "Seoul",
               "Nairobi"
+            ],
+            [
+              "Which city on the Kura River is the capital of Georgia?",
+              "Tbilisi",
+              "Lisbon",
+              "Hanoi",
+              "Thimphu"
             ]
           ]
+        ],
+        "levels": [
+          "eem",
+          "eem",
+          "mmh",
+          "hhh"
         ]
       },
       {
@@ -3085,6 +3779,13 @@
               "Brazil",
               "Nepal",
               "South Korea"
+            ],
+            [
+              "Which country has a square red national flag bearing a white cross?",
+              "Switzerland",
+              "Jamaica",
+              "Barbados",
+              "Kyrgyzstan"
             ]
           ],
           [
@@ -3101,6 +3802,13 @@
               "Nepal",
               "South Korea",
               "Canada"
+            ],
+            [
+              "Which flag has a gold diagonal cross with green and black triangles?",
+              "Jamaica",
+              "Switzerland",
+              "Barbados",
+              "Kyrgyzstan"
             ]
           ],
           [
@@ -3117,6 +3825,13 @@
               "South Korea",
               "Canada",
               "Brazil"
+            ],
+            [
+              "Which flag features a broken black trident between blue panels?",
+              "Barbados",
+              "Switzerland",
+              "Jamaica",
+              "Kyrgyzstan"
             ]
           ],
           [
@@ -3133,8 +3848,21 @@
               "Canada",
               "Brazil",
               "Nepal"
+            ],
+            [
+              "Which flag depicts the roof opening of a yurt inside a golden sun?",
+              "Kyrgyzstan",
+              "Switzerland",
+              "Jamaica",
+              "Barbados"
             ]
           ]
+        ],
+        "levels": [
+          "eee",
+          "mme",
+          "hhm",
+          "hhm"
         ]
       },
       {
@@ -3154,6 +3882,13 @@
               "Mexico",
               "Cambodia",
               "Ethiopia"
+            ],
+            [
+              "In which country is the palace of Versailles?",
+              "France",
+              "Australia",
+              "Spain",
+              "Indonesia"
             ]
           ],
           [
@@ -3170,6 +3905,13 @@
               "Cambodia",
               "Ethiopia",
               "China"
+            ],
+            [
+              "Where would you find the sail-shaped Sydney Opera House?",
+              "Australia",
+              "France",
+              "Spain",
+              "Indonesia"
             ]
           ],
           [
@@ -3186,6 +3928,13 @@
               "Ethiopia",
               "China",
               "Mexico"
+            ],
+            [
+              "Which country is home to the Alhambra in Granada?",
+              "Spain",
+              "France",
+              "Australia",
+              "Indonesia"
             ]
           ],
           [
@@ -3202,8 +3951,21 @@
               "China",
               "Mexico",
               "Cambodia"
+            ],
+            [
+              "The temple of Borobudur on Java lies in which country?",
+              "Indonesia",
+              "France",
+              "Australia",
+              "Spain"
             ]
           ]
+        ],
+        "levels": [
+          "eee",
+          "mme",
+          "hhm",
+          "hhm"
         ]
       },
       {
@@ -3223,6 +3985,13 @@
               "Seine",
               "Amazon",
               "Zambezi"
+            ],
+            [
+              "Which river runs through Rome?",
+              "Tiber",
+              "Ganges",
+              "Vltava",
+              "Volga"
             ]
           ],
           [
@@ -3239,6 +4008,13 @@
               "Amazon",
               "Zambezi",
               "Thames"
+            ],
+            [
+              "Which river flows past the ghats of Varanasi?",
+              "Ganges",
+              "Tiber",
+              "Vltava",
+              "Volga"
             ]
           ],
           [
@@ -3255,6 +4031,13 @@
               "Zambezi",
               "Thames",
               "Seine"
+            ],
+            [
+              "Prague’s Charles Bridge spans which river?",
+              "Vltava",
+              "Tiber",
+              "Ganges",
+              "Volga"
             ]
           ],
           [
@@ -3271,8 +4054,21 @@
               "Thames",
               "Seine",
               "Amazon"
+            ],
+            [
+              "Which river flows through Kazan and empties into the Caspian Sea?",
+              "Volga",
+              "Tiber",
+              "Ganges",
+              "Vltava"
             ]
           ]
+        ],
+        "levels": [
+          "eem",
+          "eem",
+          "mmh",
+          "hhh"
         ]
       }
     ],
@@ -3314,6 +4110,13 @@
               "Dew",
               "Frost",
               "Fog"
+            ],
+            [
+              "Which instrument measures how much rain has fallen?",
+              "Rain gauge",
+              "Barometer",
+              "Anemometer",
+              "Hygrometer"
             ]
           ],
           [
@@ -3330,6 +4133,13 @@
               "Fog",
               "Hail",
               "Dew"
+            ],
+            [
+              "Which instrument measures atmospheric pressure?",
+              "Barometer",
+              "Rain gauge",
+              "Anemometer",
+              "Hygrometer"
             ]
           ],
           [
@@ -3346,6 +4156,13 @@
               "Stratus",
               "Cumulonimbus",
               "Cirrus"
+            ],
+            [
+              "Which instrument measures wind speed?",
+              "Anemometer",
+              "Rain gauge",
+              "Barometer",
+              "Hygrometer"
             ]
           ],
           [
@@ -3362,8 +4179,21 @@
               "Cirrus",
               "Cumulus",
               "Stratus"
+            ],
+            [
+              "Which instrument measures humidity?",
+              "Hygrometer",
+              "Rain gauge",
+              "Barometer",
+              "Anemometer"
             ]
           ]
+        ],
+        "levels": [
+          "eee",
+          "mme",
+          "hhm",
+          "hhm"
         ]
       },
       {
@@ -3383,6 +4213,13 @@
               "Carbon",
               "Nitrogen",
               "Tungsten"
+            ],
+            [
+              "Which precious metal has the chemical symbol Au?",
+              "Gold",
+              "Copper",
+              "Antimony",
+              "Silver"
             ]
           ],
           [
@@ -3399,6 +4236,13 @@
               "Nitrogen",
               "Tungsten",
               "Oxygen"
+            ],
+            [
+              "Which reddish metal has the symbol Cu?",
+              "Copper",
+              "Gold",
+              "Antimony",
+              "Silver"
             ]
           ],
           [
@@ -3415,6 +4259,13 @@
               "Tungsten",
               "Oxygen",
               "Carbon"
+            ],
+            [
+              "Which element takes its symbol Sb from stibium?",
+              "Antimony",
+              "Gold",
+              "Copper",
+              "Silver"
             ]
           ],
           [
@@ -3431,8 +4282,21 @@
               "Oxygen",
               "Carbon",
               "Nitrogen"
+            ],
+            [
+              "Which metal’s symbol derives from the Latin argentum?",
+              "Silver",
+              "Gold",
+              "Copper",
+              "Antimony"
             ]
           ]
+        ],
+        "levels": [
+          "eem",
+          "eem",
+          "mmh",
+          "hhh"
         ]
       },
       {
@@ -3452,6 +4316,13 @@
               "Skin",
               "Kidneys",
               "Pancreas"
+            ],
+            [
+              "Which bone runs from hip to knee?",
+              "Femur",
+              "Patella",
+              "Scapula",
+              "Stapes"
             ]
           ],
           [
@@ -3468,6 +4339,13 @@
               "Kidneys",
               "Pancreas",
               "Lungs"
+            ],
+            [
+              "Which bone sits at the front of the knee joint?",
+              "Patella",
+              "Femur",
+              "Scapula",
+              "Stapes"
             ]
           ],
           [
@@ -3484,6 +4362,13 @@
               "Pancreas",
               "Lungs",
               "Skin"
+            ],
+            [
+              "What is the anatomical name of the shoulder blade?",
+              "Scapula",
+              "Femur",
+              "Patella",
+              "Stapes"
             ]
           ],
           [
@@ -3500,8 +4385,21 @@
               "Lungs",
               "Skin",
               "Kidneys"
+            ],
+            [
+              "Which tiny bone in the middle ear is shaped like a stirrup?",
+              "Stapes",
+              "Femur",
+              "Patella",
+              "Scapula"
             ]
           ]
+        ],
+        "levels": [
+          "eem",
+          "eem",
+          "mmh",
+          "hhh"
         ]
       },
       {
@@ -3521,6 +4419,13 @@
               "Bat",
               "Chameleon",
               "Pangolin"
+            ],
+            [
+              "Which Australian marsupial feeds mainly on eucalyptus leaves?",
+              "Koala",
+              "Beaver",
+              "Okapi",
+              "Narwhal"
             ]
           ],
           [
@@ -3537,6 +4442,13 @@
               "Chameleon",
               "Pangolin",
               "Giraffe"
+            ],
+            [
+              "Which large rodent is famous for building dams with branches?",
+              "Beaver",
+              "Koala",
+              "Okapi",
+              "Narwhal"
             ]
           ],
           [
@@ -3553,6 +4465,13 @@
               "Pangolin",
               "Giraffe",
               "Bat"
+            ],
+            [
+              "Which relative of the giraffe has zebra-like stripes on its legs?",
+              "Okapi",
+              "Koala",
+              "Beaver",
+              "Narwhal"
             ]
           ],
           [
@@ -3569,8 +4488,21 @@
               "Giraffe",
               "Bat",
               "Chameleon"
+            ],
+            [
+              "Which Arctic whale is known for a spiral tusk formed from a tooth?",
+              "Narwhal",
+              "Koala",
+              "Beaver",
+              "Okapi"
             ]
           ]
+        ],
+        "levels": [
+          "eee",
+          "mme",
+          "hhm",
+          "hhm"
         ]
       }
     ],
@@ -3612,6 +4544,13 @@
               "Six",
               "Three",
               "Two"
+            ],
+            [
+              "Which call means an otherwise legal delivery went too far out of the batter’s reach?",
+              "Wide",
+              "No-ball",
+              "Bye",
+              "Leg bye"
             ]
           ],
           [
@@ -3628,6 +4567,13 @@
               "Hat-trick",
               "Yorker",
               "Six"
+            ],
+            [
+              "What is called when a bowler oversteps the front crease at delivery?",
+              "No-ball",
+              "Wide",
+              "Bye",
+              "Leg bye"
             ]
           ],
           [
@@ -3644,6 +4590,13 @@
               "Yorker",
               "Six",
               "Duck"
+            ],
+            [
+              "A legal ball passes untouched by bat or body and the batters run. What extra is scored?",
+              "Bye",
+              "Wide",
+              "No-ball",
+              "Leg bye"
             ]
           ],
           [
@@ -3660,8 +4613,21 @@
               "Six",
               "Duck",
               "Hat-trick"
+            ],
+            [
+              "A batter tries a shot, misses and runs after the ball hits only the pad. What extra is this?",
+              "Leg bye",
+              "Wide",
+              "No-ball",
+              "Bye"
             ]
           ]
+        ],
+        "levels": [
+          "eem",
+          "eem",
+          "mmh",
+          "hhh"
         ]
       },
       {
@@ -3681,6 +4647,13 @@
               "Bishop",
               "Rook",
               "Pawn"
+            ],
+            [
+              "What tactic attacks two enemy pieces at once with one piece?",
+              "Fork",
+              "Pin",
+              "Skewer",
+              "En passant"
             ]
           ],
           [
@@ -3697,6 +4670,13 @@
               "Queen",
               "Pawn",
               "King"
+            ],
+            [
+              "What tactic keeps a piece from moving because it shields its king from attack?",
+              "Pin",
+              "Fork",
+              "Skewer",
+              "En passant"
             ]
           ],
           [
@@ -3713,6 +4693,13 @@
               "Knight",
               "King",
               "Rook"
+            ],
+            [
+              "What tactic forces a valuable piece to move, exposing a less valuable one behind it?",
+              "Skewer",
+              "Fork",
+              "Pin",
+              "En passant"
             ]
           ],
           [
@@ -3729,8 +4716,21 @@
               "Castling",
               "Checkmate",
               "Promotion"
+            ],
+            [
+              "Which special pawn capture must happen immediately after an opposing pawn advances two squares?",
+              "En passant",
+              "Fork",
+              "Pin",
+              "Skewer"
             ]
           ]
+        ],
+        "levels": [
+          "eem",
+          "eem",
+          "mmh",
+          "hhh"
         ]
       },
       {
@@ -3750,6 +4750,13 @@
               "Badminton",
               "Tennis",
               "Curling"
+            ],
+            [
+              "Which sport includes butterfly and backstroke races?",
+              "Swimming",
+              "Boxing",
+              "Biathlon",
+              "Modern pentathlon"
             ]
           ],
           [
@@ -3766,6 +4773,13 @@
               "Tennis",
               "Curling",
               "Football"
+            ],
+            [
+              "Which sport uses a ring, gloves and punches called jabs and hooks?",
+              "Boxing",
+              "Swimming",
+              "Biathlon",
+              "Modern pentathlon"
             ]
           ],
           [
@@ -3782,6 +4796,13 @@
               "Curling",
               "Football",
               "Badminton"
+            ],
+            [
+              "Which winter event combines cross-country skiing and rifle shooting?",
+              "Biathlon",
+              "Swimming",
+              "Boxing",
+              "Modern pentathlon"
             ]
           ],
           [
@@ -3798,8 +4819,21 @@
               "Football",
               "Badminton",
               "Tennis"
+            ],
+            [
+              "Which multi-sport event includes fencing, swimming and a laser run?",
+              "Modern pentathlon",
+              "Swimming",
+              "Boxing",
+              "Biathlon"
             ]
           ]
+        ],
+        "levels": [
+          "eee",
+          "mme",
+          "hhm",
+          "hhm"
         ]
       },
       {
@@ -3819,6 +4853,13 @@
               "Violin",
               "Trombone",
               "Oboe"
+            ],
+            [
+              "Which bright brass instrument commonly has three piston valves and a flared bell?",
+              "Trumpet",
+              "Clarinet",
+              "Bassoon",
+              "Celesta"
             ]
           ],
           [
@@ -3835,6 +4876,13 @@
               "Trombone",
               "Oboe",
               "Piano"
+            ],
+            [
+              "Which straight woodwind typically uses one reed and a cylindrical bore?",
+              "Clarinet",
+              "Trumpet",
+              "Bassoon",
+              "Celesta"
             ]
           ],
           [
@@ -3851,6 +4899,13 @@
               "Oboe",
               "Piano",
               "Violin"
+            ],
+            [
+              "Which low double-reed woodwind uses a curved metal tube called a bocal?",
+              "Bassoon",
+              "Trumpet",
+              "Clarinet",
+              "Celesta"
             ]
           ],
           [
@@ -3867,8 +4922,21 @@
               "Piano",
               "Violin",
               "Trombone"
+            ],
+            [
+              "Which keyboard instrument uses hammers to strike metal plates for a bell-like sound?",
+              "Celesta",
+              "Trumpet",
+              "Clarinet",
+              "Bassoon"
             ]
           ]
+        ],
+        "levels": [
+          "eem",
+          "eem",
+          "mmh",
+          "hhh"
         ]
       }
     ],

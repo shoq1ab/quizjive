@@ -29,9 +29,12 @@ function shuffle(items) {
 function categoryIds(board,index) {
   return boards[board].categories.length===4?[0,1,2,3]:rotation[index%rotation.length];
 }
+// IDs remain stable as questions are appended to each original tier.
+const questionPools=boards.map(board=>board.categories.map(c=>c.tiers.flatMap((tier,t)=>
+  tier.map((row,j)=>({id:t*1000+j,row,level:c.levels[t][j]})))));
 function newHistory(board) {
-  const pools=boards[board].categories.flatMap(c=>c.tiers).concat([boards[board].tie]);
-  return {next:0,orders:pools.map(pool=>shuffle(pool.map((_,i)=>i)))};
+  const {categories,tie}=boards[board];
+  return {next:0,seen:categories.map(()=>[]),tieOrder:shuffle(tie.map((_,i)=>i))};
 }
 
 function publicPlayer(p) {return {name:p.name,score:p.score,avatar:p.avatar};}
@@ -48,12 +51,25 @@ function inventory(b){
   const h=historyFor(b);
   h.used??=boards[b].categories.map((_,i)=>rotation.slice(0,h.next).filter((_,n)=>categoryIds(b,n).includes(i)).length);
   h.tieUsed??=h.next;
+  h.tieOrder??=h.orders.at(-1);
+  // Recover the exact positions dealt before difficulty selection was introduced.
+  h.seen??=boards[b].categories.map((c,i)=>c.tiers.flatMap((_,t)=>
+    h.orders[i*4+t].slice(0,h.used[i]).map(j=>t*1000+j)));
   return h;
 }
-function catalog(){
-  return boards.flatMap((board,b)=>board.categories.map((c,i)=>({
-    id:b*10+i,name:c.name,b,i,left:c.tiers[0].length-inventory(b).used[i]
-  })));
+function buckets(b,i){
+  const seen=inventory(b).seen[i],pool={e:[],m:[],h:[]};
+  for(const q of questionPools[b][i])if(!seen.includes(q.id))pool[q.level].push(q);
+  return pool;
+}
+function difficultyNow(){return game.custom?.difficulty??game.spec?.difficulty??'mixed'}
+function catalog(difficulty=difficultyNow()){
+  return boards.flatMap((board,b)=>board.categories.map((c,i)=>{
+    const {e,m,h}=buckets(b,i);
+    const levels={easy:Math.floor(e.length/4),medium:Math.floor(m.length/4),hard:Math.floor(h.length/4),
+      mixed:Math.min(e.length,m.length,h.length,Math.floor((e.length+m.length+h.length)/4))};
+    return {id:b*10+i,name:c.name,b,i,left:levels[difficulty],levels};
+  }));
 }
 function plan(b){
   const pref=categoryIds(b,inventory(b).next);
@@ -69,31 +85,44 @@ function roundsLeft(b){
   while(counts.sort((a,b)=>b-a)[3]>0){for(let i=0;i<4;i++)counts[i]--;n++}
   return n;
 }
-function selected(ids){
-  const all=catalog();
+function selected(ids,difficulty){
+  const all=catalog(difficulty);
   return ids.map(id=>all.find(c=>c.id===id));
 }
 function deal(board,custom){
   historyChanged=true;
-  const picks=custom?selected(custom.ids):plan(board);
+  const difficulty=custom?.difficulty??'mixed';
+  const picks=custom?selected(custom.ids,difficulty):plan(board);
   if(picks.length<(custom?1:4)||picks.some(c=>!c?.left))throw Error('Pick fresh categories to continue.');
   const clues=picks.flatMap(({b,i})=>{
     const h=inventory(b);
     if(custom)h.mixed=true;
-    const index=h.used[i]++;
-    return boards[b].categories[i].tiers.map((pool,t)=>pool[h.orders[i*4+t][index]]);
+    h.used[i]++;
+    const pool=buckets(b,i);
+    let levels=Array(4).fill(difficulty[0]);
+    if(difficulty==='mixed'){
+      // Take the fourth clue from the largest pool so future rounds stay balanced.
+      const extra=['m','e','h'].sort((a,b)=>pool[b].length-pool[a].length)[0];
+      levels=['e','m','h'].flatMap(k=>k===extra?[k,k]:[k]);
+    }
+    return levels.map(level=>{
+      const choices=pool[level];
+      const [q]=choices.splice(randomInt(choices.length),1);
+      h.seen[i].push(q.id);
+      return q.row;
+    });
   });
   const source=picks.find(({b})=>inventory(b).tieUsed<boards[b].tie.length)?.b;
   let tie;
   if(source!==undefined){
     const h=inventory(source);
-    tie=boards[source].tie[h.orders.at(-1)[h.tieUsed++]];
+    tie=boards[source].tie[h.tieOrder[h.tieUsed++]];
   }
   return {number:custom?undefined:++inventory(board).next,ids:picks.map(c=>c.i),clues,tie};
 }
 function compose(spec){
   const ids=spec.topics.filter(t=>t.id!==undefined).map(t=>t.id);
-  const stock=ids.length?deal(game.board,{ids}):null;
+  const stock=ids.length?deal(game.board,{ids,difficulty:spec.difficulty}):null;
   const clues=[],translated=[],names=[],sizes=[];
   let n=0;
   for(const t of spec.topics){
@@ -233,7 +262,7 @@ function view(role, ip, adapters, player) {
     ...(host ? {sharedHistory:!!data.profile,
       dealt:boards.reduce((n,_,b)=>n+inventory(b).used.reduce((sum,count)=>sum+4*count,0),0),
       boards:[{label:'General'},{label:'Pakistan'}],
-      spec:game.spec,prepared:!!game.deck&&!game.started,catalog:catalog(),custom:game.custom,seconds:game.seconds||45,
+      difficulty:difficultyNow(),spec:game.spec,prepared:!!game.deck&&!game.started,catalog:catalog(),custom:game.custom,seconds:game.seconds||45,
       questionSet:game.deck?.number,remainingSets:game.spec?0:game.custom?Math.min(...currentCategories().map(c=>c.left)):roundsLeft(game.board),
       networks:adapters,ip,projectorUrl:base(ip)+'/screen/'+room,remoteHostUrl:hostUrl(ip)} : {})
   };
@@ -268,12 +297,12 @@ function act({action,value,turn}) {
   }
   if(action==='configure'){
     if(turn!==game.boardTurn||a||game.started&&!game.finished)throw Error('The board has changed.');
-    const {ids,seconds}=value||{};
+    const {ids,seconds,difficulty='mixed'}=value||{};
     if(!Array.isArray(ids)||ids.length<4||ids.length>8||new Set(ids).size!==ids.length||
-       ![15,30,45,60].includes(seconds)||selected(ids).some(c=>!c?.left))
+       ![15,30,45,60].includes(seconds)||!difficulties.includes(difficulty)||selected(ids,difficulty).some(c=>!c?.left))
       throw Error('Choose 4–8 different categories with unused questions.');
     reset(Math.floor(ids[0]/10));
-    game.custom={ids};game.seconds=seconds;return;
+    game.custom={ids,difficulty};game.seconds=seconds;return;
   }
   if(action==='reset'||action==='recycle') {
     if(game.spec)throw Error('Choose a game from your library.');

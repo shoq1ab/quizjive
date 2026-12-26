@@ -4,6 +4,13 @@
 .board-options small,.intro-guide small{color:var(--ink);font-size:.85rem}
 body .board-options button[aria-pressed],#host-guide .demo-tiles button{background:var(--paper);color:var(--ink);padding:8px 4px;font-size:1rem;min-height:42px;flex:1;box-shadow:0 2px var(--ink)}
 body .board-options button[aria-pressed=true],#host-guide .demo-tiles button[aria-pressed=true]{background:var(--ink);color:white}
+.board-options .difficulty{grid-column:1/-1;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.board-options .difficulty [role=group]{flex:1 1 280px;margin:0;gap:5px}
+@media(max-width:600px){
+ .board-options .difficulty{gap:6px}
+ .board-options .difficulty [role=group]{flex-basis:100%}
+ body .board-options .difficulty button[aria-pressed]{font-size:.88rem;padding-inline:2px;min-width:0}
+}
 .intro-guide{margin:0;flex-wrap:wrap}
 #host-guide{background:var(--paper);color:var(--ink);width:min(94vw,520px);max-height:92dvh;border:2px solid;border-radius:22px;padding:clamp(16px,3vw,28px);box-shadow:4px 6px 0 var(--ink);margin:auto;text-align:left}
 #host-guide::backdrop{background:#10142699;backdrop-filter:blur(4px)}

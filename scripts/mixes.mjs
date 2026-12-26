@@ -5,7 +5,7 @@ import app from '../dist/server/index.js';
 const bank=JSON.parse(readFileSync('worker/clues.json','utf8'));
 const urdu=JSON.parse(readFileSync('worker/urdu.json','utf8'));
 const questions=bank.flatMap(b=>[...b.categories.flatMap(c=>c.tiers.flat()),...b.tie]);
-assert.equal(questions.length,476);
+assert.equal(questions.length,596);
 const byPrompt=new Map(questions.map(row=>[row[0],row]));
 const seen=[new Set(),new Set()];
 for(const row of questions){
@@ -18,7 +18,7 @@ for(const row of questions){
    seen[i].add(normalized);
  });
 }
-console.log('PASS 476 distinct prompts and four choices each in English and Urdu.');
+console.log('PASS 596 distinct prompts and four choices each in English and Urdu.');
 const sql=new DatabaseSync(':memory:');
 sql.exec(readFileSync('drizzle/0000_rooms.sql','utf8'));
 sql.exec(readFileSync('drizzle/0001_history_usage.sql','utf8'));
@@ -79,15 +79,15 @@ for(const [ids,seconds] of [[[0,14,10,11],15],[[0,21,30,31],30],[[0,11,23,33],60
 await act('switch',0);
 assert.equal(s.seconds,45);
 while(s.remainingSets||s.prepared){await play();if(s.remainingSets)await act('reset',0)}
-await deny([0,14,10,11],15);
+await deny([s.catalog.find(c=>c.b===0&&!c.left).id,14,10,11],15);
 await act('recycle',0);
 assert.equal(s.remainingSets,5);
 for(const i of [1,2,3,4,5,6,7]){
  await act('switch',i);
- if(i>=4)assert.equal(s.remainingSets,2);
+ if(i>=4)assert.equal(s.remainingSets,3);
  while(s.remainingSets||s.prepared){await play();if(s.remainingSets)await act('reset',i)}
 }
-assert.equal(prompts.size,432);
+assert(prompts.size>=500);
 for(const count of [4,5,6,7,8]){
  const fresh=await req('/rooms','',{});
  const path='/host/'+fresh.code,st='/state/'+fresh.code;
@@ -111,3 +111,50 @@ for(const count of [4,5,6,7,8]){
 console.log('PASS 4–8 categories, general pool, Pakistan theme, projector and final 400-point tile.');
 console.log('PASS custom rounds, timer settings, stale edit rejection, score flow, presets and '+prompts.size+' distinct prompts.');
 
+const levels=new Map();
+for(const category of bank.flatMap(board=>board.categories)){
+ const keys=category.levels.join('');
+ for(const k of 'emh')assert([...keys].filter(x=>x===k).length>=4,category.name);
+ category.tiers.forEach((tier,t)=>{
+  assert.equal(tier.length,category.levels[t].length);
+  tier.forEach(([prompt],i)=>levels.set(prompt,category.levels[t][i]));
+ });
+}
+async function checkDeal(ids,difficulty,historyKey,publish=false){
+ const r=await req('/rooms','',{historyKey});
+ const initial=await req('/state/'+r.code,r.key);
+ assert.equal(initial.difficulty,'mixed');
+ const call=(action,value,turn=initial.boardTurn,status=200)=>req('/host/'+r.code,r.key,{action,value,turn},status);
+ await call('configure',{ids,difficulty:'invalid',seconds:30},initial.boardTurn,400);
+ const ready=publish?await call('publishGame',{title:'Saved',topics:ids.map(id=>({id})),seconds:30,difficulty})
+  :await call('configure',{ids,seconds:30,difficulty});
+ assert.equal(ready.difficulty,difficulty??'mixed');
+ const started=await call('start',null,ready.boardTurn);
+ assert.equal(started.difficulty,ready.difficulty);
+ const deck=JSON.parse(sql.prepare('SELECT data FROM rooms WHERE code=?').get(r.code).data).game.deck;
+ const dealt=deck.clues.map(q=>q[0]);
+ for(let i=0;i<dealt.length;i+=4){
+  const keys=dealt.slice(i,i+4).map(q=>levels.get(q)).join('');
+  if(ready.difficulty==='mixed')assert.match(keys,/^e+m+h+$/);
+  else assert.equal(keys,difficulty[0].repeat(4));
+ }
+ return dealt;
+}
+for(const ids of [[0,5,14,41,52,60,70,73],[20,21,24,25,30,31,32,33]]){
+ for(const mode of ['easy','medium','hard','mixed'])await checkDeal(ids,mode,undefined,mode==='medium');
+ await checkDeal(ids,undefined,undefined,true);
+}
+const shared=new Set();
+for(const mode of ['hard','easy','medium']){
+ for(const prompt of await checkDeal([40,41,42,43],mode,'c'.repeat(32))){
+  assert(!shared.has(prompt));shared.add(prompt);
+ }
+}
+assert.equal(shared.size,48);
+// Simulate the original two-per-tier inventory after one round.
+const profile=JSON.parse(sql.prepare('SELECT data FROM rooms ORDER BY rowid DESC LIMIT 1').get().data).profile;
+const legacy={next:1,used:[1,1,1,1],orders:Array.from({length:17},()=>[0,1])};
+sql.prepare('UPDATE host_history SET queues=? WHERE profile=?').run(JSON.stringify({mapEntries:[[4,legacy]]}),profile);
+const old=new Set(bank[4].categories.flatMap(c=>c.tiers.map(t=>t[0][0])));
+for(const prompt of await checkDeal([40,41,42,43],'mixed','c'.repeat(32)))assert(!old.has(prompt));
+console.log('PASS all four difficulties on both themes, saved games, legacy history and cross-room switching.');
