@@ -8,16 +8,16 @@ Host a quiz from a laptop or tablet. Players scan a QR code or enter the room co
 
 ## Play a round
 
-1. Choose **Host a game** and **Take the host tour** to practice. Pick General or Pakistan, select 4–8 categories, then use **Quick play**, **Choose topics** or **Write my own**.
+1. Choose **Host a game** and **Take the host tour** to practice. Pick a question theme, select 4–8 categories, then use **Quick play**, **Choose topics** or **Write my own**.
 2. Set the voting time and open the lobby. Share the player link or room code. Keep the host link private.
 3. Start the round and pick a tile. Everyone can change their answer until voting closes. Each correct player earns the tile value.
 4. The next pick rotates among players with the fewest turns, favoring correct answers within that group.
 
-QuizJive includes 596 bilingual questions (568 regular questions and 28 tie-breakers) across 38 categories. The built-in answer key is public in this repository. Hosts can save multiple custom games in their browser. Export a game to move it between devices. Export files include the answers.
+QuizJive includes 1,236 bilingual questions (1,208 regular questions and 28 tie-breakers) across 42 categories. The built-in answer key is public in this repository. Hosts can save multiple custom games in their browser. Export a game to move it between devices. Export files include the answers.
 
 ## Question themes
 
-General combines 28 categories. Pakistan groups 10 categories covering trivia and TV dramas. Each built-in category adds four questions for 16–32 tiles. Saved games from earlier releases can still have fewer categories. Visual themes work with either question theme.
+General combines 32 categories. World Tour, Science Lab, Game Night and Pop Culture are focused collections from General with shared history. Pakistan groups 10 categories covering trivia and TV dramas. Each built-in category adds four questions for 16–32 tiles. Saved games from earlier releases can still have fewer categories. Each category has at least two full sets per difficulty from a fresh history. Quick play can rotate topics across games. Visual themes work with all collections.
 
 Choose **Easy**, **Medium**, **Hard** or **Mixed** during setup. Difficulty is relative to the topic. Mixed is the default and draws at least one question at each level per built-in category, ordered from easiest to hardest. The fourth comes from the largest remaining level. Single-level boards keep the same difficulty across all four point values. Saved games remember the setting. Handwritten questions and bonus tie-breakers are independent of difficulty. Switching levels keeps your history. A category needs four fresh questions matching your setting.
 
@@ -43,18 +43,25 @@ Daily UTC counts include room creation, round starts, rounds receiving a first v
 
 | Subject | Categories |
 | --- | --- |
-| Little Stars | On the Move, Who Helps?, Garden Hunt, Number Ninjas |
+| Everyday Life | On the Move, Professions, Garden Hunt, Mental Math |
 | World Tour | Capital Hop, Flag Files, Postcard Places, River Routes |
 | Science Lab | Weather Watch, Element Match, Inside Us, Wild Wonders |
+| Pop Culture | Hollywood, Gaming, Pop Music, Brands & Apps |
 | Game Night | Cricket Calls, Chess Club, Name the Sport, Sound Check |
 
 Selected references for these original questions include [UNESCO on Petra](https://whc.unesco.org/en/list/326/), [NASA on Ceres](https://science.nasa.gov/dwarf-planets/ceres/facts/), [San Diego Zoo on axolotls](https://animals.sandiegozoo.org/animals/axolotl), [FIDE chess rules](https://handbook.fide.com/chapter/E012023), [IFAB field dimensions](https://theifab.com/laws/2025-26/the-field-of-play/) and [Philharmonia on the oboe](https://philharmonia.co.uk/resources/instruments/oboe/).
+
+New question references include the [Academy Awards](https://www.oscars.org/oscars/ceremonies/2024), [Nintendo](https://www.nintendo.com/us/amiibo/line-up/), [Recording Academy](https://www.grammy.com/albums/21/), [HUM TV](https://hum.tv/dramas/qarz-e-jaan/) and [State Bank of Pakistan](https://www.sbp.org.pk/BankNotes/BankNotes_Features.pdf).
+
+## Music
+
+On phones tap **♫**, then **Play music here**. Each phone starts quiet and remembers its own volume. Host and projector controls are under **Settings → Sound**. The original Web Audio score changes for voting and pauses while questions are read. Phones play independently, so use only the projector for shared room audio.
 
 ## Themes
 
 Choose **Themes** on the homepage or during setup. On smaller phones, tap the multicolor circle. In a live room, open **Settings → Themes**. Preview a look privately, then select **Apply to room** to update the host, projector and phones together. The browser remembers your choice for new rooms.
 
-Choose from Paper Arcade, Aurora Glass, Pixel Rush, Matcha Club, Disco Sunset and Gala Night. The theme belongs to the room and stays separate from saved question sets.
+Choose from Paper Arcade, Aurora Glass, Pixel Rush, Matcha Club, Disco Sunset, Gala Night, Tidal Pool, Bubble Pop and Premiere. The theme belongs to the room and stays separate from saved question sets.
 
 ## Inside a game
 

@@ -114,6 +114,9 @@ small,.muted{color:var(--muted)}
 .quick-tools button{display:flex;align-items:center;justify-content:center;column-gap:8px;min-width:76px}
 .count{display:flex;align-items:center;column-gap:7px;min-height:44px;padding:4px 14px 4px 6px;white-space:nowrap;border:3px solid var(--rim);border-radius:var(--blob-s);background:var(--deep);color:#fff;font:700 1.15rem/1.05 var(--sign);text-align:center}
 .count .art{width:32px;height:32px}
+.player-tools .phone-music{min-width:42px;min-height:42px;padding:4px;border-radius:50%;font-size:1.35rem}
+.player-tools .phone-music[data-playing=true]{background:var(--aqua);color:var(--ink)}
+@media(max-width:420px){.player-tools{flex-wrap:wrap;justify-content:flex-end}.player-tools .urdu-switch{padding:4px}.player-tools .count{padding:4px}}
 .player-tools{display:flex;align-items:center;gap:8px}
 .urdu-switch{display:flex;align-items:center;gap:7px;padding:4px 12px 4px 8px;background:var(--deep);border-color:var(--rim);color:#fff;box-shadow:none;font:600 1rem/1.2 "Noto Nastaliq Urdu","Urdu Typesetting","Geeza Pro","Noto Naskh Arabic",Tahoma,Arial,sans-serif}
 .knob{flex:none;width:32px;height:20px;padding:2px;border-radius:99px;background:#5b6785}
@@ -641,10 +644,11 @@ if(host&&location.hash.length>1){
 let token=phone?localStorage.getItem('brain-vote'+path):host?sessionStorage.getItem('brain-host'+code):null;
 let state, error='', busy=false, last='', generation=0, draft='';
 let toolPage='', scorePage=0, toolTrigger='', lastTools='';
-const soundtrack=!phone&&typeof createSoundtrack==='function'?createSoundtrack():null;
+const soundtrack=typeof createSoundtrack==='function'?createSoundtrack():null;
 const volumeLevels=[25,50,75,100];
-const savedVolume=Number(localStorage.getItem('brain-music-volume'));
-let soundVolume=volumeLevels.includes(savedVolume)?savedVolume:75;
+const volumeKey=phone?'quizjive-phone-volume':'brain-music-volume';
+const savedVolume=Number(localStorage.getItem(volumeKey));
+let soundVolume=volumeLevels.includes(savedVolume)?savedVolume:phone?50:75;
 soundtrack?.setVolume(soundVolume/100);
 let musicOn=false, musicStarting=false, musicCue='', soundMessage='';
 function syncMusic(){
@@ -666,7 +670,7 @@ async function enableMusic(cue){
   musicOn=await soundtrack.enable();
   musicStarting=false;
   if(musicOn){
-    if(!host)localStorage.setItem('brain-music','on');
+    if(!host&&!phone)localStorage.setItem('brain-music','on');
     if(error==='Sound is unavailable in this browser.')error='';
     syncMusic();
     if(cue)soundtrack.cue(cue);
@@ -701,11 +705,12 @@ launch.addEventListener('click',()=>{
 if(!phone&&!host&&!openingSeen) showOpening();
 const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const uiUr={
-  'Little Stars':'ننھے ستارے',
+  'Pop Culture':'مقبول ثقافت','Hollywood':'ہالی ووڈ','Gaming':'ویڈیو گیمز',
+  'Pop Music':'پاپ موسیقی','Brands & Apps':'برانڈز اور ایپس',
   'On the Move':'سواریوں کی دنیا',
-  'Who Helps?':'کون مدد کرتا ہے؟',
+  'Professions':'پیشے',
   'Garden Hunt':'باغ کی سیر',
-  'Number Ninjas':'نمبروں کا کھیل',
+  'Mental Math':'ذہنی حساب',
   'World Tour':'دنیا کی سیر',
   'Capital Hop':'دارالحکومت',
   'Flag Files':'پرچم پہچانیں',
@@ -722,7 +727,7 @@ const uiUr={
   'Name the Sport':'کھیل پہچانیں',
   'Sound Check':'ساز پہچانیں',
   'Custom mix':'منتخب موضوعات',
-  'Little Explorers':'ننھے سیاح','Shape Detectives':'شکلیں پہچانیں','Space Lab':'خلائی سائنس',
+  'Landforms':'زمینی خدوخال','Shape Detectives':'شکلیں پہچانیں','Space Lab':'خلائی سائنس',
   'Ocean Science':'سمندری سائنس','Pakistan Atlas':'پاکستان کا نقشہ','Living Heritage':'ثقافتی ورثہ',
   'QuizJive':'کوئز جائیو',
   'General trivia':'عام معلومات','General':'عام معلومات','Pakistan':'پاکستان',
@@ -730,7 +735,7 @@ const uiUr={
   'Scores':'اسکور','Settings':'ترتیبات','Close':'بند کریں','Back':'واپس','Previous':'پچھلا','Next':'اگلا',
   'Scan to join':'شامل ہونے کے لیے اسکین کریں','Sound':'آواز',
   'Read':'پڑھیں','Vote':'ووٹ','Pick a tile':'سوال منتخب کریں',
-  'Animal Parade':'جانوروں کی دنیا','Party Time':'پارٹی کا وقت','Storybook Shelf':'کہانیوں کی دنیا','My First Science':'ابتدائی سائنس',
+  'Animal Parade':'جانوروں کی دنیا','Party Time':'پارٹی کا وقت','Storybook Shelf':'کہانیوں کی دنیا','Science Basics':'سائنس کے اصول',
   'Screen Time':'ٹی وی اور فلمیں','Games & Gadgets':'گیمز اور آلات','Food Passport':'دنیا کے کھانے','Around the World':'دنیا کی سیر',
   'Places & Landmarks':'شہر اور تاریخی مقامات','History & Symbols':'تاریخ اور قومی علامات',
   'Food & Traditions':'کھانے اور روایات','Pakistan’s Icons':'پاکستان کی مشہور شخصیات','Tie-break':'فیصلہ کن سوال',
@@ -917,7 +922,7 @@ function finish(s){
 }
 function header(s){
   const title=phone&&!s.me?'Join the game':host&&!s.started?'QuizJive':host&&s.finished&&!s.active?'Host controls':s.title;
-  const controls=phone?'<div class="player-tools"><button type="button" class="urdu-switch" role="switch" aria-checked="'+urduOn+'" aria-label="Show Urdu · اردو دکھائیں" data-action="urdu" data-value="">'+
+  const controls=phone?'<div class="player-tools">'+(soundtrack?'<button type="button" class="phone-music" data-action="tools" data-value="sound" aria-haspopup="dialog" aria-label="'+spoken('Sound','آواز')+'" data-playing="'+musicOn+'">♫</button>':'')+'<button type="button" class="urdu-switch" role="switch" aria-checked="'+urduOn+'" aria-label="Show Urdu · اردو دکھائیں" data-action="urdu" data-value="">'+
     '<span class="knob"></span><span lang="ur" dir="rtl">اردو</span></button>'+(s.me?'<div class="count">'+art('coin')+'<span>'+s.me.score+' pts</span></div>':'')+'</div>':
     '<nav class="quick-tools" aria-label="'+spoken('Game tools','کھیل کے اوزار')+'">'+toolButton('Join','join')+
     toolButton('Scores','scores')+toolButton('Settings','settings')+'</nav>';
@@ -1004,15 +1009,15 @@ function restoreFocus(root,previous){
 function renderTools(){
   if(!toolPage)return;
   const title={mix:'Build your game',ipad:'Open on iPad',join:'Scan to join',scores:'Leaderboard',settings:'Settings',sound:'Sound',boards:'Boards'}[toolPage];
-  const s=state, size=4, pages=Math.max(1,Math.ceil(s.standings.length/size));
+  const s=state, size=4, pages=Math.max(1,Math.ceil((s.standings?.length||0)/size));
   scorePage=Math.min(scorePage,pages-1);
-  const scores=scoreList(s,scorePage*size,size)+(pages>1?'<nav class="score-pages" aria-label="Leaderboard pages">'+
+  const scores=phone?'':scoreList(s,scorePage*size,size)+(pages>1?'<nav class="score-pages" aria-label="Leaderboard pages">'+
     (scorePage>0?btn('Previous','score-page',-1,'secondary'):'<span></span>')+
     '<span>'+both((scorePage+1)+' / '+pages,digitsUr(scorePage+1)+' / '+digitsUr(pages))+'</span>'+
     (scorePage<pages-1?btn('Next','score-page',1,'secondary'):'<span></span>')+'</nav>':'');
   const contents=toolPage==='mix'?mixView(s):toolPage==='ipad'?hostQrView(s)+notice():toolPage==='join'?qr(s,false):toolPage==='scores'?scores:toolPage==='sound'?soundView():
     settingsView(s)+notice();
-  const dismiss=toolPage==='sound'||toolPage==='ipad'&&toolTrigger!=='ipad'?btn('Back','tool-page','settings','secondary'):btn('Close','close-tools','','secondary');
+  const dismiss=(!phone&&toolPage==='sound'||toolPage==='ipad'&&toolTrigger!=='ipad')?btn('Back','tool-page','settings','secondary'):btn('Close','close-tools','','secondary');
   const html='<header class="tools-heading"><h2 id="tools-title">'+both(title)+'</h2>'+dismiss+'</header>'+contents;
   if(html===lastTools)return;
   const focused=tools.contains(document.activeElement)?document.activeElement:null;
@@ -1211,7 +1216,7 @@ async function handleGameClick(e){
     if(musicOn){
       soundtrack.mute();
       musicOn=false;
-      if(!host)localStorage.setItem('brain-music','off');
+      if(!host&&!phone)localStorage.setItem('brain-music','off');
       render();
     }else enableMusic();
     return;
@@ -1261,7 +1266,7 @@ function handleGameChange(e){
   if(e.target.id==='adapter') action('network',e.target.value);
   if(e.target.id==='music-volume'){
     soundVolume=Number(e.target.value);
-    localStorage.setItem('brain-music-volume',String(soundVolume));
+    localStorage.setItem(volumeKey,String(soundVolume));
     soundtrack.setVolume(soundVolume/100);
     render();
     document.getElementById('music-volume')?.focus({preventScroll:true});

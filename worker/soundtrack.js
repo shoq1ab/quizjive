@@ -1,16 +1,20 @@
 function createSoundtrack() {
-  const chords = [[50,57,61,66],[47,54,57,64],[43,50,54,59],[45,52,59,64]];
-  const tracks = {
-    lobby: {
-      beat:.39, level:.83,
-      notes:[74,78,null,81,83,null,81,76, 71,null,74,76,78,null,76,null,
-        74,79,null,83,86,null,83,78, 76,null,81,83,85,null,81,null]
-    },
-    voting: {
-      beat:.28, level:.65,
-      notes:[66,null,69,73,null,69,76,null, 66,null,71,74,null,76,71,null,
-        67,null,71,74,null,78,74,null, 69,null,71,76,null,73,76,null]
-    }
+  // Four eight-bar variations. Notes index the current voicing, rests are -1.
+  const chords=[
+    [50,57,61,66,69,73,76],[49,57,64,69,71,76,81],
+    [47,54,62,66,69,74,78],[43,50,59,62,66,69,74],
+    [42,49,57,61,64,69,73],[47,54,62,66,69,74,78],
+    [40,47,55,62,66,71,74],[45,52,59,61,64,71,76]
+  ];
+  const tracks={
+    lobby:{beat:30/106,level:.94,phrases:[
+      [3,-1,4,5,-1,4,-1,2],[-1,3,4,-1,5,-1,3,-1],
+      [5,-1,-1,4,3,-1,2,3],[4,-1,3,-1,-1,2,-1,-1],
+      [-1,4,5,6,-1,5,4,-1],[3,4,-1,5,-1,6,-1,-1],
+      [5,-1,4,3,-1,2,3,-1],[4,-1,-1,3,2,-1,-1,-1]]},
+    voting:{beat:30/122,level:.65,phrases:[
+      [2,-1,-1,3,-1,4,-1,3],[-1,2,-1,3,4,-1,2,-1],
+      [3,-1,4,-1,-1,3,2,-1],[2,-1,3,-1,4,-1,-1,-1]]}
   };
   const cues = {
     launch: [[0,62],[.13,69],[.26,73],[.39,76],[.56,81],[.56,66],[.56,74]],
@@ -23,7 +27,7 @@ function createSoundtrack() {
   let enabled=false, scene='lobby', next=0, step=0;
   let volume=.75;
   // Recordings, in board order. The voting and winner recordings are shared by all boards.
-  const boardSlots=['babies','middle-ages','boomers','pakistani-dramas'];
+  const boardSlots=['discovery','culture','pakistan','pakistani-dramas'];
   const clips=new Map();
   let recordings=new Set(), board=0, playing=null;
   if (typeof fetch==='function') fetch('/music.json').then(reply=>reply.json()).then(slots=>{
@@ -102,22 +106,37 @@ function createSoundtrack() {
     const now=context.currentTime;
     if (next<now) next=now+.035;
     while (next<now+.52) {
-      const chord=chords[Math.floor(step/8)];
-      const note=track.notes[step];
-      const gain=track.level;
-      if (step%8===0) {
-        tone(bed,chord[0],next,track.beat*4,.13*gain,'triangle');
-        for (const pitch of chord.slice(1)) tone(bed,pitch,next,track.beat*7,.042*gain,'sine',.12);
+      const bar=Math.floor(step/8),pos=step%8,section=Math.floor(bar/8);
+      const chord=chords[bar%8],voting=scene==='voting';
+      const beat=track.beat,gain=track.level;
+      const time=next+(pos%2 && !voting ? .023 : 0);
+      const index=track.phrases[(bar+section*2)%track.phrases.length][pos];
+      // Round bass, electric piano chords and a brief high reply on alternating phrases.
+      if(pos===0||pos===5){
+        tone(bed,chord[0]+(pos===5?7:0),time,beat*(pos?2:4),gain*.17,'triangle',.012);
       }
-      if (step%8===4) tone(bed,chord[0]+12,next,track.beat*2,.08*gain,'sine');
-      if (note!==null) {
-        tone(bed,note,next,track.beat*1.5,.086*gain,'triangle');
-        tone(bed,note+12,next+.016,track.beat*.8,.02*gain,'sine');
+      if(pos===0||(!voting&&pos===3)){
+        for(const pitch of chord.slice(1,5))tone(bed,pitch,time,beat*(pos?3:6),gain*(pos ? .032 : .052),'sine',.055);
       }
-      if (step%4===0) tone(bed,31,next,.11,.12*gain);
-      if (step%2===1) tone(bed,96,next,.055,.018*gain);
-      next+=track.beat;
-      step=(step+1)%32;
+      if(index>=0){
+        const pitch=chord[index]+(index<4?12:0);
+        tone(bed,pitch,time,beat*2.1,gain*.105,'sine',.009);
+        tone(bed,pitch+12,time,beat*.78,gain*.025,'triangle',.006);
+        if(section%2)tone(bed,pitch,time+beat*1.5,beat*1.1,gain*.019);
+      }
+      if(section>=2&&pos%2)tone(bed,chord[2+((pos+bar)%4)],time,beat*1.4,gain*.045);
+      if(pos===0||pos===4||(!voting&&bar%2&&pos===7)){
+        const kick=context.createOscillator(),amp=context.createGain();
+        kick.frequency.setValueAtTime(139,time);
+        kick.frequency.exponentialRampToValueAtTime(52,time+.085);
+        amp.gain.setValueAtTime(.16*gain,time);
+        amp.gain.exponentialRampToValueAtTime(.0001,time+.21);
+        kick.connect(amp).connect(bed);kick.start(time);kick.stop(time+.22);
+      }
+      if(pos===2||pos===6)tone(bed,76,time,.068,.05*gain,'triangle',.003);
+      if(pos%2&&section!==3)tone(bed,103,time,.039,.012*gain,'sine',.002);
+      next+=beat;
+      step=(step+1)%256;
     }
   }
 

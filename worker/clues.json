@@ -1,7 +1,7 @@
 [
   {
-    "key": "kids",
-    "label": "Juniors",
+    "key": "discovery",
+    "label": "Discovery",
     "categories": [
       {
         "name": "Animal Parade",
@@ -34,6 +34,27 @@
               "Sheep",
               "Horse",
               "Hen"
+            ],
+            [
+              "What animal makes this sound — meow?",
+              "Cat",
+              "Pig",
+              "Horse",
+              "Lion"
+            ],
+            [
+              "Which animal is the parent of a calf?",
+              "Cow",
+              "Horse",
+              "Cat",
+              "Goose"
+            ],
+            [
+              "Which animals form a group called a “pod”?",
+              "Dolphins",
+              "Geese",
+              "Owls",
+              "Crows"
             ]
           ],
           [
@@ -64,6 +85,27 @@
               "Tiger",
               "Otter",
               "Panda"
+            ],
+            [
+              "What animal makes this sound — oink?",
+              "Pig",
+              "Cat",
+              "Horse",
+              "Lion"
+            ],
+            [
+              "Which animal is the parent of a foal?",
+              "Horse",
+              "Cow",
+              "Cat",
+              "Goose"
+            ],
+            [
+              "Which animals form a group called a “gaggle”?",
+              "Geese",
+              "Dolphins",
+              "Owls",
+              "Crows"
             ]
           ],
           [
@@ -94,18 +136,39 @@
               "Bee",
               "Grasshopper",
               "Dragonfly"
+            ],
+            [
+              "What animal makes this sound — neigh?",
+              "Horse",
+              "Cat",
+              "Pig",
+              "Lion"
+            ],
+            [
+              "Which animal is the parent of a kitten?",
+              "Cat",
+              "Cow",
+              "Horse",
+              "Goose"
+            ],
+            [
+              "Which animals form a group called a “parliament”?",
+              "Owls",
+              "Dolphins",
+              "Geese",
+              "Crows"
             ]
           ],
           [
             [
-              "This is the fastest land animal.",
+              "Which big cat belongs to the genus Acinonyx?",
               "Cheetah",
               "Lion",
               "Ostrich",
               "Kangaroo"
             ],
             [
-              "Which of these animals grazes on grass?",
+              "Which African equid includes the Grévy’s and mountain species?",
               "Zebra",
               "Lion",
               "Eagle",
@@ -124,14 +187,35 @@
               "Beaver",
               "Otter",
               "Capybara"
+            ],
+            [
+              "What animal makes this sound — roar?",
+              "Lion",
+              "Cat",
+              "Pig",
+              "Horse"
+            ],
+            [
+              "Which animal is the parent of a gosling?",
+              "Goose",
+              "Cow",
+              "Horse",
+              "Cat"
+            ],
+            [
+              "Which animals form a group called a “murder”?",
+              "Crows",
+              "Dolphins",
+              "Geese",
+              "Owls"
             ]
           ]
         ],
         "levels": [
-          "eeee",
-          "mmmm",
-          "mmmm",
-          "hhhh"
+          "eeeeemh",
+          "mmmmemh",
+          "mmmmemh",
+          "hhhhemh"
         ]
       },
       {
@@ -139,7 +223,7 @@
         "tiers": [
           [
             [
-              "You blow these out on a birthday cake.",
+              "What wax lights usually top a celebration cake?",
               "Candles",
               "Party hats",
               "Confetti",
@@ -160,11 +244,32 @@
               "Balloon"
             ],
             [
-              "What do people usually sing just before the birthday candles are blown out?",
+              "Which song is traditionally sung before someone blows out the candles on a cake?",
               "Happy Birthday",
               "Jingle Bells",
               "Twinkle, Twinkle, Little Star",
               "Row, Row, Row Your Boat"
+            ],
+            [
+              "What party item would you inflate?",
+              "Balloon",
+              "Cake",
+              "Gift",
+              "Invitation"
+            ],
+            [
+              "Which party game involves removing a chair each round?",
+              "Musical chairs",
+              "Charades",
+              "Pass the parcel",
+              "Simon says"
+            ],
+            [
+              "How many whole teams of 4 can 28 guests make?",
+              "7",
+              "8",
+              "9",
+              "11"
             ]
           ],
           [
@@ -183,7 +288,7 @@
               "Thread"
             ],
             [
-              "What topping is spread over many birthday cakes?",
+              "What sweet coating is spread on a layer cake?",
               "Frosting",
               "Ketchup",
               "Mustard",
@@ -195,6 +300,27 @@
               "Napkin",
               "Lantern",
               "Tablecloth"
+            ],
+            [
+              "What party item would you slice?",
+              "Cake",
+              "Balloon",
+              "Gift",
+              "Invitation"
+            ],
+            [
+              "Which party game involves acting without words?",
+              "Charades",
+              "Musical chairs",
+              "Pass the parcel",
+              "Simon says"
+            ],
+            [
+              "How many whole tables of 6 can 48 guests fill?",
+              "8",
+              "7",
+              "9",
+              "11"
             ]
           ],
           [
@@ -225,44 +351,86 @@
               "2",
               "4",
               "5"
+            ],
+            [
+              "What party item would you unwrap?",
+              "Gift",
+              "Balloon",
+              "Cake",
+              "Invitation"
+            ],
+            [
+              "Which party game involves unwrapping one layer at a time?",
+              "Pass the parcel",
+              "Musical chairs",
+              "Charades",
+              "Simon says"
+            ],
+            [
+              "How many whole bags of 5 can you fill with 45 sweets?",
+              "9",
+              "7",
+              "8",
+              "11"
             ]
           ],
           [
             [
-              "Five guests each get two balloons. How many balloons do you need?",
-              "10",
+              "A hall costs $180 plus $12 per guest. How many guests can a $540 budget cover?",
+              "30",
+              "45",
+              "25",
+              "32"
+            ],
+            [
+              "A caterer needs 15% more than 80 portions. How many should be prepared?",
+              "92",
+              "95",
+              "88",
+              "96"
+            ],
+            [
+              "If 12 guests each shake hands with every other guest once, how many handshakes occur?",
+              "66",
+              "72",
+              "132",
+              "60"
+            ],
+            [
+              "How many ways can six friends sit at a round table if rotations count as the same arrangement?",
+              "120",
+              "720",
+              "36",
+              "60"
+            ],
+            [
+              "What party item would you mail before the party?",
+              "Invitation",
+              "Balloon",
+              "Cake",
+              "Gift"
+            ],
+            [
+              "Which party game involves following only commands prefaced by a name?",
+              "Simon says",
+              "Musical chairs",
+              "Charades",
+              "Pass the parcel"
+            ],
+            [
+              "How many whole pairs can 23 dancers form?",
+              "11",
               "7",
-              "12",
-              "15"
-            ],
-            [
-              "There are four kids. Each has one cupcake. How many more cupcakes are needed for each kid to have two?",
-              "4",
-              "2",
-              "5",
-              "6"
-            ],
-            [
-              "A party starts at 2:00 and ends at 4:00. How many hours does it last?",
-              "2",
-              "1",
-              "3",
-              "4"
-            ],
-            [
-              "You have ten party hats. You give away four, then give away two more. How many are left?",
-              "4",
-              "2",
-              "6",
-              "8"
+              "8",
+              "9"
             ]
           ]
         ],
         "levels": [
-          "eeee",
-          "mmmm",
-          "mmmm",
-          "hhhh"
+          "eeeeemh",
+          "mmmmemh",
+          "mmmmemh",
+          "hhhhemh"
         ]
       },
       {
@@ -296,6 +464,27 @@
               "Pear",
               "Peach",
               "Plum"
+            ],
+            [
+              "Which story features a wolf blowing houses down?",
+              "The Three Little Pigs",
+              "The Tortoise and the Hare",
+              "Goldilocks",
+              "Snow White"
+            ],
+            [
+              "Who travels to Wonderland?",
+              "Alice",
+              "Dorothy",
+              "Wendy",
+              "Lucy"
+            ],
+            [
+              "Who wrote Matilda?",
+              "Roald Dahl",
+              "Rudyard Kipling",
+              "A. A. Milne",
+              "Beatrix Potter"
             ]
           ],
           [
@@ -326,6 +515,27 @@
               "The fox",
               "The bear",
               "The dog"
+            ],
+            [
+              "Which story features a race against a hare?",
+              "The Tortoise and the Hare",
+              "The Three Little Pigs",
+              "Goldilocks",
+              "Snow White"
+            ],
+            [
+              "Who travels to Oz?",
+              "Dorothy",
+              "Alice",
+              "Wendy",
+              "Lucy"
+            ],
+            [
+              "Who wrote The Jungle Book?",
+              "Rudyard Kipling",
+              "Roald Dahl",
+              "A. A. Milne",
+              "Beatrix Potter"
             ]
           ],
           [
@@ -356,48 +566,90 @@
               "Mountain",
               "Forest",
               "Desert"
+            ],
+            [
+              "Which story features a girl trying three beds?",
+              "Goldilocks",
+              "The Three Little Pigs",
+              "The Tortoise and the Hare",
+              "Snow White"
+            ],
+            [
+              "Who travels to Neverland with Peter Pan?",
+              "Wendy",
+              "Alice",
+              "Dorothy",
+              "Lucy"
+            ],
+            [
+              "Who wrote Winnie-the-Pooh?",
+              "A. A. Milne",
+              "Roald Dahl",
+              "Rudyard Kipling",
+              "Beatrix Potter"
             ]
           ],
           [
             [
-              "The third little pig builds a house out of these.",
-              "Bricks",
-              "Straw",
-              "Sticks",
-              "Paper"
+              "Who collected the German fairy tales in Kinder- und Hausmärchen?",
+              "Brothers Grimm",
+              "Perrault",
+              "Andersen",
+              "Aesop"
             ],
             [
-              "Which of the three bears had the chair that Goldilocks broke?",
-              "Baby Bear",
-              "Mama Bear",
-              "Papa Bear",
-              "Grandpa Bear"
+              "Which word is the surname of the family that adopts Paddington?",
+              "Brown",
+              "Green",
+              "Potter",
+              "Banks"
             ],
             [
-              "Which animal wins the race in The Tortoise and the Hare?",
-              "Tortoise",
-              "Hare",
-              "Fox",
-              "Squirrel"
+              "Who wrote The Wind in the Willows?",
+              "Kenneth Grahame",
+              "J. M. Barrie",
+              "E. B. White",
+              "C. S. Lewis"
             ],
             [
-              "In The Princess and the Pea, what is hidden beneath the mattresses?",
-              "Pea",
-              "Bean",
-              "Marble",
-              "Button"
+              "In Peter Pan, what is the surname of Wendy and her brothers?",
+              "Darling",
+              "Hawkins",
+              "Watson",
+              "March"
+            ],
+            [
+              "Which story features a woman selling a poisoned apple?",
+              "Snow White",
+              "The Three Little Pigs",
+              "The Tortoise and the Hare",
+              "Goldilocks"
+            ],
+            [
+              "Who travels to Narnia first through the wardrobe?",
+              "Lucy",
+              "Alice",
+              "Dorothy",
+              "Wendy"
+            ],
+            [
+              "Who wrote The Tale of Peter Rabbit?",
+              "Beatrix Potter",
+              "Roald Dahl",
+              "Rudyard Kipling",
+              "A. A. Milne"
             ]
           ]
         ],
         "levels": [
-          "eeee",
-          "mmmm",
-          "mmmm",
-          "hhhh"
+          "eeeeemh",
+          "mmmmemh",
+          "mmmmemh",
+          "hhhhemh"
         ]
       },
       {
-        "name": "My First Science",
+        "name": "Science Basics",
         "tiers": [
           [
             [
@@ -427,6 +679,27 @@
               "Fog",
               "Frost",
               "Steam"
+            ],
+            [
+              "What do you use to smell flowers?",
+              "Nose",
+              "Ears",
+              "Eyes",
+              "Skin"
+            ],
+            [
+              "What change happens when butter becomes liquid?",
+              "Melting",
+              "Freezing",
+              "Condensation",
+              "Dissolving"
+            ],
+            [
+              "Which force slows a sliding book?",
+              "Friction",
+              "Magnetism",
+              "Buoyancy",
+              "Elasticity"
             ]
           ],
           [
@@ -457,6 +730,27 @@
               "Smell",
               "Touch",
               "Hearing"
+            ],
+            [
+              "What do you use to hear music?",
+              "Ears",
+              "Nose",
+              "Eyes",
+              "Skin"
+            ],
+            [
+              "What change happens when water turns to ice?",
+              "Freezing",
+              "Melting",
+              "Condensation",
+              "Dissolving"
+            ],
+            [
+              "Which force pulls a compass needle north?",
+              "Magnetism",
+              "Friction",
+              "Buoyancy",
+              "Elasticity"
             ]
           ],
           [
@@ -487,48 +781,90 @@
               "Telescope",
               "Thermometer",
               "Compass"
+            ],
+            [
+              "What do you use to see colors?",
+              "Eyes",
+              "Nose",
+              "Ears",
+              "Skin"
+            ],
+            [
+              "What change happens when steam forms drops?",
+              "Condensation",
+              "Melting",
+              "Freezing",
+              "Dissolving"
+            ],
+            [
+              "Which force pushes a ball up in water?",
+              "Buoyancy",
+              "Friction",
+              "Magnetism",
+              "Elasticity"
             ]
           ],
           [
             [
-              "This is the largest planet in our solar system.",
+              "Which planet has the largest magnetosphere in our solar system?",
               "Jupiter",
               "Earth",
               "Neptune",
               "Saturn"
             ],
             [
-              "Which planet is closest to the Sun?",
+              "Which planet spins three times for every two orbits around the Sun?",
               "Mercury",
               "Venus",
               "Mars",
               "Earth"
             ],
             [
-              "How many planets orbit the Sun in our solar system?",
+              "How many electrons fill the second electron shell of an atom?",
               "8",
-              "7",
-              "9",
-              "10"
+              "2",
+              "18",
+              "32"
             ],
             [
-              "Which object would a magnet usually pick up?",
-              "A steel paper clip",
-              "A wooden spoon",
-              "A rubber band",
-              "A plastic cup"
+              "Which SI unit measures electrical resistance?",
+              "Ohm",
+              "Volt",
+              "Ampere",
+              "Watt"
+            ],
+            [
+              "What do you use to feel a soft blanket?",
+              "Skin",
+              "Nose",
+              "Ears",
+              "Eyes"
+            ],
+            [
+              "What change happens when sugar disappears in tea?",
+              "Dissolving",
+              "Melting",
+              "Freezing",
+              "Condensation"
+            ],
+            [
+              "Which force pulls a stretched rubber band back?",
+              "Elasticity",
+              "Friction",
+              "Magnetism",
+              "Buoyancy"
             ]
           ]
         ],
         "levels": [
-          "eeee",
-          "mmmm",
-          "mmmm",
-          "hhhh"
+          "eeeeemh",
+          "mmmmemh",
+          "mmmmemh",
+          "hhhhemh"
         ]
       },
       {
-        "name": "Little Explorers",
+        "name": "Landforms",
         "tiers": [
           [
             [
@@ -551,6 +887,27 @@
               "Canyon",
               "Isthmus",
               "Archipelago"
+            ],
+            [
+              "What is a large sandy hill called?",
+              "Dune",
+              "Pond",
+              "Meadow",
+              "Forest"
+            ],
+            [
+              "Which feature is a flat highland?",
+              "Plateau",
+              "Cliff",
+              "Oasis",
+              "Volcano"
+            ],
+            [
+              "Which landform forms from sediment at a river mouth?",
+              "Delta",
+              "Fjord",
+              "Atoll",
+              "Moraine"
             ]
           ],
           [
@@ -574,6 +931,27 @@
               "Glacier",
               "Isthmus",
               "Archipelago"
+            ],
+            [
+              "What is a small body of still water called?",
+              "Pond",
+              "Dune",
+              "Meadow",
+              "Forest"
+            ],
+            [
+              "Which feature is a steep rock face?",
+              "Cliff",
+              "Plateau",
+              "Oasis",
+              "Volcano"
+            ],
+            [
+              "Which landform is a flooded glacial valley by the sea?",
+              "Fjord",
+              "Delta",
+              "Atoll",
+              "Moraine"
             ]
           ],
           [
@@ -597,6 +975,27 @@
               "Glacier",
               "Canyon",
               "Archipelago"
+            ],
+            [
+              "What is a field of grass called?",
+              "Meadow",
+              "Dune",
+              "Pond",
+              "Forest"
+            ],
+            [
+              "Which feature is fertile land around desert water?",
+              "Oasis",
+              "Plateau",
+              "Cliff",
+              "Volcano"
+            ],
+            [
+              "Which landform is a ring of coral around a lagoon?",
+              "Atoll",
+              "Delta",
+              "Fjord",
+              "Moraine"
             ]
           ],
           [
@@ -620,14 +1019,35 @@
               "Glacier",
               "Canyon",
               "Isthmus"
+            ],
+            [
+              "What is a large area of trees called?",
+              "Forest",
+              "Dune",
+              "Pond",
+              "Meadow"
+            ],
+            [
+              "Which feature is an opening where lava escapes?",
+              "Volcano",
+              "Plateau",
+              "Cliff",
+              "Oasis"
+            ],
+            [
+              "Which landform is a ridge of rock debris left by ice?",
+              "Moraine",
+              "Delta",
+              "Fjord",
+              "Atoll"
             ]
           ]
         ],
         "levels": [
-          "eem",
-          "eem",
-          "mmh",
-          "hhh"
+          "eememh",
+          "eememh",
+          "mmhemh",
+          "hhhemh"
         ]
       },
       {
@@ -654,6 +1074,27 @@
               "Rhombus",
               "Trapezoid",
               "Decagon"
+            ],
+            [
+              "What 3D shape looks like a soup can?",
+              "Cylinder",
+              "Cone",
+              "Pyramid",
+              "Cuboid"
+            ],
+            [
+              "How many corners does a triangle have?",
+              "3",
+              "4",
+              "5",
+              "6"
+            ],
+            [
+              "How many edges does a cube have?",
+              "12",
+              "6",
+              "9",
+              "8"
             ]
           ],
           [
@@ -677,6 +1118,27 @@
               "Octagon",
               "Trapezoid",
               "Decagon"
+            ],
+            [
+              "What 3D shape looks like a party hat?",
+              "Cone",
+              "Cylinder",
+              "Pyramid",
+              "Cuboid"
+            ],
+            [
+              "How many corners does a square have?",
+              "4",
+              "3",
+              "5",
+              "6"
+            ],
+            [
+              "How many edges does a tetrahedron have?",
+              "6",
+              "12",
+              "9",
+              "8"
             ]
           ],
           [
@@ -700,6 +1162,27 @@
               "Octagon",
               "Rhombus",
               "Decagon"
+            ],
+            [
+              "What 3D shape looks like an Egyptian royal tomb?",
+              "Pyramid",
+              "Cylinder",
+              "Cone",
+              "Cuboid"
+            ],
+            [
+              "How many corners does a pentagon have?",
+              "5",
+              "3",
+              "4",
+              "6"
+            ],
+            [
+              "How many edges does a triangular prism have?",
+              "9",
+              "12",
+              "6",
+              "8"
             ]
           ],
           [
@@ -723,14 +1206,35 @@
               "Octagon",
               "Rhombus",
               "Trapezoid"
+            ],
+            [
+              "What 3D shape looks like a shoebox?",
+              "Cuboid",
+              "Cylinder",
+              "Cone",
+              "Pyramid"
+            ],
+            [
+              "How many corners does a hexagon have?",
+              "6",
+              "3",
+              "4",
+              "5"
+            ],
+            [
+              "How many edges does a square pyramid have?",
+              "8",
+              "12",
+              "6",
+              "9"
             ]
           ]
         ],
         "levels": [
-          "eeh",
-          "eeh",
-          "mmh",
-          "mmh"
+          "eehemh",
+          "eehemh",
+          "mmhemh",
+          "mmhemh"
         ]
       }
     ],
@@ -773,8 +1277,8 @@
     ]
   },
   {
-    "key": "adults",
-    "label": "Mixed Bag",
+    "key": "culture",
+    "label": "Culture",
     "categories": [
       {
         "name": "Screen Time",
@@ -807,6 +1311,27 @@
               "Red panda",
               "Tiger",
               "Crane"
+            ],
+            [
+              "Which film features Simba?",
+              "The Lion King",
+              "Shrek",
+              "Cars",
+              "Ratatouille"
+            ],
+            [
+              "Which TV series is set mainly in Springfield?",
+              "The Simpsons",
+              "Parks and Recreation",
+              "Gilmore Girls",
+              "The Office (US)"
+            ],
+            [
+              "Who directed Spirited Away?",
+              "Hayao Miyazaki",
+              "Steven Spielberg",
+              "Barry Jenkins",
+              "Sofia Coppola"
             ]
           ],
           [
@@ -837,6 +1362,27 @@
               "Riverdale",
               "Sunnydale",
               "Stars Hollow"
+            ],
+            [
+              "Which film features Shrek’s friend Donkey?",
+              "Shrek",
+              "The Lion King",
+              "Cars",
+              "Ratatouille"
+            ],
+            [
+              "Which TV series is set mainly in Pawnee?",
+              "Parks and Recreation",
+              "The Simpsons",
+              "Gilmore Girls",
+              "The Office (US)"
+            ],
+            [
+              "Who directed Jaws?",
+              "Steven Spielberg",
+              "Hayao Miyazaki",
+              "Barry Jenkins",
+              "Sofia Coppola"
             ]
           ],
           [
@@ -867,6 +1413,27 @@
               "The Lion King",
               "Black Panther",
               "District 9"
+            ],
+            [
+              "Which film features Lightning McQueen?",
+              "Cars",
+              "The Lion King",
+              "Shrek",
+              "Ratatouille"
+            ],
+            [
+              "Which TV series is set mainly in Stars Hollow?",
+              "Gilmore Girls",
+              "The Simpsons",
+              "Parks and Recreation",
+              "The Office (US)"
+            ],
+            [
+              "Who directed Moonlight?",
+              "Barry Jenkins",
+              "Hayao Miyazaki",
+              "Steven Spielberg",
+              "Sofia Coppola"
             ]
           ],
           [
@@ -897,14 +1464,35 @@
               "Ryan Coogler",
               "Ava DuVernay",
               "Spike Lee"
+            ],
+            [
+              "Which film features Remy the rat?",
+              "Ratatouille",
+              "The Lion King",
+              "Shrek",
+              "Cars"
+            ],
+            [
+              "Which TV series is set mainly in Scranton?",
+              "The Office (US)",
+              "The Simpsons",
+              "Parks and Recreation",
+              "Gilmore Girls"
+            ],
+            [
+              "Who directed Lost in Translation?",
+              "Sofia Coppola",
+              "Hayao Miyazaki",
+              "Steven Spielberg",
+              "Barry Jenkins"
             ]
           ]
         ],
         "levels": [
-          "eeee",
-          "mmmm",
-          "mmmm",
-          "hhhh"
+          "eeeeemh",
+          "mmmmemh",
+          "mmmmemh",
+          "hhhhemh"
         ]
       },
       {
@@ -938,6 +1526,27 @@
               "Sudoku",
               "Minesweeper",
               "Solitaire"
+            ],
+            [
+              "Which device do you use to type letters?",
+              "Keyboard",
+              "Microphone",
+              "Printer",
+              "Scanner"
+            ],
+            [
+              "Which game uses letter tiles with scores?",
+              "Scrabble",
+              "Jenga",
+              "Monopoly",
+              "Uno"
+            ],
+            [
+              "What does the P in CPU stand for?",
+              "Processing",
+              "Serial",
+              "Light",
+              "Digital"
             ]
           ],
           [
@@ -968,6 +1577,27 @@
               "Nintendo",
               "Sega",
               "Microsoft"
+            ],
+            [
+              "Which device do you use to record your voice?",
+              "Microphone",
+              "Keyboard",
+              "Printer",
+              "Scanner"
+            ],
+            [
+              "Which game uses a tower of wooden blocks?",
+              "Jenga",
+              "Scrabble",
+              "Monopoly",
+              "Uno"
+            ],
+            [
+              "What does the S in USB stand for?",
+              "Serial",
+              "Processing",
+              "Light",
+              "Digital"
             ]
           ],
           [
@@ -998,6 +1628,27 @@
               "Wi-Fi",
               "NFC",
               "Infrared"
+            ],
+            [
+              "Which device do you use to print a photo on paper?",
+              "Printer",
+              "Keyboard",
+              "Microphone",
+              "Scanner"
+            ],
+            [
+              "Which game uses property deeds and hotels?",
+              "Monopoly",
+              "Scrabble",
+              "Jenga",
+              "Uno"
+            ],
+            [
+              "What does the L in OLED stand for?",
+              "Light",
+              "Processing",
+              "Serial",
+              "Digital"
             ]
           ],
           [
@@ -1028,14 +1679,35 @@
               "Standard",
               "Server",
               "Stream"
+            ],
+            [
+              "Which device do you use to scan a paper into a computer?",
+              "Scanner",
+              "Keyboard",
+              "Microphone",
+              "Printer"
+            ],
+            [
+              "Which game uses reverse and skip cards?",
+              "Uno",
+              "Scrabble",
+              "Jenga",
+              "Monopoly"
+            ],
+            [
+              "What does the D in HDMI stand for?",
+              "Digital",
+              "Processing",
+              "Serial",
+              "Light"
             ]
           ]
         ],
         "levels": [
-          "eeee",
-          "mmmm",
-          "mmmm",
-          "hhhh"
+          "eeeeemh",
+          "mmmmemh",
+          "mmmmemh",
+          "hhhhemh"
         ]
       },
       {
@@ -1069,6 +1741,27 @@
               "Coffee beans",
               "Vanilla beans",
               "Soybeans"
+            ],
+            [
+              "Which country is famous for sushi?",
+              "Japan",
+              "Mexico",
+              "France",
+              "Thailand"
+            ],
+            [
+              "What is the main ingredient of tofu?",
+              "Soybeans",
+              "Sesame seeds",
+              "Corn",
+              "Almonds"
+            ],
+            [
+              "Where did khachapuri originate?",
+              "Georgia",
+              "Canada",
+              "South Korea",
+              "Vietnam"
             ]
           ],
           [
@@ -1099,6 +1792,27 @@
               "Tom yum",
               "Pho",
               "Borscht"
+            ],
+            [
+              "Which country is famous for tacos?",
+              "Mexico",
+              "Japan",
+              "France",
+              "Thailand"
+            ],
+            [
+              "What is the main ingredient of tahini?",
+              "Sesame seeds",
+              "Soybeans",
+              "Corn",
+              "Almonds"
+            ],
+            [
+              "Where did poutine originate?",
+              "Canada",
+              "Georgia",
+              "South Korea",
+              "Vietnam"
             ]
           ],
           [
@@ -1129,6 +1843,27 @@
               "Turmeric",
               "Cardamom",
               "Cumin"
+            ],
+            [
+              "Which country is famous for croissants and baguettes?",
+              "France",
+              "Japan",
+              "Mexico",
+              "Thailand"
+            ],
+            [
+              "What is the main ingredient of polenta?",
+              "Corn",
+              "Soybeans",
+              "Sesame seeds",
+              "Almonds"
+            ],
+            [
+              "Where did bibimbap originate?",
+              "South Korea",
+              "Georgia",
+              "Canada",
+              "Vietnam"
             ]
           ],
           [
@@ -1159,14 +1894,35 @@
               "Brunoise",
               "Chiffonade",
               "Concassé"
+            ],
+            [
+              "Which country is famous for pad thai?",
+              "Thailand",
+              "Japan",
+              "Mexico",
+              "France"
+            ],
+            [
+              "What is the main ingredient of marzipan?",
+              "Almonds",
+              "Soybeans",
+              "Sesame seeds",
+              "Corn"
+            ],
+            [
+              "Where did bún chả originate?",
+              "Vietnam",
+              "Georgia",
+              "Canada",
+              "South Korea"
             ]
           ]
         ],
         "levels": [
-          "eeee",
-          "mmmm",
-          "mmmm",
-          "hhhh"
+          "eeeeemh",
+          "mmmmemh",
+          "mmmmemh",
+          "hhhhemh"
         ]
       },
       {
@@ -1200,6 +1956,27 @@
               "Jordan",
               "Morocco",
               "Turkey"
+            ],
+            [
+              "On which continent is Kenya?",
+              "Africa",
+              "Asia",
+              "Europe",
+              "South America"
+            ],
+            [
+              "Which currency is used in South Korea?",
+              "Won",
+              "Lira",
+              "Rand",
+              "Baht"
+            ],
+            [
+              "What is the currency of Hungary?",
+              "Forint",
+              "Lari",
+              "Dong",
+              "Złoty"
             ]
           ],
           [
@@ -1230,6 +2007,27 @@
               "Kyoto",
               "Osaka",
               "Sapporo"
+            ],
+            [
+              "On which continent is Nepal?",
+              "Asia",
+              "Africa",
+              "Europe",
+              "South America"
+            ],
+            [
+              "Which currency is used in Türkiye?",
+              "Lira",
+              "Won",
+              "Rand",
+              "Baht"
+            ],
+            [
+              "What is the currency of Georgia?",
+              "Lari",
+              "Forint",
+              "Dong",
+              "Złoty"
             ]
           ],
           [
@@ -1260,6 +2058,27 @@
               "Bolivia",
               "Ecuador",
               "Chile"
+            ],
+            [
+              "On which continent is Sweden?",
+              "Europe",
+              "Africa",
+              "Asia",
+              "South America"
+            ],
+            [
+              "Which currency is used in South Africa?",
+              "Rand",
+              "Won",
+              "Lira",
+              "Baht"
+            ],
+            [
+              "What is the currency of Vietnam?",
+              "Dong",
+              "Forint",
+              "Lari",
+              "Złoty"
             ]
           ],
           [
@@ -1290,14 +2109,35 @@
               "English Channel",
               "Bering Strait",
               "Strait of Gibraltar"
+            ],
+            [
+              "On which continent is Argentina?",
+              "South America",
+              "Africa",
+              "Asia",
+              "Europe"
+            ],
+            [
+              "Which currency is used in Thailand?",
+              "Baht",
+              "Won",
+              "Lira",
+              "Rand"
+            ],
+            [
+              "What is the currency of Poland?",
+              "Złoty",
+              "Forint",
+              "Lari",
+              "Dong"
             ]
           ]
         ],
         "levels": [
-          "eeee",
-          "mmmm",
-          "mmmm",
-          "hhhh"
+          "eeeeemh",
+          "mmmmemh",
+          "mmmmemh",
+          "hhhhemh"
         ]
       },
       {
@@ -1324,6 +2164,27 @@
               "Europa",
               "Triton",
               "Enceladus"
+            ],
+            [
+              "Which object gives Earth daylight?",
+              "Sun",
+              "Moon",
+              "Earth",
+              "Mars"
+            ],
+            [
+              "Which constellation contains the Belt of three bright stars?",
+              "Orion",
+              "Ursa Major",
+              "Ursa Minor",
+              "Canis Major"
+            ],
+            [
+              "Which planet does Miranda orbit?",
+              "Uranus",
+              "Saturn",
+              "Neptune",
+              "Jupiter"
             ]
           ],
           [
@@ -1347,6 +2208,27 @@
               "Io",
               "Triton",
               "Enceladus"
+            ],
+            [
+              "Which object orbits Earth naturally?",
+              "Moon",
+              "Sun",
+              "Earth",
+              "Mars"
+            ],
+            [
+              "Which constellation contains the Big Dipper?",
+              "Ursa Major",
+              "Orion",
+              "Ursa Minor",
+              "Canis Major"
+            ],
+            [
+              "Which planet does Rhea orbit?",
+              "Saturn",
+              "Uranus",
+              "Neptune",
+              "Jupiter"
             ]
           ],
           [
@@ -1370,6 +2252,27 @@
               "Io",
               "Europa",
               "Enceladus"
+            ],
+            [
+              "Which object is our home planet?",
+              "Earth",
+              "Sun",
+              "Moon",
+              "Mars"
+            ],
+            [
+              "Which constellation contains Polaris?",
+              "Ursa Minor",
+              "Orion",
+              "Ursa Major",
+              "Canis Major"
+            ],
+            [
+              "Which planet does Nereid orbit?",
+              "Neptune",
+              "Uranus",
+              "Saturn",
+              "Jupiter"
             ]
           ],
           [
@@ -1393,14 +2296,35 @@
               "Io",
               "Europa",
               "Triton"
+            ],
+            [
+              "Which object is called the Red Planet?",
+              "Mars",
+              "Sun",
+              "Moon",
+              "Earth"
+            ],
+            [
+              "Which constellation contains Sirius?",
+              "Canis Major",
+              "Orion",
+              "Ursa Major",
+              "Ursa Minor"
+            ],
+            [
+              "Which planet does Callisto orbit?",
+              "Jupiter",
+              "Uranus",
+              "Saturn",
+              "Neptune"
             ]
           ]
         ],
         "levels": [
-          "eem",
-          "eem",
-          "mmh",
-          "hhh"
+          "eememh",
+          "eememh",
+          "mmhemh",
+          "hhhemh"
         ]
       },
       {
@@ -1427,6 +2351,27 @@
               "Gyre",
               "Thermocline",
               "Halocline"
+            ],
+            [
+              "Which sea creature has a star shape?",
+              "Starfish",
+              "Crab",
+              "Jellyfish",
+              "Humpback whale"
+            ],
+            [
+              "Which ocean borders the east coast of Brazil?",
+              "Atlantic",
+              "Pacific",
+              "Indian",
+              "Arctic"
+            ],
+            [
+              "What is the ocean zone between high and low tide marks?",
+              "Intertidal",
+              "Mesopelagic",
+              "Bathypelagic",
+              "Hadal"
             ]
           ],
           [
@@ -1450,6 +2395,27 @@
               "Estuary",
               "Thermocline",
               "Halocline"
+            ],
+            [
+              "Which sea creature walks sideways with a pair of claws?",
+              "Crab",
+              "Starfish",
+              "Jellyfish",
+              "Humpback whale"
+            ],
+            [
+              "Which ocean borders the west coast of Peru?",
+              "Pacific",
+              "Atlantic",
+              "Indian",
+              "Arctic"
+            ],
+            [
+              "What is the ocean zone known as the twilight zone?",
+              "Mesopelagic",
+              "Intertidal",
+              "Bathypelagic",
+              "Hadal"
             ]
           ],
           [
@@ -1473,6 +2439,27 @@
               "Estuary",
               "Gyre",
               "Halocline"
+            ],
+            [
+              "Which sea creature has a bell and stinging tentacles?",
+              "Jellyfish",
+              "Starfish",
+              "Crab",
+              "Humpback whale"
+            ],
+            [
+              "Which ocean borders southern Sri Lanka?",
+              "Indian",
+              "Atlantic",
+              "Pacific",
+              "Arctic"
+            ],
+            [
+              "What is the ocean zone known as the midnight zone?",
+              "Bathypelagic",
+              "Intertidal",
+              "Mesopelagic",
+              "Hadal"
             ]
           ],
           [
@@ -1496,14 +2483,1287 @@
               "Estuary",
               "Gyre",
               "Thermocline"
+            ],
+            [
+              "Which sea creature breathes through a blowhole and sings?",
+              "Humpback whale",
+              "Starfish",
+              "Crab",
+              "Jellyfish"
+            ],
+            [
+              "Which ocean borders northern Alaska?",
+              "Arctic",
+              "Atlantic",
+              "Pacific",
+              "Indian"
+            ],
+            [
+              "What is the ocean zone inside trenches below 6000 meters?",
+              "Hadal",
+              "Intertidal",
+              "Mesopelagic",
+              "Bathypelagic"
             ]
           ]
         ],
         "levels": [
-          "eem",
-          "eem",
-          "mmh",
-          "hhh"
+          "eememh",
+          "eememh",
+          "mmhemh",
+          "hhhemh"
+        ]
+      },
+      {
+        "name": "Hollywood",
+        "tiers": [
+          [
+            [
+              "Who played the lead role of Jack in Titanic?",
+              "Leonardo DiCaprio",
+              "Tom Hanks",
+              "Keanu Reeves",
+              "Johnny Depp"
+            ],
+            [
+              "Who played the lead role of Harry Potter in the eight original films?",
+              "Daniel Radcliffe",
+              "Hugh Jackman",
+              "Sylvester Stallone",
+              "Robert Downey Jr."
+            ],
+            [
+              "Who played the lead role of Maximus in Gladiator?",
+              "Russell Crowe",
+              "Matt Damon",
+              "Ryan Gosling",
+              "Jesse Eisenberg"
+            ],
+            [
+              "Who played the lead role of Pi as a teenager in Life of Pi?",
+              "Suraj Sharma",
+              "Cillian Murphy",
+              "Jim Carrey",
+              "Russell Crowe"
+            ],
+            [
+              "Who played the lead role of Salieri in Amadeus?",
+              "F. Murray Abraham",
+              "Robert De Niro",
+              "Daniel Day-Lewis",
+              "Joaquin Phoenix"
+            ],
+            [
+              "Who played the lead role of Rick in Casablanca?",
+              "Humphrey Bogart",
+              "Adam Driver",
+              "Jake Gyllenhaal",
+              "Oscar Isaac"
+            ],
+            [
+              "Which actress played Rose in Titanic?",
+              "Kate Winslet",
+              "Emma Watson",
+              "Margot Robbie",
+              "Jennifer Lawrence"
+            ],
+            [
+              "Which actress played Black Widow in The Avengers?",
+              "Scarlett Johansson",
+              "Emma Stone",
+              "Judy Garland",
+              "Gal Gadot"
+            ],
+            [
+              "Which actress played Miranda Priestly in The Devil Wears Prada?",
+              "Meryl Streep",
+              "Julia Roberts",
+              "Jodie Foster",
+              "Sigourney Weaver"
+            ],
+            [
+              "Which actress played Elle Woods in Legally Blonde?",
+              "Reese Witherspoon",
+              "Anne Hathaway",
+              "Charlize Theron",
+              "Natalie Portman"
+            ],
+            [
+              "Which actress played Lydia in Tár?",
+              "Cate Blanchett",
+              "Frances McDormand",
+              "Michelle Yeoh",
+              "Carey Mulligan"
+            ],
+            [
+              "Which actress played Marge in Fargo?",
+              "Frances McDormand",
+              "Julie Delpy",
+              "Rosamund Pike",
+              "Saoirse Ronan"
+            ],
+            [
+              "Who directed the film Titanic?",
+              "James Cameron",
+              "Steven Spielberg",
+              "Christopher Nolan",
+              "Greta Gerwig"
+            ],
+            [
+              "Who directed the film Star Wars (1977)?",
+              "George Lucas",
+              "Peter Jackson",
+              "Quentin Tarantino",
+              "Francis Ford Coppola"
+            ],
+            [
+              "Who directed the film The Departed?",
+              "Martin Scorsese",
+              "Denis Villeneuve",
+              "Wes Anderson",
+              "David Fincher"
+            ],
+            [
+              "Who directed the film Whiplash?",
+              "Damien Chazelle",
+              "Ridley Scott",
+              "Guillermo del Toro",
+              "Ryan Coogler"
+            ],
+            [
+              "Who directed the film The Hurt Locker?",
+              "Kathryn Bigelow",
+              "Steve McQueen",
+              "Denis Villeneuve",
+              "Jane Campion"
+            ],
+            [
+              "Who directed the film Network (1976)?",
+              "Sidney Lumet",
+              "Billy Wilder",
+              "Francis Ford Coppola",
+              "William Friedkin"
+            ],
+            [
+              "Which film won Best Picture at the 1998 Academy Awards?",
+              "Titanic",
+              "Oppenheimer",
+              "Forrest Gump",
+              "The Godfather"
+            ],
+            [
+              "Which film won Best Picture at the 2004 Academy Awards?",
+              "The Return of the King",
+              "Gladiator",
+              "Slumdog Millionaire",
+              "Rocky"
+            ],
+            [
+              "Which film won Best Picture at the 2022 Academy Awards?",
+              "CODA",
+              "Moonlight",
+              "Birdman",
+              "The King’s Speech"
+            ],
+            [
+              "Which film won Best Picture at the 1994 Academy Awards?",
+              "Schindler’s List",
+              "Amadeus",
+              "The Silence of the Lambs",
+              "Rain Man"
+            ],
+            [
+              "Which film won Best Picture at the 1976 Academy Awards?",
+              "One Flew Over the Cuckoo’s Nest",
+              "The Deer Hunter",
+              "The French Connection",
+              "The Sting"
+            ],
+            [
+              "Which film won Best Picture at the 1961 Academy Awards?",
+              "The Apartment",
+              "My Fair Lady",
+              "In the Heat of the Night",
+              "Lawrence of Arabia"
+            ]
+          ],
+          [
+            [
+              "Who played the lead role of Forrest Gump?",
+              "Tom Hanks",
+              "Leonardo DiCaprio",
+              "Keanu Reeves",
+              "Johnny Depp"
+            ],
+            [
+              "Who played the lead role of Wolverine in Logan?",
+              "Hugh Jackman",
+              "Daniel Radcliffe",
+              "Sylvester Stallone",
+              "Robert Downey Jr."
+            ],
+            [
+              "Who played the lead role of Will Hunting in Good Will Hunting?",
+              "Matt Damon",
+              "Russell Crowe",
+              "Ryan Gosling",
+              "Jesse Eisenberg"
+            ],
+            [
+              "Who played the lead role of Oppenheimer in the 2023 film?",
+              "Cillian Murphy",
+              "Suraj Sharma",
+              "Jim Carrey",
+              "Russell Crowe"
+            ],
+            [
+              "Who played the lead role of Travis Bickle in Taxi Driver?",
+              "Robert De Niro",
+              "F. Murray Abraham",
+              "Daniel Day-Lewis",
+              "Joaquin Phoenix"
+            ],
+            [
+              "Who played the lead role of Paterson in Paterson?",
+              "Adam Driver",
+              "Humphrey Bogart",
+              "Jake Gyllenhaal",
+              "Oscar Isaac"
+            ],
+            [
+              "Which actress played Hermione in Harry Potter?",
+              "Emma Watson",
+              "Kate Winslet",
+              "Margot Robbie",
+              "Jennifer Lawrence"
+            ],
+            [
+              "Which actress played Mia in La La Land?",
+              "Emma Stone",
+              "Scarlett Johansson",
+              "Judy Garland",
+              "Gal Gadot"
+            ],
+            [
+              "Which actress played Erin Brockovich in the 2000 film?",
+              "Julia Roberts",
+              "Meryl Streep",
+              "Jodie Foster",
+              "Sigourney Weaver"
+            ],
+            [
+              "Which actress played Amelia Brand in Interstellar?",
+              "Anne Hathaway",
+              "Reese Witherspoon",
+              "Charlize Theron",
+              "Natalie Portman"
+            ],
+            [
+              "Which actress played Fern in Nomadland?",
+              "Frances McDormand",
+              "Cate Blanchett",
+              "Michelle Yeoh",
+              "Carey Mulligan"
+            ],
+            [
+              "Which actress played Céline in Before Sunrise?",
+              "Julie Delpy",
+              "Frances McDormand",
+              "Rosamund Pike",
+              "Saoirse Ronan"
+            ],
+            [
+              "Who directed the film Jurassic Park?",
+              "Steven Spielberg",
+              "James Cameron",
+              "Christopher Nolan",
+              "Greta Gerwig"
+            ],
+            [
+              "Who directed the film The Fellowship of the Ring?",
+              "Peter Jackson",
+              "George Lucas",
+              "Quentin Tarantino",
+              "Francis Ford Coppola"
+            ],
+            [
+              "Who directed the film Dune (2021)?",
+              "Denis Villeneuve",
+              "Martin Scorsese",
+              "Wes Anderson",
+              "David Fincher"
+            ],
+            [
+              "Who directed the film The Martian?",
+              "Ridley Scott",
+              "Damien Chazelle",
+              "Guillermo del Toro",
+              "Ryan Coogler"
+            ],
+            [
+              "Who directed the film 12 Years a Slave?",
+              "Steve McQueen",
+              "Kathryn Bigelow",
+              "Denis Villeneuve",
+              "Jane Campion"
+            ],
+            [
+              "Who directed the film The Apartment?",
+              "Billy Wilder",
+              "Sidney Lumet",
+              "Francis Ford Coppola",
+              "William Friedkin"
+            ],
+            [
+              "Which film won Best Picture at the 2024 Academy Awards?",
+              "Oppenheimer",
+              "Titanic",
+              "Forrest Gump",
+              "The Godfather"
+            ],
+            [
+              "Which film won Best Picture at the 2001 Academy Awards?",
+              "Gladiator",
+              "The Return of the King",
+              "Slumdog Millionaire",
+              "Rocky"
+            ],
+            [
+              "Which film won Best Picture at the 2017 Academy Awards?",
+              "Moonlight",
+              "CODA",
+              "Birdman",
+              "The King’s Speech"
+            ],
+            [
+              "Which film won Best Picture at the 1985 Academy Awards?",
+              "Amadeus",
+              "Schindler’s List",
+              "The Silence of the Lambs",
+              "Rain Man"
+            ],
+            [
+              "Which film won Best Picture at the 1979 Academy Awards?",
+              "The Deer Hunter",
+              "One Flew Over the Cuckoo’s Nest",
+              "The French Connection",
+              "The Sting"
+            ],
+            [
+              "Which film won Best Picture at the 1965 Academy Awards?",
+              "My Fair Lady",
+              "The Apartment",
+              "In the Heat of the Night",
+              "Lawrence of Arabia"
+            ]
+          ],
+          [
+            [
+              "Who played the lead role of Neo in The Matrix?",
+              "Keanu Reeves",
+              "Leonardo DiCaprio",
+              "Tom Hanks",
+              "Johnny Depp"
+            ],
+            [
+              "Who played the lead role of Rocky Balboa in Rocky?",
+              "Sylvester Stallone",
+              "Daniel Radcliffe",
+              "Hugh Jackman",
+              "Robert Downey Jr."
+            ],
+            [
+              "Who played the lead role of Sebastian in La La Land?",
+              "Ryan Gosling",
+              "Russell Crowe",
+              "Matt Damon",
+              "Jesse Eisenberg"
+            ],
+            [
+              "Who played the lead role of Truman in The Truman Show?",
+              "Jim Carrey",
+              "Suraj Sharma",
+              "Cillian Murphy",
+              "Russell Crowe"
+            ],
+            [
+              "Who played the lead role of Daniel Plainview in There Will Be Blood?",
+              "Daniel Day-Lewis",
+              "F. Murray Abraham",
+              "Robert De Niro",
+              "Joaquin Phoenix"
+            ],
+            [
+              "Who played the lead role of Lou Bloom in Nightcrawler?",
+              "Jake Gyllenhaal",
+              "Humphrey Bogart",
+              "Adam Driver",
+              "Oscar Isaac"
+            ],
+            [
+              "Which actress played Barbie in Greta Gerwig’s film?",
+              "Margot Robbie",
+              "Kate Winslet",
+              "Emma Watson",
+              "Jennifer Lawrence"
+            ],
+            [
+              "Which actress played Dorothy in The Wizard of Oz (1939)?",
+              "Judy Garland",
+              "Scarlett Johansson",
+              "Emma Stone",
+              "Gal Gadot"
+            ],
+            [
+              "Which actress played Clarice in The Silence of the Lambs?",
+              "Jodie Foster",
+              "Meryl Streep",
+              "Julia Roberts",
+              "Sigourney Weaver"
+            ],
+            [
+              "Which actress played Furiosa in Fury Road?",
+              "Charlize Theron",
+              "Reese Witherspoon",
+              "Anne Hathaway",
+              "Natalie Portman"
+            ],
+            [
+              "Which actress played Evelyn in Everything Everywhere All at Once?",
+              "Michelle Yeoh",
+              "Cate Blanchett",
+              "Frances McDormand",
+              "Carey Mulligan"
+            ],
+            [
+              "Which actress played Amy in Gone Girl?",
+              "Rosamund Pike",
+              "Frances McDormand",
+              "Julie Delpy",
+              "Saoirse Ronan"
+            ],
+            [
+              "Who directed the film The Dark Knight?",
+              "Christopher Nolan",
+              "James Cameron",
+              "Steven Spielberg",
+              "Greta Gerwig"
+            ],
+            [
+              "Who directed the film Pulp Fiction?",
+              "Quentin Tarantino",
+              "George Lucas",
+              "Peter Jackson",
+              "Francis Ford Coppola"
+            ],
+            [
+              "Who directed the film The Grand Budapest Hotel?",
+              "Wes Anderson",
+              "Martin Scorsese",
+              "Denis Villeneuve",
+              "David Fincher"
+            ],
+            [
+              "Who directed the film The Shape of Water?",
+              "Guillermo del Toro",
+              "Damien Chazelle",
+              "Ridley Scott",
+              "Ryan Coogler"
+            ],
+            [
+              "Who directed the film Arrival?",
+              "Denis Villeneuve",
+              "Kathryn Bigelow",
+              "Steve McQueen",
+              "Jane Campion"
+            ],
+            [
+              "Who directed the film The Conversation?",
+              "Francis Ford Coppola",
+              "Sidney Lumet",
+              "Billy Wilder",
+              "William Friedkin"
+            ],
+            [
+              "Which film won Best Picture at the 1995 Academy Awards?",
+              "Forrest Gump",
+              "Titanic",
+              "Oppenheimer",
+              "The Godfather"
+            ],
+            [
+              "Which film won Best Picture at the 2009 Academy Awards?",
+              "Slumdog Millionaire",
+              "The Return of the King",
+              "Gladiator",
+              "Rocky"
+            ],
+            [
+              "Which film won Best Picture at the 2015 Academy Awards?",
+              "Birdman",
+              "CODA",
+              "Moonlight",
+              "The King’s Speech"
+            ],
+            [
+              "Which film won Best Picture at the 1992 Academy Awards?",
+              "The Silence of the Lambs",
+              "Schindler’s List",
+              "Amadeus",
+              "Rain Man"
+            ],
+            [
+              "Which film won Best Picture at the 1972 Academy Awards?",
+              "The French Connection",
+              "One Flew Over the Cuckoo’s Nest",
+              "The Deer Hunter",
+              "The Sting"
+            ],
+            [
+              "Which film won Best Picture at the 1968 Academy Awards?",
+              "In the Heat of the Night",
+              "The Apartment",
+              "My Fair Lady",
+              "Lawrence of Arabia"
+            ]
+          ],
+          [
+            [
+              "Who played the lead role of Jack Sparrow in Pirates of the Caribbean?",
+              "Johnny Depp",
+              "Leonardo DiCaprio",
+              "Tom Hanks",
+              "Keanu Reeves"
+            ],
+            [
+              "Who played the lead role of Tony Stark in Iron Man?",
+              "Robert Downey Jr.",
+              "Daniel Radcliffe",
+              "Hugh Jackman",
+              "Sylvester Stallone"
+            ],
+            [
+              "Who played the lead role of Mark Zuckerberg in The Social Network?",
+              "Jesse Eisenberg",
+              "Russell Crowe",
+              "Matt Damon",
+              "Ryan Gosling"
+            ],
+            [
+              "Who played the lead role of John Nash in A Beautiful Mind?",
+              "Russell Crowe",
+              "Suraj Sharma",
+              "Cillian Murphy",
+              "Jim Carrey"
+            ],
+            [
+              "Who played the lead role of Theodore in Her?",
+              "Joaquin Phoenix",
+              "F. Murray Abraham",
+              "Robert De Niro",
+              "Daniel Day-Lewis"
+            ],
+            [
+              "Who played the lead role of Llewyn Davis in Inside Llewyn Davis?",
+              "Oscar Isaac",
+              "Humphrey Bogart",
+              "Adam Driver",
+              "Jake Gyllenhaal"
+            ],
+            [
+              "Which actress played Katniss in The Hunger Games?",
+              "Jennifer Lawrence",
+              "Kate Winslet",
+              "Emma Watson",
+              "Margot Robbie"
+            ],
+            [
+              "Which actress played Wonder Woman in the 2017 film?",
+              "Gal Gadot",
+              "Scarlett Johansson",
+              "Emma Stone",
+              "Judy Garland"
+            ],
+            [
+              "Which actress played Ripley in Alien?",
+              "Sigourney Weaver",
+              "Meryl Streep",
+              "Julia Roberts",
+              "Jodie Foster"
+            ],
+            [
+              "Which actress played Nina in Black Swan?",
+              "Natalie Portman",
+              "Reese Witherspoon",
+              "Anne Hathaway",
+              "Charlize Theron"
+            ],
+            [
+              "Which actress played Cassandra in Promising Young Woman?",
+              "Carey Mulligan",
+              "Cate Blanchett",
+              "Frances McDormand",
+              "Michelle Yeoh"
+            ],
+            [
+              "Which actress played Jo in Little Women (2019)?",
+              "Saoirse Ronan",
+              "Frances McDormand",
+              "Julie Delpy",
+              "Rosamund Pike"
+            ],
+            [
+              "Who directed the film Barbie?",
+              "Greta Gerwig",
+              "James Cameron",
+              "Steven Spielberg",
+              "Christopher Nolan"
+            ],
+            [
+              "Who directed the film The Godfather?",
+              "Francis Ford Coppola",
+              "George Lucas",
+              "Peter Jackson",
+              "Quentin Tarantino"
+            ],
+            [
+              "Who directed the film Fight Club?",
+              "David Fincher",
+              "Martin Scorsese",
+              "Denis Villeneuve",
+              "Wes Anderson"
+            ],
+            [
+              "Who directed the film Black Panther?",
+              "Ryan Coogler",
+              "Damien Chazelle",
+              "Ridley Scott",
+              "Guillermo del Toro"
+            ],
+            [
+              "Who directed the film The Piano?",
+              "Jane Campion",
+              "Kathryn Bigelow",
+              "Steve McQueen",
+              "Denis Villeneuve"
+            ],
+            [
+              "Who directed the film The French Connection?",
+              "William Friedkin",
+              "Sidney Lumet",
+              "Billy Wilder",
+              "Francis Ford Coppola"
+            ],
+            [
+              "Which film won Best Picture at the 1973 Academy Awards?",
+              "The Godfather",
+              "Titanic",
+              "Oppenheimer",
+              "Forrest Gump"
+            ],
+            [
+              "Which film won Best Picture at the 1977 Academy Awards?",
+              "Rocky",
+              "The Return of the King",
+              "Gladiator",
+              "Slumdog Millionaire"
+            ],
+            [
+              "Which film won Best Picture at the 2011 Academy Awards?",
+              "The King’s Speech",
+              "CODA",
+              "Moonlight",
+              "Birdman"
+            ],
+            [
+              "Which film won Best Picture at the 1989 Academy Awards?",
+              "Rain Man",
+              "Schindler’s List",
+              "Amadeus",
+              "The Silence of the Lambs"
+            ],
+            [
+              "Which film won Best Picture at the 1974 Academy Awards?",
+              "The Sting",
+              "One Flew Over the Cuckoo’s Nest",
+              "The Deer Hunter",
+              "The French Connection"
+            ],
+            [
+              "Which film won Best Picture at the 1963 Academy Awards?",
+              "Lawrence of Arabia",
+              "The Apartment",
+              "My Fair Lady",
+              "In the Heat of the Night"
+            ]
+          ]
+        ],
+        "levels": [
+          "eemmhheemmhheemmhheemmhh",
+          "eemmhheemmhheemmhheemmhh",
+          "eemmhheemmhheemmhheemmhh",
+          "eemmhheemmhheemmhheemmhh"
+        ]
+      },
+      {
+        "name": "Gaming",
+        "tiers": [
+          [
+            [
+              "Which game features the Battle Bus?",
+              "Fortnite",
+              "Rocket League",
+              "Among Us",
+              "Angry Birds"
+            ],
+            [
+              "Which company created the Xbox?",
+              "Microsoft",
+              "Nintendo",
+              "Sega",
+              "Valve"
+            ],
+            [
+              "Which series is associated with Master Chief?",
+              "Halo",
+              "God of War",
+              "Tomb Raider",
+              "The Legend of Zelda"
+            ],
+            [
+              "In gaming, what does NPC mean?",
+              "Non-player character",
+              "Player versus player",
+              "Downloadable content",
+              "Role-playing game"
+            ],
+            [
+              "Which game takes place in Hallownest?",
+              "Hollow Knight",
+              "Bloodborne",
+              "BioShock",
+              "Elden Ring"
+            ],
+            [
+              "Which studio developed Hades?",
+              "Supergiant Games",
+              "Valve",
+              "Naughty Dog",
+              "Larian Studios"
+            ]
+          ],
+          [
+            [
+              "Which game features soccer with rocket cars?",
+              "Rocket League",
+              "Fortnite",
+              "Among Us",
+              "Angry Birds"
+            ],
+            [
+              "Which company created the Switch?",
+              "Nintendo",
+              "Microsoft",
+              "Sega",
+              "Valve"
+            ],
+            [
+              "Which series is associated with Kratos?",
+              "God of War",
+              "Halo",
+              "Tomb Raider",
+              "The Legend of Zelda"
+            ],
+            [
+              "In gaming, what does PvP mean?",
+              "Player versus player",
+              "Non-player character",
+              "Downloadable content",
+              "Role-playing game"
+            ],
+            [
+              "Which game takes place in Yharnam?",
+              "Bloodborne",
+              "Hollow Knight",
+              "BioShock",
+              "Elden Ring"
+            ],
+            [
+              "Which studio developed Portal?",
+              "Valve",
+              "Supergiant Games",
+              "Naughty Dog",
+              "Larian Studios"
+            ]
+          ],
+          [
+            [
+              "Which game features crewmates voting out impostors?",
+              "Among Us",
+              "Fortnite",
+              "Rocket League",
+              "Angry Birds"
+            ],
+            [
+              "Which company created the Genesis console?",
+              "Sega",
+              "Microsoft",
+              "Nintendo",
+              "Valve"
+            ],
+            [
+              "Which series is associated with Lara Croft?",
+              "Tomb Raider",
+              "Halo",
+              "God of War",
+              "The Legend of Zelda"
+            ],
+            [
+              "In gaming, what does DLC mean?",
+              "Downloadable content",
+              "Non-player character",
+              "Player versus player",
+              "Role-playing game"
+            ],
+            [
+              "Which game takes place in Rapture in its first installment?",
+              "BioShock",
+              "Hollow Knight",
+              "Bloodborne",
+              "Elden Ring"
+            ],
+            [
+              "Which studio developed The Last of Us?",
+              "Naughty Dog",
+              "Supergiant Games",
+              "Valve",
+              "Larian Studios"
+            ]
+          ],
+          [
+            [
+              "Which game features birds launched at green pigs?",
+              "Angry Birds",
+              "Fortnite",
+              "Rocket League",
+              "Among Us"
+            ],
+            [
+              "Which company created the Steam Deck?",
+              "Valve",
+              "Microsoft",
+              "Nintendo",
+              "Sega"
+            ],
+            [
+              "Which series is associated with Link and Hyrule?",
+              "The Legend of Zelda",
+              "Halo",
+              "God of War",
+              "Tomb Raider"
+            ],
+            [
+              "In gaming, what does RPG mean?",
+              "Role-playing game",
+              "Non-player character",
+              "Player versus player",
+              "Downloadable content"
+            ],
+            [
+              "Which game takes place in the Lands Between?",
+              "Elden Ring",
+              "Hollow Knight",
+              "Bloodborne",
+              "BioShock"
+            ],
+            [
+              "Which studio developed Baldur’s Gate 3?",
+              "Larian Studios",
+              "Supergiant Games",
+              "Valve",
+              "Naughty Dog"
+            ]
+          ]
+        ],
+        "levels": [
+          "eemmhh",
+          "eemmhh",
+          "eemmhh",
+          "eemmhh"
+        ]
+      },
+      {
+        "name": "Pop Music",
+        "tiers": [
+          [
+            [
+              "Which artist released the album Thriller?",
+              "Michael Jackson",
+              "Taylor Swift",
+              "Adele",
+              "Beyoncé"
+            ],
+            [
+              "Which band featured John Lennon?",
+              "The Beatles",
+              "Queen",
+              "Coldplay",
+              "U2"
+            ],
+            [
+              "Which singer was born in Barbados?",
+              "Rihanna",
+              "Shakira",
+              "Justin Bieber",
+              "Bruno Mars"
+            ],
+            [
+              "Which musician was part of Destiny’s Child?",
+              "Kelly Rowland",
+              "Harry Styles",
+              "Justin Timberlake",
+              "Sting"
+            ],
+            [
+              "Who released Hounds of Love as a solo album?",
+              "Kate Bush",
+              "Joni Mitchell",
+              "Paul Simon",
+              "Stevie Wonder"
+            ],
+            [
+              "Which group released Rumours?",
+              "Fleetwood Mac",
+              "Radiohead",
+              "Daft Punk",
+              "U2"
+            ]
+          ],
+          [
+            [
+              "Which artist released the album 1989?",
+              "Taylor Swift",
+              "Michael Jackson",
+              "Adele",
+              "Beyoncé"
+            ],
+            [
+              "Which band featured Freddie Mercury?",
+              "Queen",
+              "The Beatles",
+              "Coldplay",
+              "U2"
+            ],
+            [
+              "Which singer was born in Colombia?",
+              "Shakira",
+              "Rihanna",
+              "Justin Bieber",
+              "Bruno Mars"
+            ],
+            [
+              "Which musician was part of One Direction?",
+              "Harry Styles",
+              "Kelly Rowland",
+              "Justin Timberlake",
+              "Sting"
+            ],
+            [
+              "Who released Blue (1971) as a solo album?",
+              "Joni Mitchell",
+              "Kate Bush",
+              "Paul Simon",
+              "Stevie Wonder"
+            ],
+            [
+              "Which group released OK Computer?",
+              "Radiohead",
+              "Fleetwood Mac",
+              "Daft Punk",
+              "U2"
+            ]
+          ],
+          [
+            [
+              "Which artist released the album 21?",
+              "Adele",
+              "Michael Jackson",
+              "Taylor Swift",
+              "Beyoncé"
+            ],
+            [
+              "Which band featured Chris Martin?",
+              "Coldplay",
+              "The Beatles",
+              "Queen",
+              "U2"
+            ],
+            [
+              "Which singer was born in Canada?",
+              "Justin Bieber",
+              "Rihanna",
+              "Shakira",
+              "Bruno Mars"
+            ],
+            [
+              "Which musician was part of NSYNC?",
+              "Justin Timberlake",
+              "Kelly Rowland",
+              "Harry Styles",
+              "Sting"
+            ],
+            [
+              "Who released Graceland as a solo album?",
+              "Paul Simon",
+              "Kate Bush",
+              "Joni Mitchell",
+              "Stevie Wonder"
+            ],
+            [
+              "Which group released Discovery (2001)?",
+              "Daft Punk",
+              "Fleetwood Mac",
+              "Radiohead",
+              "U2"
+            ]
+          ],
+          [
+            [
+              "Which artist released the album Lemonade?",
+              "Beyoncé",
+              "Michael Jackson",
+              "Taylor Swift",
+              "Adele"
+            ],
+            [
+              "Which band featured Bono?",
+              "U2",
+              "The Beatles",
+              "Queen",
+              "Coldplay"
+            ],
+            [
+              "Which singer was born in Hawaii?",
+              "Bruno Mars",
+              "Rihanna",
+              "Shakira",
+              "Justin Bieber"
+            ],
+            [
+              "Which musician was part of The Police?",
+              "Sting",
+              "Kelly Rowland",
+              "Harry Styles",
+              "Justin Timberlake"
+            ],
+            [
+              "Who released Innervisions as a solo album?",
+              "Stevie Wonder",
+              "Kate Bush",
+              "Joni Mitchell",
+              "Paul Simon"
+            ],
+            [
+              "Which group released The Joshua Tree?",
+              "U2",
+              "Fleetwood Mac",
+              "Radiohead",
+              "Daft Punk"
+            ]
+          ]
+        ],
+        "levels": [
+          "eemmhh",
+          "eemmhh",
+          "eemmhh",
+          "eemmhh"
+        ]
+      },
+      {
+        "name": "Brands & Apps",
+        "tiers": [
+          [
+            [
+              "Which brand uses a swoosh as its logo?",
+              "Nike",
+              "McDonald’s",
+              "Apple",
+              "Starbucks"
+            ],
+            [
+              "Which app is known for a white ghost on yellow?",
+              "Snapchat",
+              "Duolingo",
+              "YouTube",
+              "WhatsApp"
+            ],
+            [
+              "Which country is the birthplace of IKEA?",
+              "Sweden",
+              "Denmark",
+              "South Korea",
+              "Japan"
+            ],
+            [
+              "Which car brand makes the Corolla?",
+              "Toyota",
+              "Honda",
+              "Ford",
+              "Porsche"
+            ],
+            [
+              "Which brand grew out of the project or business named Blue Ribbon Sports?",
+              "Nike",
+              "Amazon",
+              "Google",
+              "eBay"
+            ],
+            [
+              "Which luxury house was founded in Florence in 1921?",
+              "Gucci",
+              "Louis Vuitton",
+              "Prada",
+              "Burberry"
+            ]
+          ],
+          [
+            [
+              "Which brand uses golden arches as its logo?",
+              "McDonald’s",
+              "Nike",
+              "Apple",
+              "Starbucks"
+            ],
+            [
+              "Which app is known for a green owl teaching languages?",
+              "Duolingo",
+              "Snapchat",
+              "YouTube",
+              "WhatsApp"
+            ],
+            [
+              "Which country is the birthplace of LEGO?",
+              "Denmark",
+              "Sweden",
+              "South Korea",
+              "Japan"
+            ],
+            [
+              "Which car brand makes the Civic?",
+              "Honda",
+              "Toyota",
+              "Ford",
+              "Porsche"
+            ],
+            [
+              "Which brand grew out of the project or business named Cadabra?",
+              "Amazon",
+              "Nike",
+              "Google",
+              "eBay"
+            ],
+            [
+              "Which luxury house was founded in Paris in 1854?",
+              "Louis Vuitton",
+              "Gucci",
+              "Prada",
+              "Burberry"
+            ]
+          ],
+          [
+            [
+              "Which brand uses a bitten apple as its logo?",
+              "Apple",
+              "Nike",
+              "McDonald’s",
+              "Starbucks"
+            ],
+            [
+              "Which app is known for a red play button?",
+              "YouTube",
+              "Snapchat",
+              "Duolingo",
+              "WhatsApp"
+            ],
+            [
+              "Which country is the birthplace of Samsung?",
+              "South Korea",
+              "Sweden",
+              "Denmark",
+              "Japan"
+            ],
+            [
+              "Which car brand makes the Mustang?",
+              "Ford",
+              "Toyota",
+              "Honda",
+              "Porsche"
+            ],
+            [
+              "Which brand grew out of the project or business named BackRub?",
+              "Google",
+              "Nike",
+              "Amazon",
+              "eBay"
+            ],
+            [
+              "Which luxury house was founded in Milan in 1913?",
+              "Prada",
+              "Gucci",
+              "Louis Vuitton",
+              "Burberry"
+            ]
+          ],
+          [
+            [
+              "Which brand uses a green siren as its logo?",
+              "Starbucks",
+              "Nike",
+              "McDonald’s",
+              "Apple"
+            ],
+            [
+              "Which app is known for a white phone in a green chat bubble?",
+              "WhatsApp",
+              "Snapchat",
+              "Duolingo",
+              "YouTube"
+            ],
+            [
+              "Which country is the birthplace of Nintendo?",
+              "Japan",
+              "Sweden",
+              "Denmark",
+              "South Korea"
+            ],
+            [
+              "Which car brand makes the 911?",
+              "Porsche",
+              "Toyota",
+              "Honda",
+              "Ford"
+            ],
+            [
+              "Which brand grew out of the project or business named AuctionWeb?",
+              "eBay",
+              "Nike",
+              "Amazon",
+              "Google"
+            ],
+            [
+              "Which luxury house was founded in Basingstoke in 1856?",
+              "Burberry",
+              "Gucci",
+              "Louis Vuitton",
+              "Prada"
+            ]
+          ]
+        ],
+        "levels": [
+          "eemmhh",
+          "eemmhh",
+          "eemmhh",
+          "eemmhh"
         ]
       }
     ],
@@ -1587,6 +3847,34 @@
               "Lahore",
               "Bahawalpur",
               "Hyderabad"
+            ],
+            [
+              "Where would you visit Minar-e-Pakistan?",
+              "Lahore",
+              "Karachi",
+              "Islamabad",
+              "Peshawar"
+            ],
+            [
+              "Which province contains Hingol National Park?",
+              "Balochistan",
+              "Sindh",
+              "Punjab",
+              "Khyber Pakhtunkhwa"
+            ],
+            [
+              "Which desert contains Derawar Fort?",
+              "Cholistan",
+              "Thar",
+              "Kharan",
+              "Thal"
+            ],
+            [
+              "Which city is known for Anarkali Bazaar?",
+              "Lahore",
+              "Karachi",
+              "Faisalabad",
+              "Multan"
             ]
           ],
           [
@@ -1624,6 +3912,34 @@
               "Karachi",
               "Bahawalpur",
               "Hyderabad"
+            ],
+            [
+              "Where would you visit Clifton Beach?",
+              "Karachi",
+              "Lahore",
+              "Islamabad",
+              "Peshawar"
+            ],
+            [
+              "Which province contains Keenjhar Lake?",
+              "Sindh",
+              "Balochistan",
+              "Punjab",
+              "Khyber Pakhtunkhwa"
+            ],
+            [
+              "Which desert contains Mithi?",
+              "Thar",
+              "Cholistan",
+              "Kharan",
+              "Thal"
+            ],
+            [
+              "Which city is known for Frere Hall?",
+              "Karachi",
+              "Lahore",
+              "Faisalabad",
+              "Multan"
             ]
           ],
           [
@@ -1661,6 +3977,34 @@
               "Karachi",
               "Lahore",
               "Hyderabad"
+            ],
+            [
+              "Where would you visit Pakistan Monument?",
+              "Islamabad",
+              "Lahore",
+              "Karachi",
+              "Peshawar"
+            ],
+            [
+              "Which province contains Katas Raj temples?",
+              "Punjab",
+              "Balochistan",
+              "Sindh",
+              "Khyber Pakhtunkhwa"
+            ],
+            [
+              "Which desert contains the site of the 30 May 1998 nuclear test?",
+              "Kharan",
+              "Cholistan",
+              "Thar",
+              "Thal"
+            ],
+            [
+              "Which city is known for the Ghanta Ghar with eight radiating bazaars?",
+              "Faisalabad",
+              "Lahore",
+              "Karachi",
+              "Multan"
             ]
           ],
           [
@@ -1698,14 +4042,42 @@
               "Karachi",
               "Lahore",
               "Bahawalpur"
+            ],
+            [
+              "Where would you visit Qissa Khwani Bazaar?",
+              "Peshawar",
+              "Lahore",
+              "Karachi",
+              "Islamabad"
+            ],
+            [
+              "Which province contains Malakand Pass?",
+              "Khyber Pakhtunkhwa",
+              "Balochistan",
+              "Sindh",
+              "Punjab"
+            ],
+            [
+              "Which desert contains the dunes near Mankera?",
+              "Thal",
+              "Cholistan",
+              "Thar",
+              "Kharan"
+            ],
+            [
+              "Which city is known for the tomb of Shah Shams Sabzwari?",
+              "Multan",
+              "Lahore",
+              "Karachi",
+              "Faisalabad"
             ]
           ]
         ],
         "levels": [
-          "eeeee",
-          "mmmme",
-          "mmmmm",
-          "hhhhh"
+          "eeeeeemhe",
+          "mmmmeemhe",
+          "hmmmmemhh",
+          "hhhhhemhh"
         ]
       },
       {
@@ -1746,6 +4118,34 @@
               "1962",
               "1949",
               "1970"
+            ],
+            [
+              "When is Iqbal Day observed in Pakistan?",
+              "9 November",
+              "6 September",
+              "25 December",
+              "1 May"
+            ],
+            [
+              "Who was Pakistan’s first president?",
+              "Iskander Mirza",
+              "Muhammad Ali Jinnah",
+              "Zafarullah Khan",
+              "Ghulam Muhammad"
+            ],
+            [
+              "In what year did Pakistan join the United Nations?",
+              "1947",
+              "1974",
+              "1998",
+              "1960"
+            ],
+            [
+              "Which place appears on the back of the regular Pakistani 5000 rupee banknote?",
+              "Faisal Mosque",
+              "Islamia College Peshawar",
+              "Ziarat Residency",
+              "Mohenjo-daro"
             ]
           ],
           [
@@ -1783,6 +4183,34 @@
               "1973",
               "1949",
               "1970"
+            ],
+            [
+              "When is Defence Day observed in Pakistan?",
+              "6 September",
+              "9 November",
+              "25 December",
+              "1 May"
+            ],
+            [
+              "Who was Pakistan’s first governor-general?",
+              "Muhammad Ali Jinnah",
+              "Iskander Mirza",
+              "Zafarullah Khan",
+              "Ghulam Muhammad"
+            ],
+            [
+              "In what year did Pakistan host the second Islamic Summit?",
+              "1974",
+              "1947",
+              "1998",
+              "1960"
+            ],
+            [
+              "Which place appears on the back of the regular Pakistani 1000 rupee banknote?",
+              "Islamia College Peshawar",
+              "Faisal Mosque",
+              "Ziarat Residency",
+              "Mohenjo-daro"
             ]
           ],
           [
@@ -1820,6 +4248,34 @@
               "1973",
               "1962",
               "1970"
+            ],
+            [
+              "When is Quaid-e-Azam’s birthday observed in Pakistan?",
+              "25 December",
+              "9 November",
+              "6 September",
+              "1 May"
+            ],
+            [
+              "Who was Pakistan’s first foreign minister?",
+              "Zafarullah Khan",
+              "Iskander Mirza",
+              "Muhammad Ali Jinnah",
+              "Ghulam Muhammad"
+            ],
+            [
+              "In what year did Pakistan conduct its first nuclear tests?",
+              "1998",
+              "1947",
+              "1974",
+              "1960"
+            ],
+            [
+              "Which place appears on the back of the regular Pakistani 100 rupee banknote?",
+              "Ziarat Residency",
+              "Faisal Mosque",
+              "Islamia College Peshawar",
+              "Mohenjo-daro"
             ]
           ],
           [
@@ -1857,14 +4313,42 @@
               "1973",
               "1962",
               "1949"
+            ],
+            [
+              "When is Labour Day observed in Pakistan?",
+              "1 May",
+              "9 November",
+              "6 September",
+              "25 December"
+            ],
+            [
+              "Who was Pakistan’s first finance minister?",
+              "Ghulam Muhammad",
+              "Iskander Mirza",
+              "Muhammad Ali Jinnah",
+              "Zafarullah Khan"
+            ],
+            [
+              "In what year did Pakistan sign the Indus Waters Treaty?",
+              "1960",
+              "1947",
+              "1974",
+              "1998"
+            ],
+            [
+              "Which place appears on the back of the regular Pakistani 20 rupee banknote?",
+              "Mohenjo-daro",
+              "Faisal Mosque",
+              "Islamia College Peshawar",
+              "Ziarat Residency"
             ]
           ]
         ],
         "levels": [
-          "eeeee",
-          "mmmmm",
-          "mmmmh",
-          "hhhhh"
+          "eeeeeemhe",
+          "mmmmmemhe",
+          "hmmmhemhe",
+          "hhhhhemhh"
         ]
       },
       {
@@ -1905,6 +4389,34 @@
               "Jalebi",
               "Zarda",
               "Multani sohan halwa"
+            ],
+            [
+              "What is aloo in English?",
+              "Potato",
+              "Carrot",
+              "Spinach",
+              "Onion"
+            ],
+            [
+              "Which spice is elaichi?",
+              "Cardamom",
+              "Clove",
+              "Cinnamon",
+              "Cumin"
+            ],
+            [
+              "Which dish typically contains pounded meat with wheat and lentils?",
+              "Haleem",
+              "Paya",
+              "Gol gappay",
+              "Dahi bhallay"
+            ],
+            [
+              "Which ingredient gives a sour brown chutney its fruity tang?",
+              "Tamarind",
+              "Carrot",
+              "Green tea leaves",
+              "Sugar"
             ]
           ],
           [
@@ -1942,6 +4454,34 @@
               "Kheer",
               "Zarda",
               "Multani sohan halwa"
+            ],
+            [
+              "What is gajar in English?",
+              "Carrot",
+              "Potato",
+              "Spinach",
+              "Onion"
+            ],
+            [
+              "Which spice is laung?",
+              "Clove",
+              "Cardamom",
+              "Cinnamon",
+              "Cumin"
+            ],
+            [
+              "Which dish typically contains trotters in a rich broth?",
+              "Paya",
+              "Haleem",
+              "Gol gappay",
+              "Dahi bhallay"
+            ],
+            [
+              "Which ingredient gives gajrela its orange color?",
+              "Carrot",
+              "Tamarind",
+              "Green tea leaves",
+              "Sugar"
             ]
           ],
           [
@@ -1967,7 +4507,7 @@
               "Punjab"
             ],
             [
-              "What is the popular term for the cash gift children often receive at Eid?",
+              "What is the traditional cash gift exchanged at Eid called?",
               "Eidi",
               "Mehr",
               "Zakat",
@@ -1979,6 +4519,34 @@
               "Kheer",
               "Jalebi",
               "Multani sohan halwa"
+            ],
+            [
+              "What is palak in English?",
+              "Spinach",
+              "Potato",
+              "Carrot",
+              "Onion"
+            ],
+            [
+              "Which spice is dalchini?",
+              "Cinnamon",
+              "Cardamom",
+              "Clove",
+              "Cumin"
+            ],
+            [
+              "Which dish typically contains a stuffed hollow crisp with tangy water?",
+              "Gol gappay",
+              "Haleem",
+              "Paya",
+              "Dahi bhallay"
+            ],
+            [
+              "Which ingredient gives kashmiri chai its pink color after aeration and milk?",
+              "Green tea leaves",
+              "Tamarind",
+              "Carrot",
+              "Sugar"
             ]
           ],
           [
@@ -2016,14 +4584,42 @@
               "Kheer",
               "Jalebi",
               "Zarda"
+            ],
+            [
+              "What is pyaaz in English?",
+              "Onion",
+              "Potato",
+              "Carrot",
+              "Spinach"
+            ],
+            [
+              "Which spice is zeera?",
+              "Cumin",
+              "Cardamom",
+              "Clove",
+              "Cinnamon"
+            ],
+            [
+              "Which dish typically contains yogurt soaked lentil fritters?",
+              "Dahi bhallay",
+              "Haleem",
+              "Paya",
+              "Gol gappay"
+            ],
+            [
+              "Which ingredient gives classic shakar paray their sweet coating?",
+              "Sugar",
+              "Tamarind",
+              "Carrot",
+              "Green tea leaves"
             ]
           ]
         ],
         "levels": [
-          "eeeee",
-          "mmmme",
-          "mmmmm",
-          "hhhhh"
+          "eeeeeemhe",
+          "mmmmeemhe",
+          "hmmmmemhh",
+          "hhhhhemhh"
         ]
       },
       {
@@ -2064,6 +4660,34 @@
               "Abdul Sattar Edhi",
               "Fatima Jinnah",
               "Faiz Ahmed Faiz"
+            ],
+            [
+              "Who is known as Boom Boom in cricket?",
+              "Shahid Afridi",
+              "Shoaib Akhtar",
+              "Wasim Akram",
+              "Hanif Mohammad"
+            ],
+            [
+              "Which Pakistani artist is associated with the song Aadat with Jal?",
+              "Atif Aslam",
+              "Salman Ahmad",
+              "Junaid Jamshed",
+              "Ali Zafar"
+            ],
+            [
+              "Who wrote the Urdu work Raja Gidh?",
+              "Bano Qudsia",
+              "Qurratulain Hyder",
+              "Abdullah Hussein",
+              "Intizar Husain"
+            ],
+            [
+              "Which Pakistani player is famous for a six off the last ball at Sharjah in 1986?",
+              "Javed Miandad",
+              "Waqar Younis",
+              "Younis Khan",
+              "Saeed Anwar"
             ]
           ],
           [
@@ -2101,6 +4725,34 @@
               "Malala Yousafzai",
               "Fatima Jinnah",
               "Faiz Ahmed Faiz"
+            ],
+            [
+              "Who is known as the Rawalpindi Express?",
+              "Shoaib Akhtar",
+              "Shahid Afridi",
+              "Wasim Akram",
+              "Hanif Mohammad"
+            ],
+            [
+              "Which Pakistani artist is associated with the band Junoon as its founder?",
+              "Salman Ahmad",
+              "Atif Aslam",
+              "Junaid Jamshed",
+              "Ali Zafar"
+            ],
+            [
+              "Who wrote the Urdu work Aag Ka Darya?",
+              "Qurratulain Hyder",
+              "Bano Qudsia",
+              "Abdullah Hussein",
+              "Intizar Husain"
+            ],
+            [
+              "Which Pakistani player is famous for a 1990s bowling partnership with Wasim Akram?",
+              "Waqar Younis",
+              "Javed Miandad",
+              "Younis Khan",
+              "Saeed Anwar"
             ]
           ],
           [
@@ -2138,6 +4790,34 @@
               "Malala Yousafzai",
               "Abdul Sattar Edhi",
               "Faiz Ahmed Faiz"
+            ],
+            [
+              "Who is known as the Sultan of Swing?",
+              "Wasim Akram",
+              "Shahid Afridi",
+              "Shoaib Akhtar",
+              "Hanif Mohammad"
+            ],
+            [
+              "Which Pakistani artist is associated with the Vital Signs lead vocals?",
+              "Junaid Jamshed",
+              "Atif Aslam",
+              "Salman Ahmad",
+              "Ali Zafar"
+            ],
+            [
+              "Who wrote the Urdu work Udas Naslain?",
+              "Abdullah Hussein",
+              "Bano Qudsia",
+              "Qurratulain Hyder",
+              "Intizar Husain"
+            ],
+            [
+              "Which Pakistani player is famous for a 313 run Test innings against Sri Lanka?",
+              "Younis Khan",
+              "Javed Miandad",
+              "Waqar Younis",
+              "Saeed Anwar"
             ]
           ],
           [
@@ -2175,14 +4855,42 @@
               "Malala Yousafzai",
               "Abdul Sattar Edhi",
               "Fatima Jinnah"
+            ],
+            [
+              "Who is known as the Little Master of Pakistan cricket?",
+              "Hanif Mohammad",
+              "Shahid Afridi",
+              "Shoaib Akhtar",
+              "Wasim Akram"
+            ],
+            [
+              "Which Pakistani artist is associated with the album Huqa Pani?",
+              "Ali Zafar",
+              "Atif Aslam",
+              "Salman Ahmad",
+              "Junaid Jamshed"
+            ],
+            [
+              "Who wrote the Urdu work Basti?",
+              "Intizar Husain",
+              "Bano Qudsia",
+              "Qurratulain Hyder",
+              "Abdullah Hussein"
+            ],
+            [
+              "Which Pakistani player is famous for a 194 run ODI innings against India in 1997?",
+              "Saeed Anwar",
+              "Javed Miandad",
+              "Waqar Younis",
+              "Younis Khan"
             ]
           ]
         ],
         "levels": [
-          "eeeee",
-          "mmmme",
-          "mmmmm",
-          "hhhhh"
+          "eeeeeemhe",
+          "mmmmeemhe",
+          "hmmmmemhh",
+          "hhhhhemhh"
         ]
       },
       {
@@ -2209,6 +4917,27 @@
               "Hunza",
               "Kaghan",
               "Neelum"
+            ],
+            [
+              "Which country borders Pakistan near Wagah?",
+              "India",
+              "Afghanistan",
+              "Iran",
+              "China"
+            ],
+            [
+              "Which river flows past Lahore?",
+              "Ravi",
+              "Indus",
+              "Jhelum",
+              "Chenab"
+            ],
+            [
+              "Which Pakistani city has airport code MUX?",
+              "Multan",
+              "Sialkot",
+              "Faisalabad",
+              "Quetta"
             ]
           ],
           [
@@ -2232,6 +4961,27 @@
               "Swat",
               "Kaghan",
               "Neelum"
+            ],
+            [
+              "Which country borders Pakistan near Torkham?",
+              "Afghanistan",
+              "India",
+              "Iran",
+              "China"
+            ],
+            [
+              "Which river flows past Sukkur?",
+              "Indus",
+              "Ravi",
+              "Jhelum",
+              "Chenab"
+            ],
+            [
+              "Which Pakistani city has airport code SKT?",
+              "Sialkot",
+              "Multan",
+              "Faisalabad",
+              "Quetta"
             ]
           ],
           [
@@ -2255,6 +5005,27 @@
               "Swat",
               "Hunza",
               "Neelum"
+            ],
+            [
+              "Which country borders Pakistan near Taftan?",
+              "Iran",
+              "India",
+              "Afghanistan",
+              "China"
+            ],
+            [
+              "Which river flows past the Mangla Dam site?",
+              "Jhelum",
+              "Ravi",
+              "Indus",
+              "Chenab"
+            ],
+            [
+              "Which Pakistani city has airport code LYP?",
+              "Faisalabad",
+              "Multan",
+              "Sialkot",
+              "Quetta"
             ]
           ],
           [
@@ -2278,14 +5049,35 @@
               "Swat",
               "Hunza",
               "Kaghan"
+            ],
+            [
+              "Which country borders Pakistan near Khunjerab Pass?",
+              "China",
+              "India",
+              "Afghanistan",
+              "Iran"
+            ],
+            [
+              "Which river flows past the Marala Headworks?",
+              "Chenab",
+              "Ravi",
+              "Indus",
+              "Jhelum"
+            ],
+            [
+              "Which Pakistani city has airport code UET?",
+              "Quetta",
+              "Multan",
+              "Sialkot",
+              "Faisalabad"
             ]
           ]
         ],
         "levels": [
-          "eem",
-          "eem",
-          "mmh",
-          "hhh"
+          "eememh",
+          "eememh",
+          "mmhemh",
+          "hhhemh"
         ]
       },
       {
@@ -2312,6 +5104,27 @@
               "Pashto",
               "Punjabi",
               "Balochi"
+            ],
+            [
+              "Which region is traditionally associated with the bhangra dance?",
+              "Punjab",
+              "Sindh",
+              "Kashmir",
+              "Chitral"
+            ],
+            [
+              "Which city is closely associated with the shrine of Data Ganj Bakhsh?",
+              "Lahore",
+              "Sehwan",
+              "Multan",
+              "Karachi"
+            ],
+            [
+              "Which folk hero is paired with Sohni?",
+              "Mahiwal",
+              "Punnu",
+              "Umar",
+              "Mirza"
             ]
           ],
           [
@@ -2335,6 +5148,27 @@
               "Sindhi",
               "Punjabi",
               "Balochi"
+            ],
+            [
+              "Which region is traditionally associated with the topi with a curved cutout?",
+              "Sindh",
+              "Punjab",
+              "Kashmir",
+              "Chitral"
+            ],
+            [
+              "Which city is closely associated with the shrine of Lal Shahbaz Qalandar?",
+              "Sehwan",
+              "Lahore",
+              "Multan",
+              "Karachi"
+            ],
+            [
+              "Which folk hero is paired with Sassi?",
+              "Punnu",
+              "Mahiwal",
+              "Umar",
+              "Mirza"
             ]
           ],
           [
@@ -2358,6 +5192,27 @@
               "Sindhi",
               "Pashto",
               "Balochi"
+            ],
+            [
+              "Which region is traditionally associated with the embroidered phiran?",
+              "Kashmir",
+              "Punjab",
+              "Sindh",
+              "Chitral"
+            ],
+            [
+              "Which city is closely associated with the shrine of Shah Rukn-e-Alam?",
+              "Multan",
+              "Lahore",
+              "Sehwan",
+              "Karachi"
+            ],
+            [
+              "Which folk hero is paired with Marui?",
+              "Umar",
+              "Mahiwal",
+              "Punnu",
+              "Mirza"
             ]
           ],
           [
@@ -2381,14 +5236,35 @@
               "Sindhi",
               "Pashto",
               "Punjabi"
+            ],
+            [
+              "Which region is traditionally associated with the Kalash spring festival Chilam Joshi?",
+              "Chitral",
+              "Punjab",
+              "Sindh",
+              "Kashmir"
+            ],
+            [
+              "Which city is closely associated with the shrine of Abdullah Shah Ghazi?",
+              "Karachi",
+              "Lahore",
+              "Sehwan",
+              "Multan"
+            ],
+            [
+              "Which folk hero is paired with Sahiban?",
+              "Mirza",
+              "Mahiwal",
+              "Punnu",
+              "Umar"
             ]
           ]
         ],
         "levels": [
-          "eee",
-          "mme",
-          "hhm",
-          "hhm"
+          "eeeemh",
+          "mmeemh",
+          "hhmemh",
+          "hhmemh"
         ]
       }
     ],
@@ -2479,6 +5355,27 @@
               "Aangan Terha",
               "Dhuwan",
               "Khuda Ki Basti"
+            ],
+            [
+              "Which classic PTV show featured Chaudhry Hashmat?",
+              "Waris",
+              "Guest House",
+              "Sona Chandi",
+              "Alpha Bravo Charlie"
+            ],
+            [
+              "Who played Akbar in Aangan Terha on PTV?",
+              "Salim Nasir",
+              "Kamal Ahmed Rizvi",
+              "Mehboob Alam",
+              "Shakeel"
+            ],
+            [
+              "What does the classic PTV title Waris mean in English?",
+              "Heir",
+              "Unsaid",
+              "Solitudes",
+              "Shadows"
             ]
           ],
           [
@@ -2523,6 +5420,27 @@
               "Guest House",
               "Dhuwan",
               "Khuda Ki Basti"
+            ],
+            [
+              "Which classic PTV show featured the waiter Rambo?",
+              "Guest House",
+              "Waris",
+              "Sona Chandi",
+              "Alpha Bravo Charlie"
+            ],
+            [
+              "Who played Allan in Alif Noon on PTV?",
+              "Kamal Ahmed Rizvi",
+              "Salim Nasir",
+              "Mehboob Alam",
+              "Shakeel"
+            ],
+            [
+              "What does the classic PTV title Ankahi mean in English?",
+              "Unsaid",
+              "Heir",
+              "Solitudes",
+              "Shadows"
             ]
           ],
           [
@@ -2567,6 +5485,27 @@
               "Guest House",
               "Aangan Terha",
               "Khuda Ki Basti"
+            ],
+            [
+              "Which classic PTV show featured a village couple working in different city homes?",
+              "Sona Chandi",
+              "Waris",
+              "Guest House",
+              "Alpha Bravo Charlie"
+            ],
+            [
+              "Who played Chaudhry Hashmat in Waris on PTV?",
+              "Mehboob Alam",
+              "Salim Nasir",
+              "Kamal Ahmed Rizvi",
+              "Shakeel"
+            ],
+            [
+              "What does the classic PTV title Tanhaiyaan mean in English?",
+              "Solitudes",
+              "Heir",
+              "Unsaid",
+              "Shadows"
             ]
           ],
           [
@@ -2611,14 +5550,35 @@
               "Guest House",
               "Aangan Terha",
               "Dhuwan"
+            ],
+            [
+              "Which classic PTV show featured Faraz, Kashif and Gul Sher?",
+              "Alpha Bravo Charlie",
+              "Waris",
+              "Guest House",
+              "Sona Chandi"
+            ],
+            [
+              "Who played Taimur in Ankahi on PTV?",
+              "Shakeel",
+              "Salim Nasir",
+              "Kamal Ahmed Rizvi",
+              "Mehboob Alam"
+            ],
+            [
+              "What does the classic PTV title Parchaiyan mean in English?",
+              "Shadows",
+              "Heir",
+              "Unsaid",
+              "Solitudes"
             ]
           ]
         ],
         "levels": [
-          "eeeeee",
-          "mmmmmm",
-          "mmmmmm",
-          "hhhhhh"
+          "eeeeeeehe",
+          "mmmmmmehe",
+          "mmmmmmehh",
+          "hhhhhhehh"
         ]
       },
       {
@@ -2666,6 +5626,27 @@
               "Qarz-e-Jaan",
               "Mann Jogi",
               "Ishq-e-Laa"
+            ],
+            [
+              "Which hit drama follows four friends called the SSG?",
+              "Ehd-e-Wafa",
+              "Dobara",
+              "Sang-e-Mah",
+              "Meray Paas Tum Ho"
+            ],
+            [
+              "Name the series about a woman disguising herself as a man for work.",
+              "Bakhtawar",
+              "Raqeeb Se",
+              "Dil Na Umeed To Nahi",
+              "Hum Tum"
+            ],
+            [
+              "Which drama has a character named Bhola played by Imran Ashraf?",
+              "Ranjha Ranjha Kardi",
+              "Yeh Dil Mera",
+              "Pyar Ke Sadqay",
+              "Durr-e-Shehwar"
             ]
           ],
           [
@@ -2710,6 +5691,27 @@
               "Zard Patton Ka Bunn",
               "Mann Jogi",
               "Ishq-e-Laa"
+            ],
+            [
+              "Which hit drama follows widow Mehrunissa and Mahir?",
+              "Dobara",
+              "Ehd-e-Wafa",
+              "Sang-e-Mah",
+              "Meray Paas Tum Ho"
+            ],
+            [
+              "Name the series about a woman returning to Maqsood after decades.",
+              "Raqeeb Se",
+              "Bakhtawar",
+              "Dil Na Umeed To Nahi",
+              "Hum Tum"
+            ],
+            [
+              "Which drama has a character named Aina played by Sajal Aly in a thriller?",
+              "Yeh Dil Mera",
+              "Ranjha Ranjha Kardi",
+              "Pyar Ke Sadqay",
+              "Durr-e-Shehwar"
             ]
           ],
           [
@@ -2754,6 +5756,27 @@
               "Zard Patton Ka Bunn",
               "Qarz-e-Jaan",
               "Ishq-e-Laa"
+            ],
+            [
+              "Which hit drama follows Hilmand and the custom of ghag?",
+              "Sang-e-Mah",
+              "Ehd-e-Wafa",
+              "Dobara",
+              "Meray Paas Tum Ho"
+            ],
+            [
+              "Name the series about the struggles of Sumbul and Jimmy.",
+              "Dil Na Umeed To Nahi",
+              "Bakhtawar",
+              "Raqeeb Se",
+              "Hum Tum"
+            ],
+            [
+              "Which drama has a character named Mahjabeen played by Yumna Zaidi?",
+              "Pyar Ke Sadqay",
+              "Ranjha Ranjha Kardi",
+              "Yeh Dil Mera",
+              "Durr-e-Shehwar"
             ]
           ],
           [
@@ -2798,14 +5821,35 @@
               "Zard Patton Ka Bunn",
               "Qarz-e-Jaan",
               "Mann Jogi"
+            ],
+            [
+              "Which hit drama follows Danish and Mehwish?",
+              "Meray Paas Tum Ho",
+              "Ehd-e-Wafa",
+              "Dobara",
+              "Sang-e-Mah"
+            ],
+            [
+              "Name the series about rival neighbors Neha and Adam.",
+              "Hum Tum",
+              "Bakhtawar",
+              "Raqeeb Se",
+              "Dil Na Umeed To Nahi"
+            ],
+            [
+              "Which drama has a character named Shandana in a story about her mother’s marriage?",
+              "Durr-e-Shehwar",
+              "Ranjha Ranjha Kardi",
+              "Yeh Dil Mera",
+              "Pyar Ke Sadqay"
             ]
           ]
         ],
         "levels": [
-          "eeeeee",
-          "mmmmme",
-          "mmmmmm",
-          "hhhhhm"
+          "eeeeeeehe",
+          "mmmmmeehh",
+          "mmmmmmehh",
+          "hhhhhmehh"
         ]
       },
       {
@@ -2853,6 +5897,27 @@
               "Bilal Abbas Khan",
               "Ahad Raza Mir",
               "Hamza Sohail"
+            ],
+            [
+              "Who played Meerab in Tere Bin?",
+              "Yumna Zaidi",
+              "Hania Aamir",
+              "Iqra Aziz",
+              "Ayeza Khan"
+            ],
+            [
+              "Which actor portrayed Hilmand in Sang-e-Mah?",
+              "Atif Aslam",
+              "Ahad Raza Mir",
+              "Osman Khalid Butt",
+              "Ahmed Ali Akbar"
+            ],
+            [
+              "Who portrayed Arsal in Suno Chanda on HUM TV?",
+              "Farhan Saeed",
+              "Naumaan Ijaz",
+              "Bilal Abbas Khan",
+              "Ahad Raza Mir"
             ]
           ],
           [
@@ -2897,6 +5962,27 @@
               "Fawad Khan",
               "Ahad Raza Mir",
               "Hamza Sohail"
+            ],
+            [
+              "Who played Sharjeena in Kabhi Main Kabhi Tum?",
+              "Hania Aamir",
+              "Yumna Zaidi",
+              "Iqra Aziz",
+              "Ayeza Khan"
+            ],
+            [
+              "Which actor portrayed Saad in Ehd-e-Wafa?",
+              "Ahad Raza Mir",
+              "Atif Aslam",
+              "Osman Khalid Butt",
+              "Ahmed Ali Akbar"
+            ],
+            [
+              "Who portrayed Maqsood in Raqeeb Se on HUM TV?",
+              "Naumaan Ijaz",
+              "Farhan Saeed",
+              "Bilal Abbas Khan",
+              "Ahad Raza Mir"
             ]
           ],
           [
@@ -2941,6 +6027,27 @@
               "Fawad Khan",
               "Bilal Abbas Khan",
               "Hamza Sohail"
+            ],
+            [
+              "Who played Jiya in Suno Chanda?",
+              "Iqra Aziz",
+              "Yumna Zaidi",
+              "Hania Aamir",
+              "Ayeza Khan"
+            ],
+            [
+              "Which actor portrayed Shahzain in Ehd-e-Wafa?",
+              "Osman Khalid Butt",
+              "Atif Aslam",
+              "Ahad Raza Mir",
+              "Ahmed Ali Akbar"
+            ],
+            [
+              "Who portrayed Mahir in Dobara on HUM TV?",
+              "Bilal Abbas Khan",
+              "Farhan Saeed",
+              "Naumaan Ijaz",
+              "Ahad Raza Mir"
             ]
           ],
           [
@@ -2985,14 +6092,35 @@
               "Fawad Khan",
               "Bilal Abbas Khan",
               "Ahad Raza Mir"
+            ],
+            [
+              "Who played Mehwish in Meray Paas Tum Ho?",
+              "Ayeza Khan",
+              "Yumna Zaidi",
+              "Hania Aamir",
+              "Iqra Aziz"
+            ],
+            [
+              "Which actor portrayed Shehryar in Ehd-e-Wafa?",
+              "Ahmed Ali Akbar",
+              "Atif Aslam",
+              "Ahad Raza Mir",
+              "Osman Khalid Butt"
+            ],
+            [
+              "Who portrayed Talha in Meem Se Mohabbat on HUM TV?",
+              "Ahad Raza Mir",
+              "Farhan Saeed",
+              "Naumaan Ijaz",
+              "Bilal Abbas Khan"
             ]
           ]
         ],
         "levels": [
-          "eeeeee",
-          "mmmmme",
-          "mmmmmm",
-          "hhhhhm"
+          "eeeeeeehe",
+          "mmmmmeehh",
+          "mmmmmmehh",
+          "hhhhhmehh"
         ]
       },
       {
@@ -3040,6 +6168,27 @@
               "Zafar Mairaj",
               "Qaisera Hayat",
               "Farhat Ishtiaq"
+            ],
+            [
+              "Which channel originally aired Humsafar?",
+              "HUM TV",
+              "Geo TV",
+              "ARY Digital",
+              "PTV"
+            ],
+            [
+              "Who wrote the drama Waris?",
+              "Amjad Islam Amjad",
+              "Anwar Maqsood",
+              "Munnu Bhai",
+              "Haseena Moin"
+            ],
+            [
+              "Who is credited as writer of Meem Se Mohabbat?",
+              "Farhat Ishtiaq",
+              "Mustafa Afridi",
+              "Sarwat Nazir",
+              "Rabia Razzak"
             ]
           ],
           [
@@ -3084,6 +6233,27 @@
               "Mustafa Afridi",
               "Qaisera Hayat",
               "Farhat Ishtiaq"
+            ],
+            [
+              "Which channel originally aired Tere Bin?",
+              "Geo TV",
+              "HUM TV",
+              "ARY Digital",
+              "PTV"
+            ],
+            [
+              "Who wrote the drama Aangan Terha?",
+              "Anwar Maqsood",
+              "Amjad Islam Amjad",
+              "Munnu Bhai",
+              "Haseena Moin"
+            ],
+            [
+              "Who is credited as writer of Sang-e-Mah?",
+              "Mustafa Afridi",
+              "Farhat Ishtiaq",
+              "Sarwat Nazir",
+              "Rabia Razzak"
             ]
           ],
           [
@@ -3128,6 +6298,27 @@
               "Mustafa Afridi",
               "Zafar Mairaj",
               "Farhat Ishtiaq"
+            ],
+            [
+              "Which channel originally aired Kabhi Main Kabhi Tum?",
+              "ARY Digital",
+              "HUM TV",
+              "Geo TV",
+              "PTV"
+            ],
+            [
+              "Who wrote the drama Sona Chandi?",
+              "Munnu Bhai",
+              "Amjad Islam Amjad",
+              "Anwar Maqsood",
+              "Haseena Moin"
+            ],
+            [
+              "Who is credited as writer of Dobara?",
+              "Sarwat Nazir",
+              "Farhat Ishtiaq",
+              "Mustafa Afridi",
+              "Rabia Razzak"
             ]
           ],
           [
@@ -3172,14 +6363,35 @@
               "Mustafa Afridi",
               "Zafar Mairaj",
               "Qaisera Hayat"
+            ],
+            [
+              "Which channel originally aired Dhoop Kinare?",
+              "PTV",
+              "HUM TV",
+              "Geo TV",
+              "ARY Digital"
+            ],
+            [
+              "Who wrote the drama Dhoop Kinare?",
+              "Haseena Moin",
+              "Amjad Islam Amjad",
+              "Anwar Maqsood",
+              "Munnu Bhai"
+            ],
+            [
+              "Who is credited as writer of Qarz-e-Jaan?",
+              "Rabia Razzak",
+              "Farhat Ishtiaq",
+              "Mustafa Afridi",
+              "Sarwat Nazir"
             ]
           ]
         ],
         "levels": [
-          "eeeeee",
-          "mmmmmm",
-          "mmmmmh",
-          "hhhhhh"
+          "eeeeeeehe",
+          "mmmmmmehe",
+          "mmmmmhehm",
+          "hhhhhhehh"
         ]
       }
     ],
@@ -3222,8 +6434,8 @@
     ]
   },
   {
-    "key": "play",
-    "label": "Little Stars",
+    "key": "everyday",
+    "label": "Everyday Life",
     "categories": [
       {
         "name": "On the Move",
@@ -3249,6 +6461,27 @@
               "Ferry",
               "Hovercraft",
               "Funicular"
+            ],
+            [
+              "Which vehicle carries patients to hospital?",
+              "Ambulance",
+              "Tractor",
+              "Bus",
+              "Fire engine"
+            ],
+            [
+              "Which vehicle travels using a double bladed paddle?",
+              "Kayak",
+              "Sailboat",
+              "Snowmobile",
+              "Cable car"
+            ],
+            [
+              "Where would you find ailerons?",
+              "Airplane",
+              "Submarine",
+              "Bicycle",
+              "Electric train"
             ]
           ],
           [
@@ -3272,6 +6505,27 @@
               "Tram",
               "Hovercraft",
               "Funicular"
+            ],
+            [
+              "Which vehicle tows a plow?",
+              "Tractor",
+              "Ambulance",
+              "Bus",
+              "Fire engine"
+            ],
+            [
+              "Which vehicle travels using wind in a sail?",
+              "Sailboat",
+              "Kayak",
+              "Snowmobile",
+              "Cable car"
+            ],
+            [
+              "Where would you find a ballast tank for diving?",
+              "Submarine",
+              "Airplane",
+              "Bicycle",
+              "Electric train"
             ]
           ],
           [
@@ -3295,18 +6549,39 @@
               "Tram",
               "Ferry",
               "Funicular"
+            ],
+            [
+              "Which vehicle takes a class on a trip?",
+              "Bus",
+              "Ambulance",
+              "Tractor",
+              "Fire engine"
+            ],
+            [
+              "Which vehicle travels using a track over snow?",
+              "Snowmobile",
+              "Kayak",
+              "Sailboat",
+              "Cable car"
+            ],
+            [
+              "Where would you find a derailleur?",
+              "Bicycle",
+              "Airplane",
+              "Submarine",
+              "Electric train"
             ]
           ],
           [
             [
-              "Which pedal ride has one front wheel and two back wheels?",
+              "What type of landing gear has a nose wheel and two main supports behind it?",
               "Tricycle",
-              "Hot-air balloon",
-              "Boat",
-              "Airplane"
+              "Tandem",
+              "Tailwheel",
+              "Bicycle"
             ],
             [
-              "Which ride lifts a basket by heating the air above it?",
+              "What type of craft did the Montgolfier brothers demonstrate in 1783?",
               "Hot-air balloon",
               "Train",
               "Bicycle",
@@ -3318,18 +6593,39 @@
               "Tram",
               "Ferry",
               "Hovercraft"
+            ],
+            [
+              "Which vehicle carries a long ladder to fires?",
+              "Fire engine",
+              "Ambulance",
+              "Tractor",
+              "Bus"
+            ],
+            [
+              "Which vehicle travels using a hanging cabin on a moving wire?",
+              "Cable car",
+              "Kayak",
+              "Sailboat",
+              "Snowmobile"
+            ],
+            [
+              "Where would you find an overhead power pantograph?",
+              "Electric train",
+              "Airplane",
+              "Submarine",
+              "Bicycle"
             ]
           ]
         ],
         "levels": [
-          "eem",
-          "eem",
-          "mmh",
-          "hhh"
+          "eememh",
+          "eememh",
+          "mmhemh",
+          "hhhemh"
         ]
       },
       {
-        "name": "Who Helps?",
+        "name": "Professions",
         "tiers": [
           [
             [
@@ -3352,6 +6648,27 @@
               "Electrician",
               "Cartographer",
               "Archaeologist"
+            ],
+            [
+              "Who would you ask to cut your hair?",
+              "Barber",
+              "Chef",
+              "Postal worker",
+              "Pilot"
+            ],
+            [
+              "Who works with wood and furniture?",
+              "Carpenter",
+              "Florist",
+              "Mechanic",
+              "Journalist"
+            ],
+            [
+              "Which specialist studies earthquakes?",
+              "Seismologist",
+              "Entomologist",
+              "Paleontologist",
+              "Ornithologist"
             ]
           ],
           [
@@ -3375,6 +6692,27 @@
               "Plumber",
               "Cartographer",
               "Archaeologist"
+            ],
+            [
+              "Who would you ask to cook a restaurant meal?",
+              "Chef",
+              "Barber",
+              "Postal worker",
+              "Pilot"
+            ],
+            [
+              "Who works with flowers for bouquets?",
+              "Florist",
+              "Carpenter",
+              "Mechanic",
+              "Journalist"
+            ],
+            [
+              "Which specialist studies insects?",
+              "Entomologist",
+              "Seismologist",
+              "Paleontologist",
+              "Ornithologist"
             ]
           ],
           [
@@ -3398,6 +6736,27 @@
               "Plumber",
               "Electrician",
               "Archaeologist"
+            ],
+            [
+              "Who would you ask to deliver letters?",
+              "Postal worker",
+              "Barber",
+              "Chef",
+              "Pilot"
+            ],
+            [
+              "Who works with broken car engines?",
+              "Mechanic",
+              "Carpenter",
+              "Florist",
+              "Journalist"
+            ],
+            [
+              "Which specialist studies fossils?",
+              "Paleontologist",
+              "Seismologist",
+              "Entomologist",
+              "Ornithologist"
             ]
           ],
           [
@@ -3421,14 +6780,35 @@
               "Plumber",
               "Electrician",
               "Cartographer"
+            ],
+            [
+              "Who would you ask to fly a plane?",
+              "Pilot",
+              "Barber",
+              "Chef",
+              "Postal worker"
+            ],
+            [
+              "Who works with news reports?",
+              "Journalist",
+              "Carpenter",
+              "Florist",
+              "Mechanic"
+            ],
+            [
+              "Which specialist studies birds?",
+              "Ornithologist",
+              "Seismologist",
+              "Entomologist",
+              "Paleontologist"
             ]
           ]
         ],
         "levels": [
-          "eee",
-          "mme",
-          "mmh",
-          "hhh"
+          "eeeemh",
+          "mmeemh",
+          "mmhemh",
+          "hhhemh"
         ]
       },
       {
@@ -3455,6 +6835,27 @@
               "Broccoli",
               "Asparagus",
               "Artichoke"
+            ],
+            [
+              "Which fruit grows in curved yellow bunches?",
+              "Banana",
+              "Pineapple",
+              "Watermelon",
+              "Grape"
+            ],
+            [
+              "Which plant part anchors it in soil?",
+              "Root",
+              "Stem",
+              "Leaf",
+              "Flower"
+            ],
+            [
+              "Which spice comes from dried tree bark?",
+              "Cinnamon",
+              "Cloves",
+              "Saffron",
+              "Turmeric"
             ]
           ],
           [
@@ -3478,6 +6879,27 @@
               "Radish",
               "Asparagus",
               "Artichoke"
+            ],
+            [
+              "Which fruit has a leafy crown?",
+              "Pineapple",
+              "Banana",
+              "Watermelon",
+              "Grape"
+            ],
+            [
+              "Which plant part holds up leaves?",
+              "Stem",
+              "Root",
+              "Leaf",
+              "Flower"
+            ],
+            [
+              "Which spice comes from dried flower buds?",
+              "Cloves",
+              "Cinnamon",
+              "Saffron",
+              "Turmeric"
             ]
           ],
           [
@@ -3501,6 +6923,27 @@
               "Radish",
               "Broccoli",
               "Artichoke"
+            ],
+            [
+              "Which fruit has red flesh under a striped green rind?",
+              "Watermelon",
+              "Banana",
+              "Pineapple",
+              "Grape"
+            ],
+            [
+              "Which plant part usually catches most sunlight?",
+              "Leaf",
+              "Root",
+              "Stem",
+              "Flower"
+            ],
+            [
+              "Which spice comes from dried flower stigmas?",
+              "Saffron",
+              "Cinnamon",
+              "Cloves",
+              "Turmeric"
             ]
           ],
           [
@@ -3524,18 +6967,39 @@
               "Radish",
               "Broccoli",
               "Asparagus"
+            ],
+            [
+              "Which fruit dries into a raisin?",
+              "Grape",
+              "Banana",
+              "Pineapple",
+              "Watermelon"
+            ],
+            [
+              "Which plant part produces pollen?",
+              "Flower",
+              "Root",
+              "Stem",
+              "Leaf"
+            ],
+            [
+              "Which spice comes from dried underground rhizomes?",
+              "Turmeric",
+              "Cinnamon",
+              "Cloves",
+              "Saffron"
             ]
           ]
         ],
         "levels": [
-          "eem",
-          "eem",
-          "mmh",
-          "hhh"
+          "eememh",
+          "eememh",
+          "mmhemh",
+          "hhhemh"
         ]
       },
       {
-        "name": "Number Ninjas",
+        "name": "Mental Math",
         "tiers": [
           [
             [
@@ -3558,6 +7022,27 @@
               "18",
               "24",
               "21"
+            ],
+            [
+              "What is 5 + 3?",
+              "8",
+              "13",
+              "17",
+              "19"
+            ],
+            [
+              "What is (84 − 3) ÷ 3?",
+              "27",
+              "32",
+              "45",
+              "56"
+            ],
+            [
+              "What is (172 + 13) ÷ 5?",
+              "37",
+              "41",
+              "53",
+              "59"
             ]
           ],
           [
@@ -3581,6 +7066,27 @@
               "16",
               "24",
               "21"
+            ],
+            [
+              "What is 5 + 8?",
+              "13",
+              "8",
+              "17",
+              "19"
+            ],
+            [
+              "What is (104 − 8) ÷ 3?",
+              "32",
+              "27",
+              "45",
+              "56"
+            ],
+            [
+              "What is (192 + 13) ÷ 5?",
+              "41",
+              "37",
+              "53",
+              "59"
             ]
           ],
           [
@@ -3604,22 +7110,43 @@
               "16",
               "18",
               "21"
+            ],
+            [
+              "What is 8 + 9?",
+              "17",
+              "8",
+              "13",
+              "19"
+            ],
+            [
+              "What is (144 − 9) ÷ 3?",
+              "45",
+              "27",
+              "32",
+              "56"
+            ],
+            [
+              "What is (252 + 13) ÷ 5?",
+              "53",
+              "37",
+              "41",
+              "59"
             ]
           ],
           [
             [
-              "What comes next in 3, 6, 9, 12, …?",
-              "15",
-              "9",
-              "5",
-              "7"
+              "An item rises in price by 20% and then drops by 20%. What percent of its original price remains?",
+              "96%",
+              "100%",
+              "98%",
+              "94%"
             ],
             [
-              "You share 18 stickers equally between two friends. How many each?",
-              "9",
-              "2",
-              "6",
-              "12"
+              "What is the smallest positive number divisible by 6, 8 and 9?",
+              "72",
+              "48",
+              "54",
+              "36"
             ],
             [
               "Add all the dots on a standard six-sided die. What is the total?",
@@ -3627,14 +7154,35 @@
               "16",
               "18",
               "24"
+            ],
+            [
+              "What is 8 + 11?",
+              "19",
+              "8",
+              "13",
+              "17"
+            ],
+            [
+              "What is (179 − 11) ÷ 3?",
+              "56",
+              "27",
+              "32",
+              "45"
+            ],
+            [
+              "What is (282 + 13) ÷ 5?",
+              "59",
+              "37",
+              "41",
+              "53"
             ]
           ]
         ],
         "levels": [
-          "eem",
-          "eem",
-          "mmh",
-          "hhh"
+          "eememh",
+          "eememh",
+          "mmhemh",
+          "hhhemh"
         ]
       }
     ],
@@ -3683,6 +7231,27 @@
               "Hanoi",
               "Thimphu",
               "Tbilisi"
+            ],
+            [
+              "What is the capital of China?",
+              "Beijing",
+              "Paris",
+              "London",
+              "Cairo"
+            ],
+            [
+              "Name the capital of Norway.",
+              "Oslo",
+              "Dublin",
+              "Vienna",
+              "Buenos Aires"
+            ],
+            [
+              "Which city serves as the capital of Laos?",
+              "Vientiane",
+              "Paramaribo",
+              "Windhoek",
+              "Bishkek"
             ]
           ],
           [
@@ -3706,6 +7275,27 @@
               "Lisbon",
               "Thimphu",
               "Tbilisi"
+            ],
+            [
+              "What is the capital of France?",
+              "Paris",
+              "Beijing",
+              "London",
+              "Cairo"
+            ],
+            [
+              "Name the capital of Ireland.",
+              "Dublin",
+              "Oslo",
+              "Vienna",
+              "Buenos Aires"
+            ],
+            [
+              "Which city serves as the capital of Suriname?",
+              "Paramaribo",
+              "Vientiane",
+              "Windhoek",
+              "Bishkek"
             ]
           ],
           [
@@ -3729,6 +7319,27 @@
               "Lisbon",
               "Hanoi",
               "Tbilisi"
+            ],
+            [
+              "What is the capital of England?",
+              "London",
+              "Beijing",
+              "Paris",
+              "Cairo"
+            ],
+            [
+              "Name the capital of Austria.",
+              "Vienna",
+              "Oslo",
+              "Dublin",
+              "Buenos Aires"
+            ],
+            [
+              "Which city serves as the capital of Namibia?",
+              "Windhoek",
+              "Vientiane",
+              "Paramaribo",
+              "Bishkek"
             ]
           ],
           [
@@ -3752,14 +7363,35 @@
               "Lisbon",
               "Hanoi",
               "Thimphu"
+            ],
+            [
+              "What is the capital of Egypt?",
+              "Cairo",
+              "Beijing",
+              "Paris",
+              "London"
+            ],
+            [
+              "Name the capital of Argentina.",
+              "Buenos Aires",
+              "Oslo",
+              "Dublin",
+              "Vienna"
+            ],
+            [
+              "Which city serves as the capital of Kyrgyzstan?",
+              "Bishkek",
+              "Vientiane",
+              "Paramaribo",
+              "Windhoek"
             ]
           ]
         ],
         "levels": [
-          "eem",
-          "eem",
-          "mmh",
-          "hhh"
+          "eememh",
+          "eememh",
+          "mmhemh",
+          "hhhemh"
         ]
       },
       {
@@ -3786,6 +7418,27 @@
               "Jamaica",
               "Barbados",
               "Kyrgyzstan"
+            ],
+            [
+              "Which flag has fifty white stars?",
+              "United States",
+              "China",
+              "India",
+              "Türkiye"
+            ],
+            [
+              "Which national flag features a red dragon on green and white?",
+              "Wales",
+              "Sri Lanka",
+              "Mexico",
+              "Albania"
+            ],
+            [
+              "Identify the flag with an AK-47.",
+              "Mozambique",
+              "Cambodia",
+              "Angola",
+              "Cyprus"
             ]
           ],
           [
@@ -3809,6 +7462,27 @@
               "Switzerland",
               "Barbados",
               "Kyrgyzstan"
+            ],
+            [
+              "Which flag has five yellow stars on red?",
+              "China",
+              "United States",
+              "India",
+              "Türkiye"
+            ],
+            [
+              "Which national flag features a lion holding a sword?",
+              "Sri Lanka",
+              "Wales",
+              "Mexico",
+              "Albania"
+            ],
+            [
+              "Identify the flag with Angkor Wat.",
+              "Cambodia",
+              "Mozambique",
+              "Angola",
+              "Cyprus"
             ]
           ],
           [
@@ -3832,6 +7506,27 @@
               "Switzerland",
               "Jamaica",
               "Kyrgyzstan"
+            ],
+            [
+              "Which flag has a blue 24 spoke wheel?",
+              "India",
+              "United States",
+              "China",
+              "Türkiye"
+            ],
+            [
+              "Which national flag features an eagle on a cactus?",
+              "Mexico",
+              "Wales",
+              "Sri Lanka",
+              "Albania"
+            ],
+            [
+              "Identify the flag with a yellow cogwheel and machete.",
+              "Angola",
+              "Mozambique",
+              "Cambodia",
+              "Cyprus"
             ]
           ],
           [
@@ -3855,14 +7550,35 @@
               "Switzerland",
               "Jamaica",
               "Barbados"
+            ],
+            [
+              "Which flag has a white crescent and star on red?",
+              "Türkiye",
+              "United States",
+              "China",
+              "India"
+            ],
+            [
+              "Which national flag features a black double headed eagle on red?",
+              "Albania",
+              "Wales",
+              "Sri Lanka",
+              "Mexico"
+            ],
+            [
+              "Identify the flag with a map with two olive branches.",
+              "Cyprus",
+              "Mozambique",
+              "Cambodia",
+              "Angola"
             ]
           ]
         ],
         "levels": [
-          "eee",
-          "mme",
-          "hhm",
-          "hhm"
+          "eeeemh",
+          "mmeemh",
+          "hhmemh",
+          "hhmemh"
         ]
       },
       {
@@ -3889,6 +7605,27 @@
               "Australia",
               "Spain",
               "Indonesia"
+            ],
+            [
+              "In which city is the Hollywood Sign?",
+              "Los Angeles",
+              "London",
+              "New York",
+              "Dubai"
+            ],
+            [
+              "Which city is home to the Sagrada Família?",
+              "Barcelona",
+              "Berlin",
+              "Istanbul",
+              "Kuala Lumpur"
+            ],
+            [
+              "Where can you visit Bagan?",
+              "Myanmar",
+              "Sri Lanka",
+              "Libya",
+              "Bulgaria"
             ]
           ],
           [
@@ -3912,6 +7649,27 @@
               "France",
               "Spain",
               "Indonesia"
+            ],
+            [
+              "In which city is Big Ben?",
+              "London",
+              "Los Angeles",
+              "New York",
+              "Dubai"
+            ],
+            [
+              "Which city is home to the Brandenburg Gate?",
+              "Berlin",
+              "Barcelona",
+              "Istanbul",
+              "Kuala Lumpur"
+            ],
+            [
+              "Where can you visit Sigiriya?",
+              "Sri Lanka",
+              "Myanmar",
+              "Libya",
+              "Bulgaria"
             ]
           ],
           [
@@ -3935,6 +7693,27 @@
               "France",
               "Australia",
               "Indonesia"
+            ],
+            [
+              "In which city is the Statue of Liberty?",
+              "New York",
+              "Los Angeles",
+              "London",
+              "Dubai"
+            ],
+            [
+              "Which city is home to the Blue Mosque of Sultan Ahmed?",
+              "Istanbul",
+              "Barcelona",
+              "Berlin",
+              "Kuala Lumpur"
+            ],
+            [
+              "Where can you visit Leptis Magna?",
+              "Libya",
+              "Myanmar",
+              "Sri Lanka",
+              "Bulgaria"
             ]
           ],
           [
@@ -3958,14 +7737,35 @@
               "France",
               "Australia",
               "Spain"
+            ],
+            [
+              "In which city is the Burj Khalifa?",
+              "Dubai",
+              "Los Angeles",
+              "London",
+              "New York"
+            ],
+            [
+              "Which city is home to the Petronas Twin Towers?",
+              "Kuala Lumpur",
+              "Barcelona",
+              "Berlin",
+              "Istanbul"
+            ],
+            [
+              "Where can you visit the rock hewn churches of Ivanovo?",
+              "Bulgaria",
+              "Myanmar",
+              "Sri Lanka",
+              "Libya"
             ]
           ]
         ],
         "levels": [
-          "eee",
-          "mme",
-          "hhm",
-          "hhm"
+          "eeeemh",
+          "mmeemh",
+          "hhmemh",
+          "hhmemh"
         ]
       },
       {
@@ -3992,6 +7792,27 @@
               "Ganges",
               "Vltava",
               "Volga"
+            ],
+            [
+              "Which river runs through Khartoum at the meeting of its two branches?",
+              "Nile",
+              "Hudson",
+              "Tigris",
+              "Isar"
+            ],
+            [
+              "What river flows through Lisbon?",
+              "Tagus",
+              "Liffey",
+              "Arno",
+              "Vistula"
+            ],
+            [
+              "Which body of water receives the Danube River?",
+              "Black Sea",
+              "Mediterranean",
+              "North Sea",
+              "Baltic Sea"
             ]
           ],
           [
@@ -4015,6 +7836,27 @@
               "Tiber",
               "Vltava",
               "Volga"
+            ],
+            [
+              "Which river runs through New York City along Manhattan’s west side?",
+              "Hudson",
+              "Nile",
+              "Tigris",
+              "Isar"
+            ],
+            [
+              "What river flows through Dublin?",
+              "Liffey",
+              "Tagus",
+              "Arno",
+              "Vistula"
+            ],
+            [
+              "Which body of water receives the Rhone River?",
+              "Mediterranean",
+              "Black Sea",
+              "North Sea",
+              "Baltic Sea"
             ]
           ],
           [
@@ -4038,6 +7880,27 @@
               "Tiber",
               "Ganges",
               "Volga"
+            ],
+            [
+              "Which river runs through Baghdad?",
+              "Tigris",
+              "Nile",
+              "Hudson",
+              "Isar"
+            ],
+            [
+              "What river flows through Florence?",
+              "Arno",
+              "Tagus",
+              "Liffey",
+              "Vistula"
+            ],
+            [
+              "Which body of water receives the Elbe River?",
+              "North Sea",
+              "Black Sea",
+              "Mediterranean",
+              "Baltic Sea"
             ]
           ],
           [
@@ -4061,14 +7924,35 @@
               "Tiber",
               "Ganges",
               "Vltava"
+            ],
+            [
+              "Which river runs through Munich?",
+              "Isar",
+              "Nile",
+              "Hudson",
+              "Tigris"
+            ],
+            [
+              "What river flows through Warsaw?",
+              "Vistula",
+              "Tagus",
+              "Liffey",
+              "Arno"
+            ],
+            [
+              "Which body of water receives the Daugava River?",
+              "Baltic Sea",
+              "Black Sea",
+              "Mediterranean",
+              "North Sea"
             ]
           ]
         ],
         "levels": [
-          "eem",
-          "eem",
-          "mmh",
-          "hhh"
+          "eememh",
+          "eememh",
+          "mmhemh",
+          "hhhemh"
         ]
       }
     ],
@@ -4117,6 +8001,27 @@
               "Barometer",
               "Anemometer",
               "Hygrometer"
+            ],
+            [
+              "Which weather condition calls for an umbrella to stay dry?",
+              "Rain",
+              "Snow",
+              "Strong wind",
+              "Heatwave"
+            ],
+            [
+              "What is the name for a rotating column of air touching the ground?",
+              "Tornado",
+              "Drought",
+              "Thunder",
+              "Blizzard"
+            ],
+            [
+              "Which atmospheric layer contains most daily weather?",
+              "Troposphere",
+              "Stratosphere",
+              "Mesosphere",
+              "Thermosphere"
             ]
           ],
           [
@@ -4140,6 +8045,27 @@
               "Rain gauge",
               "Anemometer",
               "Hygrometer"
+            ],
+            [
+              "Which weather condition calls for a snowplow?",
+              "Snow",
+              "Rain",
+              "Strong wind",
+              "Heatwave"
+            ],
+            [
+              "What is the name for a long shortage of rain?",
+              "Drought",
+              "Tornado",
+              "Thunder",
+              "Blizzard"
+            ],
+            [
+              "Which atmospheric layer contains most of the ozone layer?",
+              "Stratosphere",
+              "Troposphere",
+              "Mesosphere",
+              "Thermosphere"
             ]
           ],
           [
@@ -4163,6 +8089,27 @@
               "Rain gauge",
               "Barometer",
               "Hygrometer"
+            ],
+            [
+              "Which weather condition calls for securing loose roof sheets?",
+              "Strong wind",
+              "Rain",
+              "Snow",
+              "Heatwave"
+            ],
+            [
+              "What is the name for the sound from lightning?",
+              "Thunder",
+              "Tornado",
+              "Drought",
+              "Blizzard"
+            ],
+            [
+              "Which atmospheric layer contains most meteors burning up?",
+              "Mesosphere",
+              "Troposphere",
+              "Stratosphere",
+              "Thermosphere"
             ]
           ],
           [
@@ -4186,14 +8133,35 @@
               "Rain gauge",
               "Barometer",
               "Anemometer"
+            ],
+            [
+              "Which weather condition calls for a cooling center?",
+              "Heatwave",
+              "Rain",
+              "Snow",
+              "Strong wind"
+            ],
+            [
+              "What is the name for a snowstorm with high winds and low visibility?",
+              "Blizzard",
+              "Tornado",
+              "Drought",
+              "Thunder"
+            ],
+            [
+              "Which atmospheric layer contains the space station at roughly 400 km?",
+              "Thermosphere",
+              "Troposphere",
+              "Stratosphere",
+              "Mesosphere"
             ]
           ]
         ],
         "levels": [
-          "eee",
-          "mme",
-          "hhm",
-          "hhm"
+          "eeeemh",
+          "mmeemh",
+          "hhmemh",
+          "hhmemh"
         ]
       },
       {
@@ -4220,6 +8188,27 @@
               "Copper",
               "Antimony",
               "Silver"
+            ],
+            [
+              "What is the chemical symbol for sulfur?",
+              "S",
+              "C",
+              "H",
+              "N"
+            ],
+            [
+              "Which element has symbol Ca?",
+              "Calcium",
+              "Magnesium",
+              "Zinc",
+              "Chlorine"
+            ],
+            [
+              "Which element has atomic number 92?",
+              "Uranium",
+              "Iron",
+              "Silicon",
+              "Lead"
             ]
           ],
           [
@@ -4243,6 +8232,27 @@
               "Gold",
               "Antimony",
               "Silver"
+            ],
+            [
+              "What is the chemical symbol for carbon?",
+              "C",
+              "S",
+              "H",
+              "N"
+            ],
+            [
+              "Which element has symbol Mg?",
+              "Magnesium",
+              "Calcium",
+              "Zinc",
+              "Chlorine"
+            ],
+            [
+              "Which element has atomic number 26?",
+              "Iron",
+              "Uranium",
+              "Silicon",
+              "Lead"
             ]
           ],
           [
@@ -4266,6 +8276,27 @@
               "Gold",
               "Copper",
               "Silver"
+            ],
+            [
+              "What is the chemical symbol for hydrogen?",
+              "H",
+              "S",
+              "C",
+              "N"
+            ],
+            [
+              "Which element has symbol Zn?",
+              "Zinc",
+              "Calcium",
+              "Magnesium",
+              "Chlorine"
+            ],
+            [
+              "Which element has atomic number 14?",
+              "Silicon",
+              "Uranium",
+              "Iron",
+              "Lead"
             ]
           ],
           [
@@ -4289,14 +8320,35 @@
               "Gold",
               "Copper",
               "Antimony"
+            ],
+            [
+              "What is the chemical symbol for nitrogen?",
+              "N",
+              "S",
+              "C",
+              "H"
+            ],
+            [
+              "Which element has symbol Cl?",
+              "Chlorine",
+              "Calcium",
+              "Magnesium",
+              "Zinc"
+            ],
+            [
+              "Which element has atomic number 82?",
+              "Lead",
+              "Uranium",
+              "Iron",
+              "Silicon"
             ]
           ]
         ],
         "levels": [
-          "eem",
-          "eem",
-          "mmh",
-          "hhh"
+          "eememh",
+          "eememh",
+          "mmhemh",
+          "hhhemh"
         ]
       },
       {
@@ -4323,6 +8375,27 @@
               "Patella",
               "Scapula",
               "Stapes"
+            ],
+            [
+              "What body part bends between upper and lower arm?",
+              "Elbow",
+              "Wrist",
+              "Ankle",
+              "Neck"
+            ],
+            [
+              "Which blood component carries most oxygen?",
+              "Red cells",
+              "White cells",
+              "Platelets",
+              "Plasma"
+            ],
+            [
+              "Which structure controls pupil size?",
+              "Iris",
+              "Retina",
+              "Cornea",
+              "Optic nerve"
             ]
           ],
           [
@@ -4346,6 +8419,27 @@
               "Femur",
               "Scapula",
               "Stapes"
+            ],
+            [
+              "What body part connects hand to arm?",
+              "Wrist",
+              "Elbow",
+              "Ankle",
+              "Neck"
+            ],
+            [
+              "Which blood component fights infections?",
+              "White cells",
+              "Red cells",
+              "Platelets",
+              "Plasma"
+            ],
+            [
+              "Which structure contains rods and cones?",
+              "Retina",
+              "Iris",
+              "Cornea",
+              "Optic nerve"
             ]
           ],
           [
@@ -4369,6 +8463,27 @@
               "Femur",
               "Patella",
               "Stapes"
+            ],
+            [
+              "What body part connects foot to leg?",
+              "Ankle",
+              "Elbow",
+              "Wrist",
+              "Neck"
+            ],
+            [
+              "Which blood component helps form a plug after a cut?",
+              "Platelets",
+              "Red cells",
+              "White cells",
+              "Plasma"
+            ],
+            [
+              "Which structure is the clear front cover of the eye?",
+              "Cornea",
+              "Iris",
+              "Retina",
+              "Optic nerve"
             ]
           ],
           [
@@ -4392,14 +8507,35 @@
               "Femur",
               "Patella",
               "Scapula"
+            ],
+            [
+              "What body part connects head to torso?",
+              "Neck",
+              "Elbow",
+              "Wrist",
+              "Ankle"
+            ],
+            [
+              "Which blood component is the liquid portion?",
+              "Plasma",
+              "Red cells",
+              "White cells",
+              "Platelets"
+            ],
+            [
+              "Which structure carries visual signals to the brain?",
+              "Optic nerve",
+              "Iris",
+              "Retina",
+              "Cornea"
             ]
           ]
         ],
         "levels": [
-          "eem",
-          "eem",
-          "mmh",
-          "hhh"
+          "eememh",
+          "eememh",
+          "mmhemh",
+          "hhhemh"
         ]
       },
       {
@@ -4426,6 +8562,27 @@
               "Beaver",
               "Okapi",
               "Narwhal"
+            ],
+            [
+              "Which animal eats mostly bamboo?",
+              "Giant panda",
+              "Anteater",
+              "Blue whale",
+              "Vampire bat"
+            ],
+            [
+              "Where is the ring tailed lemur native?",
+              "Madagascar",
+              "New Zealand",
+              "Indonesia",
+              "Ecuador"
+            ],
+            [
+              "Which animal belongs to genus Pan?",
+              "Chimpanzee",
+              "Wolf",
+              "Leopard",
+              "Brown bear"
             ]
           ],
           [
@@ -4449,6 +8606,27 @@
               "Koala",
               "Okapi",
               "Narwhal"
+            ],
+            [
+              "Which animal eats mostly ants and termites?",
+              "Anteater",
+              "Giant panda",
+              "Blue whale",
+              "Vampire bat"
+            ],
+            [
+              "Where is the wild kiwi bird native?",
+              "New Zealand",
+              "Madagascar",
+              "Indonesia",
+              "Ecuador"
+            ],
+            [
+              "Which animal belongs to genus Canis?",
+              "Wolf",
+              "Chimpanzee",
+              "Leopard",
+              "Brown bear"
             ]
           ],
           [
@@ -4472,6 +8650,27 @@
               "Koala",
               "Beaver",
               "Narwhal"
+            ],
+            [
+              "Which animal eats mostly Antarctic krill?",
+              "Blue whale",
+              "Giant panda",
+              "Anteater",
+              "Vampire bat"
+            ],
+            [
+              "Where is the Komodo dragon native?",
+              "Indonesia",
+              "Madagascar",
+              "New Zealand",
+              "Ecuador"
+            ],
+            [
+              "Which animal belongs to genus Panthera?",
+              "Leopard",
+              "Chimpanzee",
+              "Wolf",
+              "Brown bear"
             ]
           ],
           [
@@ -4495,14 +8694,35 @@
               "Koala",
               "Beaver",
               "Okapi"
+            ],
+            [
+              "Which animal eats mostly blood from mammals?",
+              "Vampire bat",
+              "Giant panda",
+              "Anteater",
+              "Blue whale"
+            ],
+            [
+              "Where is the Galápagos giant tortoise native?",
+              "Ecuador",
+              "Madagascar",
+              "New Zealand",
+              "Indonesia"
+            ],
+            [
+              "Which animal belongs to genus Ursus?",
+              "Brown bear",
+              "Chimpanzee",
+              "Wolf",
+              "Leopard"
             ]
           ]
         ],
         "levels": [
-          "eee",
-          "mme",
-          "hhm",
-          "hhm"
+          "eeeemh",
+          "mmeemh",
+          "hhmemh",
+          "hhmemh"
         ]
       }
     ],
@@ -4551,6 +8771,27 @@
               "No-ball",
               "Bye",
               "Leg bye"
+            ],
+            [
+              "Where is the cricket ground Lord’s?",
+              "London",
+              "Kolkata",
+              "Lahore",
+              "Brisbane"
+            ],
+            [
+              "Which team won the 1983 men’s ODI World Cup?",
+              "India",
+              "Sri Lanka",
+              "England",
+              "Australia"
+            ],
+            [
+              "Who held the men’s Test record for most career runs at the end of 2024?",
+              "Sachin Tendulkar",
+              "Muttiah Muralitharan",
+              "Brian Lara",
+              "Mark Boucher"
             ]
           ],
           [
@@ -4574,6 +8815,27 @@
               "Wide",
               "Bye",
               "Leg bye"
+            ],
+            [
+              "Where is the cricket ground Eden Gardens?",
+              "Kolkata",
+              "London",
+              "Lahore",
+              "Brisbane"
+            ],
+            [
+              "Which team won the 1996 men’s ODI World Cup?",
+              "Sri Lanka",
+              "India",
+              "England",
+              "Australia"
+            ],
+            [
+              "Who held the men’s Test record for most career wickets at the end of 2024?",
+              "Muttiah Muralitharan",
+              "Sachin Tendulkar",
+              "Brian Lara",
+              "Mark Boucher"
             ]
           ],
           [
@@ -4597,6 +8859,27 @@
               "Wide",
               "No-ball",
               "Leg bye"
+            ],
+            [
+              "Where is the cricket ground Gaddafi Stadium?",
+              "Lahore",
+              "London",
+              "Kolkata",
+              "Brisbane"
+            ],
+            [
+              "Which team won the 2019 men’s ODI World Cup?",
+              "England",
+              "India",
+              "Sri Lanka",
+              "Australia"
+            ],
+            [
+              "Who held the men’s Test record for highest individual score at the end of 2024?",
+              "Brian Lara",
+              "Sachin Tendulkar",
+              "Muttiah Muralitharan",
+              "Mark Boucher"
             ]
           ],
           [
@@ -4620,14 +8903,35 @@
               "Wide",
               "No-ball",
               "Bye"
+            ],
+            [
+              "Where is the cricket ground the Gabba?",
+              "Brisbane",
+              "London",
+              "Kolkata",
+              "Lahore"
+            ],
+            [
+              "Which team won the 2023 men’s ODI World Cup?",
+              "Australia",
+              "India",
+              "Sri Lanka",
+              "England"
+            ],
+            [
+              "Who held the men’s Test record for most wicketkeeping dismissals at the end of 2024?",
+              "Mark Boucher",
+              "Sachin Tendulkar",
+              "Muttiah Muralitharan",
+              "Brian Lara"
             ]
           ]
         ],
         "levels": [
-          "eem",
-          "eem",
-          "mmh",
-          "hhh"
+          "eememh",
+          "eememh",
+          "mmhemh",
+          "hhhemh"
         ]
       },
       {
@@ -4654,6 +8958,27 @@
               "Pin",
               "Skewer",
               "En passant"
+            ],
+            [
+              "How many pawns are on a standard chessboard at the start?",
+              "16",
+              "64",
+              "2",
+              "4"
+            ],
+            [
+              "Which white piece starts on e1?",
+              "King",
+              "Queen",
+              "Knight",
+              "Bishop"
+            ],
+            [
+              "What does O-O mean in chess notation?",
+              "Kingside castling",
+              "Knight",
+              "Check",
+              "Capture"
             ]
           ],
           [
@@ -4677,6 +9002,27 @@
               "Fork",
               "Skewer",
               "En passant"
+            ],
+            [
+              "How many squares are on a standard chessboard at the start?",
+              "64",
+              "16",
+              "2",
+              "4"
+            ],
+            [
+              "Which white piece starts on d1?",
+              "Queen",
+              "King",
+              "Knight",
+              "Bishop"
+            ],
+            [
+              "What does N mean in chess notation?",
+              "Knight",
+              "Kingside castling",
+              "Check",
+              "Capture"
             ]
           ],
           [
@@ -4700,6 +9046,27 @@
               "Fork",
               "Pin",
               "En passant"
+            ],
+            [
+              "How many kings are on a standard chessboard at the start?",
+              "2",
+              "16",
+              "64",
+              "4"
+            ],
+            [
+              "Which white piece starts on b1?",
+              "Knight",
+              "King",
+              "Queen",
+              "Bishop"
+            ],
+            [
+              "What does + mean in chess notation?",
+              "Check",
+              "Kingside castling",
+              "Knight",
+              "Capture"
             ]
           ],
           [
@@ -4723,14 +9090,35 @@
               "Fork",
               "Pin",
               "Skewer"
+            ],
+            [
+              "How many rooks are on a standard chessboard at the start?",
+              "4",
+              "16",
+              "64",
+              "2"
+            ],
+            [
+              "Which white piece starts on f1?",
+              "Bishop",
+              "King",
+              "Queen",
+              "Knight"
+            ],
+            [
+              "What does x mean in chess notation?",
+              "Capture",
+              "Kingside castling",
+              "Knight",
+              "Check"
             ]
           ]
         ],
         "levels": [
-          "eem",
-          "eem",
-          "mmh",
-          "hhh"
+          "eememh",
+          "eememh",
+          "mmhemh",
+          "hhhemh"
         ]
       },
       {
@@ -4757,6 +9145,27 @@
               "Boxing",
               "Biathlon",
               "Modern pentathlon"
+            ],
+            [
+              "Which sport uses a puck and skates?",
+              "Ice hockey",
+              "Archery",
+              "Baseball",
+              "Bowling"
+            ],
+            [
+              "Which sport awards a try?",
+              "Rugby",
+              "Judo",
+              "American football",
+              "Basketball"
+            ],
+            [
+              "Which sport includes a keirin?",
+              "Track cycling",
+              "Rowing",
+              "High jump",
+              "Gymnastics"
             ]
           ],
           [
@@ -4780,6 +9189,27 @@
               "Swimming",
               "Biathlon",
               "Modern pentathlon"
+            ],
+            [
+              "Which sport uses a bow and arrows?",
+              "Archery",
+              "Ice hockey",
+              "Baseball",
+              "Bowling"
+            ],
+            [
+              "Which sport awards an ippon?",
+              "Judo",
+              "Rugby",
+              "American football",
+              "Basketball"
+            ],
+            [
+              "Which sport includes a repechage after an early heat on water?",
+              "Rowing",
+              "Track cycling",
+              "High jump",
+              "Gymnastics"
             ]
           ],
           [
@@ -4803,6 +9233,27 @@
               "Swimming",
               "Boxing",
               "Modern pentathlon"
+            ],
+            [
+              "Which sport uses a bat and four bases?",
+              "Baseball",
+              "Ice hockey",
+              "Archery",
+              "Bowling"
+            ],
+            [
+              "Which sport awards a touchdown?",
+              "American football",
+              "Rugby",
+              "Judo",
+              "Basketball"
+            ],
+            [
+              "Which sport includes a Fosbury flop?",
+              "High jump",
+              "Track cycling",
+              "Rowing",
+              "Gymnastics"
             ]
           ],
           [
@@ -4826,14 +9277,35 @@
               "Swimming",
               "Boxing",
               "Biathlon"
+            ],
+            [
+              "Which sport uses a lane and ten pins?",
+              "Bowling",
+              "Ice hockey",
+              "Archery",
+              "Baseball"
+            ],
+            [
+              "Which sport awards a free throw for a shooting foul?",
+              "Basketball",
+              "Rugby",
+              "Judo",
+              "American football"
+            ],
+            [
+              "Which sport includes a Tsukahara vault?",
+              "Gymnastics",
+              "Track cycling",
+              "Rowing",
+              "High jump"
             ]
           ]
         ],
         "levels": [
-          "eee",
-          "mme",
-          "hhm",
-          "hhm"
+          "eeeemh",
+          "mmeemh",
+          "hhmemh",
+          "hhmemh"
         ]
       },
       {
@@ -4860,6 +9332,27 @@
               "Clarinet",
               "Bassoon",
               "Celesta"
+            ],
+            [
+              "What do you usually use to play a snare drum?",
+              "Drumsticks",
+              "Bow",
+              "Breath",
+              "Pedal"
+            ],
+            [
+              "How many strings does a standard violin have?",
+              "4",
+              "6",
+              "5",
+              "8"
+            ],
+            [
+              "Which marking means gradually louder?",
+              "Crescendo",
+              "Staccato",
+              "Legato",
+              "Ritardando"
             ]
           ],
           [
@@ -4883,6 +9376,27 @@
               "Trumpet",
               "Bassoon",
               "Celesta"
+            ],
+            [
+              "What do you usually use to play a violin in legato?",
+              "Bow",
+              "Drumsticks",
+              "Breath",
+              "Pedal"
+            ],
+            [
+              "How many strings does a standard classical guitar have?",
+              "6",
+              "4",
+              "5",
+              "8"
+            ],
+            [
+              "Which marking means short and detached?",
+              "Staccato",
+              "Crescendo",
+              "Legato",
+              "Ritardando"
             ]
           ],
           [
@@ -4906,6 +9420,27 @@
               "Trumpet",
               "Clarinet",
               "Celesta"
+            ],
+            [
+              "What do you usually use to play a harmonica?",
+              "Breath",
+              "Drumsticks",
+              "Bow",
+              "Pedal"
+            ],
+            [
+              "How many strings does a standard bluegrass banjo have?",
+              "5",
+              "4",
+              "6",
+              "8"
+            ],
+            [
+              "Which marking means smoothly connected?",
+              "Legato",
+              "Crescendo",
+              "Staccato",
+              "Ritardando"
             ]
           ],
           [
@@ -4929,14 +9464,35 @@
               "Trumpet",
               "Clarinet",
               "Bassoon"
+            ],
+            [
+              "What do you usually use to play a foot operated bass drum?",
+              "Pedal",
+              "Drumsticks",
+              "Bow",
+              "Breath"
+            ],
+            [
+              "How many strings does a standard mandolin with four double courses have?",
+              "8",
+              "4",
+              "6",
+              "5"
+            ],
+            [
+              "Which marking means gradually slower?",
+              "Ritardando",
+              "Crescendo",
+              "Staccato",
+              "Legato"
             ]
           ]
         ],
         "levels": [
-          "eem",
-          "eem",
-          "mmh",
-          "hhh"
+          "eememh",
+          "eememh",
+          "mmhemh",
+          "hhhemh"
         ]
       }
     ],

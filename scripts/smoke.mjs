@@ -19,7 +19,7 @@ assert.match(await request('/qr.svg/'+code),/<svg/);
 assert.match(await request('/host-qr.svg/'+code,key),/<svg/);
 assert.equal((await request(s)).remoteHostUrl,undefined);
 const users=await Promise.all(['Cyan','Blue'].map(name=>request(p+'/join',null,{name})));
-assert.equal(host.catalog.length,38);
+assert.equal(host.catalog.length,42);
 const mix=await request(h,key,{action:'configure',turn:host.boardTurn,value:{ids:[40,51,62,73],seconds:45}});
 assert.deepEqual(mix.categories,['On the Move','Flag Files','Inside Us','Sound Check']);
 const start=await request(h,key,{action:'start',turn:mix.boardTurn});

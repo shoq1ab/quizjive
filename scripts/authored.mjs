@@ -17,7 +17,7 @@ async function req(path,key='',data,expected=200){
 const {code,key}=await req('/rooms','',{});
 const host='/host/'+code,player='/p/'+code;
 let s=await req('/state/'+code,key);
-assert.equal(s.catalog.length,38);
+assert.equal(s.catalog.length,42);
 const act=async(action,value,turn=s.boardTurn)=>s=await req(host,key,{action,value,turn});
 const example={title:'Food and colors',seconds:30,topics:[
  {name:'Food',questions:[{prompt:'Which fruit makes guacamole?',answers:['Mango','Avocado','Banana','Kiwi'],correct:1,urdu:['کون سا پھل؟','آم','ایواکاڈو','کیلا','کیوی']}]},

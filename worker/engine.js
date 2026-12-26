@@ -54,7 +54,10 @@ function inventory(b){
   h.tieOrder??=h.orders.at(-1);
   // Recover the exact positions dealt before difficulty selection was introduced.
   h.seen??=boards[b].categories.map((c,i)=>c.tiers.flatMap((_,t)=>
-    h.orders[i*4+t].slice(0,h.used[i]).map(j=>t*1000+j)));
+    (h.orders[i*4+t]??[]).slice(0,h.used[i]).map(j=>t*1000+j)));
+  // Older host profiles predate additional categories in this board.
+  while(h.used.length<boards[b].categories.length)h.used.push(0);
+  while(h.seen.length<boards[b].categories.length)h.seen.push([]);
   return h;
 }
 function buckets(b,i){
@@ -240,8 +243,8 @@ function leaveResults() {
   if(game.done.length===total() && !game.finished) finish();
 }
 function view(role, ip, adapters, player) {
-  const pakistan=game.custom?game.custom.ids.every(id=>id>=20&&id<40):[2,3].includes(game.board);
-  const title=game.spec?.title??(pakistan?'Pakistan':'General trivia');
+  const group=game.spec?.group??(game.custom?collectionFor(game.custom.ids,game.custom.group):Number([2,3].includes(game.board)));
+  const title=game.spec?.title??collections[group].title;
   const categories=currentCategories();
   const a=game.active;
   const host=role==='host', phone=role==='player';
@@ -261,7 +264,7 @@ function view(role, ip, adapters, player) {
     }),
     ...(host ? {sharedHistory:!!data.profile,
       dealt:boards.reduce((n,_,b)=>n+inventory(b).used.reduce((sum,count)=>sum+4*count,0),0),
-      boards:[{label:'General'},{label:'Pakistan'}],
+      group,boards:collections.map(({label})=>({label})),
       difficulty:difficultyNow(),spec:game.spec,prepared:!!game.deck&&!game.started,catalog:catalog(),custom:game.custom,seconds:game.seconds||45,
       questionSet:game.deck?.number,remainingSets:game.spec?0:game.custom?Math.min(...currentCategories().map(c=>c.left)):roundsLeft(game.board),
       networks:adapters,ip,projectorUrl:base(ip)+'/screen/'+room,remoteHostUrl:hostUrl(ip)} : {})
@@ -302,7 +305,7 @@ function act({action,value,turn}) {
        ![15,30,45,60].includes(seconds)||!difficulties.includes(difficulty)||selected(ids,difficulty).some(c=>!c?.left))
       throw Error('Choose 4–8 different categories with unused questions.');
     reset(Math.floor(ids[0]/10));
-    game.custom={ids,difficulty};game.seconds=seconds;return;
+    game.custom={ids,difficulty,group:collectionFor(ids,value.group)};game.seconds=seconds;return;
   }
   if(action==='reset'||action==='recycle') {
     if(game.spec)throw Error('Choose a game from your library.');

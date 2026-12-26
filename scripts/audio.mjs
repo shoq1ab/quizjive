@@ -1,0 +1,66 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {runInNewContext} from 'node:vm';
+
+const folder='worker/';
+let context, tick;
+const oscillators=[];
+class AudioContext {
+  currentTime=0;
+  state='suspended';
+  destination={};
+  constructor(){context=this;}
+  async resume(){this.state='running';}
+  createGain(){
+    return {connect(next){return next;},disconnect(){this.disconnected=true;},
+      gain:{value:0,setValueAtTime(){},exponentialRampToValueAtTime(){},setTargetAtTime(){}}};
+  }
+  createOscillator(){
+    const osc={frequency:{value:0,setValueAtTime(v){this.value=v},exponentialRampToValueAtTime(v){this.value=v}},connect(next){return next;},
+      start(time){this.started=time;},stop(time){this.stopped=time;}};
+    oscillators.push(osc);
+    return osc;
+  }
+}
+const engine=runInNewContext(readFileSync(folder+'soundtrack.js','utf8')+'\ncreateSoundtrack();',{
+  window:{AudioContext},setInterval(fn){tick=fn;return 1;},clearInterval(){tick=null;},setTimeout(fn){fn();}
+});
+assert.equal(context,undefined);
+engine.cue('launch');
+assert.equal(oscillators.length,0);
+assert.equal(await engine.enable(),true);
+assert.ok(tick&&oscillators.length>5);
+for(let i=0;i<500;i++){context.currentTime+=.16;tick()}
+const lobbyLength=oscillators.length;
+engine.setScene('quiet');
+context.currentTime+=1;
+tick();
+assert.equal(oscillators.length,lobbyLength);
+engine.setScene('voting');
+assert.ok(oscillators.length>lobbyLength);
+for(let i=0;i<500;i++){context.currentTime+=.16;tick()}
+let previous=oscillators.length;
+for(const name of ['launch','final','result','winner']){
+  engine.cue(name);
+  assert.ok(oscillators.length>previous);
+  previous=oscillators.length;
+}
+for(const o of oscillators){
+  assert.ok(o.frequency.value>0&&Number.isFinite(o.frequency.value));
+  assert.ok(o.stopped>o.started);
+}
+engine.mute();
+assert.equal(tick,null);
+engine.cue('launch');
+assert.equal(oscillators.length,previous);
+assert.equal(await engine.enable(),true);
+assert.ok(oscillators.length>previous);
+engine.mute();
+if(engine.test){
+  const beforeTest=oscillators.length;
+  engine.setVolume(.5);
+  assert.equal(await engine.test(),true);
+  assert.equal(oscillators.length,beforeTest+8);
+  assert.equal(tick,null,'Sound check must work without enabling the soundtrack');
+}
+console.log('PASS: audio waits for activation, schedules loops and cues, pauses for reading, and resumes after mute.');

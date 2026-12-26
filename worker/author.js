@@ -12,8 +12,8 @@ function field(label,key,value,max,placeholder=''){
 }
 function beginStudio(mode){
  sessionStorage.setItem(visitedKey,'1');
- const game=mode==='edit'?structuredClone(state.spec||{title:state.title,difficulty:state.difficulty,seconds:state.seconds,topics:state.categories.map(name=>({id:state.catalog.find(c=>c.name===name).id}))}):null;
- editor={difficulty:state.difficulty,step:game?1:0,game,id:null,turn:state.boardTurn,cat:0,q:0,group:state.title==='Pakistan'?1:0,size:Math.max(4,state.categories.length)};
+ const game=mode==='edit'?structuredClone(state.spec||{title:state.title,group:state.group,difficulty:state.difficulty,seconds:state.seconds,topics:state.categories.map(name=>({id:state.catalog.find(c=>c.name===name).id}))}):null;
+ editor={difficulty:state.difficulty,step:game?1:0,game,id:null,turn:state.boardTurn,cat:0,q:0,group:state.group,size:Math.max(4,state.categories.length)};
  drawStudio();
 }
 function checkStudio(){
@@ -39,7 +39,7 @@ function exitStudio(){
 function openDraft(game,id=null,step=1){
  const bank=game.topics.find(t=>t.id!==undefined);
  Object.assign(editor,{difficulty:game.difficulty??'mixed',game:structuredClone(game),id,step,cat:0,q:0});
- if(bank)editor.group=topicGroup(state.catalog.find(c=>c.id===bank.id));
+ if(bank||game.group!==undefined)editor.group=collectionFor(game.topics.filter(t=>t.id!==undefined).map(t=>t.id),game.group);
  if(game.topics.length>=4)editor.size=game.topics.length;
  keepDraft();drawStudio();
 }
@@ -130,7 +130,7 @@ app.addEventListener('input',e=>{
    if(next===editor.group)return;
    const own=g.topics.filter(t=>t.questions);
    if(own.length<g.topics.length&&!confirm('Switch question themes? Selected bank topics will be removed. Your own questions stay.')){e.target.value=editor.group;return}
-   if(g.title==='Pakistan'||g.title==='General trivia')g.title=next?'Pakistan':'General trivia';
+   if(collections.some(c=>c.title===g.title))g.title=collections[next].title;g.group=next;
    g.topics=own;editor.group=next;keepDraft();drawStudio();return;
  }
  if(k==='title')g.title=v;
@@ -168,19 +168,19 @@ app.addEventListener('click',async e=>{
     drawStudio();return;
   }
   if(cmd==='bank-mode'||cmd==='size'){w[cmd==='size'?'size':'group']=i;drawStudio();return}
-  if(cmd==='quick'||cmd==='exit'&&w.step===0&&!state.finished&&!state.spec&&!state.prepared&&(w.difficulty!==state.difficulty||w.size!==state.categories.length||w.group!==Number(state.title==='Pakistan'))){
+  if(cmd==='quick'||cmd==='exit'&&w.step===0&&!state.finished&&!state.spec&&!state.prepared&&(w.difficulty!==state.difficulty||w.size!==state.categories.length||w.group!==state.group)){
     if(state.prepared||state.finished){if(!confirm('Replace this round? Scores reset and reserved questions stay used.'))return}
     const ids=randomTopics(atLevel(state,w.difficulty),w.group,w.size);
     busy=true;generation++;
-    try{update(await request('/host/'+code,{action:'configure',turn:w.turn,value:{ids,seconds:45,difficulty:w.difficulty}}));error='';exitStudio()}
+    try{update(await request('/host/'+code,{action:'configure',turn:w.turn,value:{ids,group:w.group,seconds:45,difficulty:w.difficulty}}));error='';exitStudio()}
     finally{busy=false}
     return;
   }
   if(cmd==='exit'){exitStudio();return}
   if(cmd==='import'){document.getElementById('game-file').click();return}
   if(cmd==='resume'){const d=JSON.parse(localStorage.getItem(draftKey));openDraft(d.game,d.id);return}
-  if(cmd==='new'||cmd==='bank'){const next=newGame();next.difficulty=w.difficulty;if(cmd==='bank'){
-     next.topics=[];next.title=w.group?'Pakistan':'General trivia';
+  if(cmd==='new'||cmd==='bank'){const next=newGame();next.difficulty=w.difficulty;next.group=w.group;if(cmd==='bank'){
+     next.topics=[];next.title=collections[w.group].title;
    }else next.topics=Array.from({length:w.size},()=>({name:'',questions:[blankQuestion()]}));
    openDraft(next);return}
   if(['play','edit','export','delete'].includes(cmd)){

@@ -1,4 +1,20 @@
 // Shared validation. Rebuild only the allowed fields before storing a game.
+// These are views of the same question IDs. History follows a clue across collections.
+const collections=[
+ {label:'General',title:'General trivia'},
+ {label:'Pakistan',title:'Pakistan'},
+ {label:'World Tour',title:'World Tour',ids:[4,12,13,15,50,51,52,53]},
+ {label:'Science Lab',title:'Science Lab',ids:[0,3,14,15,42,60,61,62,63]},
+ {label:'Game Night',title:'Game Night',ids:[1,2,10,11,16,17,43,70,71,72,73]},
+ {label:'Pop Culture',title:'Pop Culture',ids:[2,10,11,16,17,18,19,73]}
+];
+function inCollection(id,group){
+ return collections[group]?.ids?.includes(id)??(group===Number(id>=20&&id<40));
+}
+function collectionFor(ids,preferred){
+ if(Number.isInteger(preferred)&&collections[preferred]&&ids.every(id=>inCollection(id,preferred)))return preferred;
+ return Number(ids.length>0&&ids.every(id=>inCollection(id,1)));
+}
 const difficulties=['easy','medium','hard','mixed'];
 function validateGame(value,catalog,requireFresh=false){
  const clean=(v,n,label,optional=false)=>{
@@ -34,5 +50,5 @@ function validateGame(value,catalog,requireFresh=false){
    return {prompt,answers,correct:q.correct,urdu};
   })};
  });
- return {title,seconds,topics,difficulty};
+ return {title,seconds,topics,difficulty,group:collectionFor(topics.flatMap(t=>t.id===undefined?[]:[t.id]),value.group)};
 }

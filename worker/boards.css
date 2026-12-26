@@ -4,7 +4,7 @@
 .board-options small,.intro-guide small{color:var(--ink);font-size:.85rem}
 body .board-options button[aria-pressed],#host-guide .demo-tiles button{background:var(--paper);color:var(--ink);padding:8px 4px;font-size:1rem;min-height:42px;flex:1;box-shadow:0 2px var(--ink)}
 body .board-options button[aria-pressed=true],#host-guide .demo-tiles button[aria-pressed=true]{background:var(--ink);color:white}
-.board-options .difficulty{grid-column:1/-1;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.board-options .difficulty{grid-column:auto;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .board-options .difficulty [role=group]{flex:1 1 280px;margin:0;gap:5px}
 @media(max-width:600px){
  .board-options .difficulty{gap:6px}
@@ -27,7 +27,21 @@ body .board-options button[aria-pressed=true],#host-guide .demo-tiles button[ari
 .studio .board-options [role=group]{margin-bottom:3px}
 .studio .topics{gap:9px}
 body .studio .topics button.topic{padding:9px;min-height:52px;font-size:clamp(.85rem,1.2vw,1.16rem);gap:7px;overflow-wrap:anywhere}
-.mix .board-tabs{grid-template-columns:1fr 1fr}
+.mix .board-tabs{display:flex;flex-wrap:wrap;gap:5px}
+.mix .board-tabs button{flex:1 0 94px;font-size:.9rem}
+.board-options .collection{grid-column:1/-1}
+.board-options .collection [role=group]{display:grid;grid-template-columns:repeat(3,1fr)}
+.board-options .difficulty{align-content:center}
+@media(min-width:1000px){
+ .board-options .collection [role=group]{grid-template-columns:repeat(6,minmax(0,1fr))}
+ body .board-options .collection button[aria-pressed]{font-size:.9rem;line-height:1.12}
+}
+@media(max-width:700px){
+ .board-options .collection [role=group]{grid-template-columns:repeat(3,1fr);gap:5px}
+ body .board-options .collection button[aria-pressed]{font-size:.85rem;line-height:1.1}
+ .studio .desk .board-options .collection [role=group]{max-width:none}
+ .studio .desk .board-options .collection strong{display:none}
+}
 .mix .library,.bank-list{max-height:35dvh;overflow:auto;padding:5px}
 .mix .library button[aria-pressed=true]{outline:2px solid var(--ink)}
 body .wide-board{grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:clamp(6px,.7vw,12px)}
