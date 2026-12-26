@@ -645,15 +645,26 @@ let token=phone?localStorage.getItem('brain-vote'+path):host?sessionStorage.getI
 let state, error='', busy=false, last='', generation=0, draft='';
 let toolPage='', scorePage=0, toolTrigger='', lastTools='';
 const soundtrack=typeof createSoundtrack==='function'?createSoundtrack():null;
+const stylesById={auto:'Match theme',lounge:'Lounge',arcade:'Arcade',island:'Island',cinema:'Cinematic'};
+const styleKey='quizjive-style-'+role;
+let soundStyle=localStorage.getItem(styleKey);
+if(!Object.hasOwn(stylesById,soundStyle))soundStyle='auto';
 const volumeLevels=[25,50,75,100];
 const volumeKey=phone?'quizjive-phone-volume':'brain-music-volume';
 const savedVolume=Number(localStorage.getItem(volumeKey));
 let soundVolume=volumeLevels.includes(savedVolume)?savedVolume:phone?50:75;
 soundtrack?.setVolume(soundVolume/100);
 let musicOn=false, musicStarting=false, musicCue='', soundMessage='';
+function toggleMotion(){
+  motionPaused=!motionPaused;
+  localStorage.setItem('brain-no-motion',motionPaused?'yes':'no');
+  document.documentElement.classList.toggle('motion-paused',motionPaused);
+  if(motionPaused)document.getAnimations().forEach(animation=>animation.cancel());
+}
 function syncMusic(){
   if(!soundtrack||!state)return;
   const a=state.active;
+  soundtrack.setStyle?.(soundStyle,state.theme);
   soundtrack.setBoard?.(state.board);
   soundtrack.setScene(app.inert||(!a&&!state.finished)?'lobby':a?.phase==='voting'?'voting':'quiet');
   if(app.inert)return;
@@ -754,7 +765,7 @@ const uiUr={
   'Waiting for the next question.':'اگلے سوال کا انتظار ہے۔',
   'Waiting for the host to start.':'میزبان کے کھیل شروع کرنے کا انتظار ہے۔',
   'Show opening screen':'ابتدائی اسکرین دکھائیں','Pause animations':'حرکت پذیری روکیں','Resume animations':'حرکت پذیری بحال کریں',
-  'Mute music':'موسیقی بند کریں','Sound is unavailable in this browser.':'اس براؤزر میں آواز دستیاب نہیں ہے۔',
+  'Music style':'موسیقی کا انداز','Mute music':'موسیقی بند کریں','Sound is unavailable in this browser.':'اس براؤزر میں آواز دستیاب نہیں ہے۔',
   'Play music here':'اس آلے پر موسیقی چلائیں','Test sound':'آواز آزمائیں','Volume':'آواز کی سطح',
   'Test chime played on this device.':'آزمائشی دھن اسی آلے پر چلائی گئی ہے۔',
   'Full screen':'پوری اسکرین','Exit full screen':'پوری اسکرین سے نکلیں','Live Trivia':'براہ راست سوال جواب',
@@ -976,7 +987,10 @@ function boardView(s){
 }
 function soundView(){
   return '<div class="tool-actions">'+
+    (phone&&!reducedMotion.matches?btn(motionPaused?'Resume animations':'Pause animations','motion','','secondary'):'')+
     btn(musicOn?'Mute music':'Play music here','music','','secondary')+btn('Test sound','test-sound','','secondary')+
+    '<label class="sound-volume">'+both('Music style')+'<select id="music-style">'+Object.entries(stylesById).map(([id,label])=>
+      '<option value="'+id+'" '+(soundStyle===id?'selected':'')+'>'+label+'</option>').join('')+'</select></label>'+
     '<label class="sound-volume">'+both('Volume')+'<select id="music-volume">'+volumeLevels.map(n=>
       '<option value="'+n+'" '+(soundVolume===n?'selected':'')+'>'+n+'%</option>').join('')+'</select></label></div>'+
     (soundMessage?'<p class="sound-message" role="status">'+both(soundMessage)+'</p>':'');
@@ -1032,7 +1046,7 @@ function celebrate(){
   burst.setAttribute('aria-hidden','true');
   for(let i=0;i<12;i++){
     const star=document.createElement('i');
-    star.innerHTML=art(motifs[i%3]);
+    star.innerHTML=themePicker.emblem()||art(motifs[i%3]);
     burst.append(star);
     const angle=i*Math.PI/6;
     const distance=i%2?17:25;
@@ -1237,10 +1251,7 @@ async function handleGameClick(e){
     return;
   }
   if(name==='motion'){
-    motionPaused=!motionPaused;
-    localStorage.setItem('brain-no-motion',motionPaused?'yes':'no');
-    document.documentElement.classList.toggle('motion-paused',motionPaused);
-    document.getAnimations().forEach(animation=>animation.cancel());
+    toggleMotion();
     render();
     return;
   }
@@ -1264,6 +1275,12 @@ tools.addEventListener('close',()=>{
 document.addEventListener('fullscreenchange',render);
 function handleGameChange(e){
   if(e.target.id==='adapter') action('network',e.target.value);
+  if(e.target.id==='music-style'){
+    soundStyle=e.target.value;
+    localStorage.setItem(styleKey,soundStyle);
+    syncMusic();render();
+    document.getElementById('music-style')?.focus({preventScroll:true});
+  }
   if(e.target.id==='music-volume'){
     soundVolume=Number(e.target.value);
     localStorage.setItem(volumeKey,String(soundVolume));

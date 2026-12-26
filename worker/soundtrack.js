@@ -7,12 +7,12 @@ function createSoundtrack() {
     [40,47,55,62,66,71,74],[45,52,59,61,64,71,76]
   ];
   const tracks={
-    lobby:{beat:30/106,level:.94,phrases:[
+    lobby:{level:.94,phrases:[
       [3,-1,4,5,-1,4,-1,2],[-1,3,4,-1,5,-1,3,-1],
       [5,-1,-1,4,3,-1,2,3],[4,-1,3,-1,-1,2,-1,-1],
       [-1,4,5,6,-1,5,4,-1],[3,4,-1,5,-1,6,-1,-1],
       [5,-1,4,3,-1,2,3,-1],[4,-1,-1,3,2,-1,-1,-1]]},
-    voting:{beat:30/122,level:.65,phrases:[
+    voting:{level:.65,phrases:[
       [2,-1,-1,3,-1,4,-1,3],[-1,2,-1,3,4,-1,2,-1],
       [3,-1,4,-1,-1,3,2,-1],[2,-1,3,-1,4,-1,-1,-1]]}
   };
@@ -100,43 +100,89 @@ function createSoundtrack() {
     clip.audio.play().catch(()=>{});
   }
 
-  function schedule() {
+  // Each arrangement chooses a tonal center, chord order, groove and lead voicing.
+  const mixes={
+    lounge:{bpm:98,shift:-2,swing:.035,order:[0,1,2,3,4,2,6,7],lead:[3,-1,4,5,-1,4,2,-1],bass:[0,5],wave:'sine',attack:.015},
+    arcade:{bpm:118,shift:3,swing:0,order:[2,3,0,7,2,6,3,7],lead:[2,3,4,-1,5,3,-1,4],bass:[0,3,4,7],wave:'triangle',attack:.006},
+    island:{bpm:106,shift:0,swing:.012,order:[0,3,4,7,0,2,6,7],lead:[-1,4,3,-1,5,-1,4,2],bass:[0,3,6],wave:'sine',attack:.005},
+    cinema:{bpm:86,shift:-4,swing:0,order:[3,0,2,7,3,4,6,7],lead:[5,-1,-1,4,-1,-1,3,-1],bass:[0,4],wave:'sine',attack:.075}
+  };
+  const defaults={orbit:'cinema',cinema:'cinema',gold:'cinema',lantern:'cinema',
+    volt:'arcade',pixel:'arcade',candy:'arcade',reef:'island',lagoon:'island',sunset:'island'};
+  let mix=mixes.lounge,noise;
+  const position={lobby:0,voting:0};
+  function setStyle(style,theme){
+    const selected=mixes[style==='auto'?defaults[theme]:style]||mixes.lounge;
+    if(selected===mix)return;
+    mix=selected;
+    if(enabled&&tracks[scene])startScene();
+  }
+  function percussion(time,length,level,cutoff){
+    if(!noise){
+      noise=context.createBuffer(1,Math.ceil(context.sampleRate*.25),context.sampleRate);
+      const data=noise.getChannelData(0);
+      for(let i=0;i<data.length;i++)data[i]=Math.random()*2-1;
+    }
+    const src=context.createBufferSource(),filter=context.createBiquadFilter(),env=context.createGain();
+    src.buffer=noise;
+    filter.type='highpass';filter.frequency.value=cutoff;
+    env.gain.setValueAtTime(.0001,time);
+    env.gain.linearRampToValueAtTime(level,time+.004);
+    env.gain.exponentialRampToValueAtTime(.0001,time+length);
+    src.connect(filter).connect(env).connect(bed);
+    src.start(time);src.stop(time+length+.01);
+  }
+  function schedule(){
     const track=tracks[scene];
-    if (!enabled||!bed||!track) return;
+    if(!enabled||!bed||!track)return;
     const now=context.currentTime;
-    if (next<now) next=now+.035;
-    while (next<now+.52) {
+    if(next<now)next=now+.035;
+    const voting=scene==='voting',cinematic=mix===mixes.cinema,island=mix===mixes.island;
+    const beat=30/(mix.bpm+(voting?14:0)),gain=track.level;
+    while(next<now+.48){
       const bar=Math.floor(step/8),pos=step%8,section=Math.floor(bar/8);
-      const chord=chords[bar%8],voting=scene==='voting';
-      const beat=track.beat,gain=track.level;
-      const time=next+(pos%2 && !voting ? .023 : 0);
-      const index=track.phrases[(bar+section*2)%track.phrases.length][pos];
-      // Round bass, electric piano chords and a brief high reply on alternating phrases.
-      if(pos===0||pos===5){
-        tone(bed,chord[0]+(pos===5?7:0),time,beat*(pos?2:4),gain*.17,'triangle',.012);
+      const chord=chords[mix.order[bar%8]].map(note=>note+mix.shift);
+      const time=next+(pos%2&&!voting?mix.swing:0);
+      const phrase=track.phrases[(bar+section*2)%track.phrases.length];
+      const index=(!voting&&bar%2===0?mix.lead:phrase)[pos];
+      if(mix.bass.includes(pos)){
+        const root=chord[0]+(pos===0?0:pos===4?12:7);
+        tone(bed,root,time,beat*3.4,gain*.158,'sine',.012);
+        tone(bed,root+12,time,beat*1.6,gain*.045,'triangle',.009);
       }
-      if(pos===0||(!voting&&pos===3)){
-        for(const pitch of chord.slice(1,5))tone(bed,pitch,time,beat*(pos?3:6),gain*(pos ? .032 : .052),'sine',.055);
+      if(island?pos===1||pos===5:pos===0||(!voting&&!cinematic&&pos===3)){
+        const duration=beat*(cinematic?10:island?2:pos?3:7);
+        chord.slice(1,5).forEach((pitch,i)=>{
+          tone(bed,pitch,time+i*.012,duration,gain*(pos&&!island ? .032 : .055),'sine',cinematic ? .14 : .024);
+        });
       }
       if(index>=0){
         const pitch=chord[index]+(index<4?12:0);
-        tone(bed,pitch,time,beat*2.1,gain*.105,'sine',.009);
-        tone(bed,pitch+12,time,beat*.78,gain*.025,'triangle',.006);
-        if(section%2)tone(bed,pitch,time+beat*1.5,beat*1.1,gain*.019);
+        const sustain=cinematic?4.6:island?1.6:2.6;
+        tone(bed,pitch,time,beat*sustain,gain*.098,mix.wave,mix.attack);
+        tone(bed,pitch+12,time,beat*1.3,gain*.027,'sine',.009);
+        if(island)tone(bed,pitch+19,time,.14,gain*.022,'sine',.004);
+        if(!voting)tone(bed,pitch,time+beat*1.5,beat*1.9,gain*.017,'sine',.02);
       }
-      if(section>=2&&pos%2)tone(bed,chord[2+((pos+bar)%4)],time,beat*1.4,gain*.045);
-      if(pos===0||pos===4||(!voting&&bar%2&&pos===7)){
+      if(section===2&&pos%2)tone(bed,chord[2+((pos+bar)%4)],time,beat*1.8,gain*.038);
+      if(pos===0||pos===4||(!voting&&bar%2&&pos===7&&!cinematic)){
         const kick=context.createOscillator(),amp=context.createGain();
-        kick.frequency.setValueAtTime(139,time);
-        kick.frequency.exponentialRampToValueAtTime(52,time+.085);
-        amp.gain.setValueAtTime(.16*gain,time);
-        amp.gain.exponentialRampToValueAtTime(.0001,time+.21);
-        kick.connect(amp).connect(bed);kick.start(time);kick.stop(time+.22);
+        kick.frequency.setValueAtTime(126,time);
+        kick.frequency.exponentialRampToValueAtTime(50,time+.1);
+        amp.gain.setValueAtTime(.135*gain,time);
+        amp.gain.exponentialRampToValueAtTime(.0001,time+.26);
+        kick.connect(amp).connect(bed);kick.start(time);kick.stop(time+.27);
       }
-      if(pos===2||pos===6)tone(bed,76,time,.068,.05*gain,'triangle',.003);
-      if(pos%2&&section!==3)tone(bed,103,time,.039,.012*gain,'sine',.002);
+      if(!cinematic||section===2){
+        if(pos===2||pos===6){
+          percussion(time,.17,gain*.06,1450);
+          tone(bed,55,time,.095,gain*.052,'sine',.004);
+        }
+        if(pos%2&&section!==3)percussion(time,bar%4===3&&pos===7 ? .155 : .067,gain*.035,6300);
+      }
       next+=beat;
       step=(step+1)%256;
+      position[scene]=step;
     }
   }
 
@@ -158,7 +204,7 @@ function createSoundtrack() {
       bed=context.createGain();
       bed.connect(master);
       next=now+.065;
-      step=0;
+      step=position[scene];
       schedule();
     }
   }
@@ -232,8 +278,8 @@ function createSoundtrack() {
     const start=context.currentTime+.03;
     for (const [delay,note] of cues[name]) {
       const duration=name==='winner'?.72:.4;
-      tone(effects,note,start+delay,duration,.14,'triangle');
-      tone(effects,note+12,start+delay+.01,duration*.72,.026);
+      tone(effects,note+mix.shift,start+delay,duration*1.45,.115,mix.wave,.012);
+      tone(effects,note+mix.shift+12,start+delay+.01,duration,.025);
     }
   }
 
@@ -249,5 +295,5 @@ function createSoundtrack() {
     if (enabled) startScene();
   }
 
-  return {enable,mute,cue,setScene,setBoard,setVolume,test};
+  return {enable,mute,cue,setStyle,setScene,setBoard,setVolume,test};
 }

@@ -1,4 +1,10 @@
 [
+  {"id":"orbit","name":"Star Voyage","mark":"✦"},
+  {"id":"bloom","name":"Sakura","mark":"✿"},
+  {"id":"reef","name":"Coral Coast","mark":"≈"},
+  {"id":"lantern","name":"Lantern Festival","mark":"✧"},
+  {"id":"frost","name":"Snow Day","mark":"❄"},
+  {"id":"volt","name":"Voltage","mark":"⚡"},
   {"id":"paper","name":"Paper Arcade","mark":"★"},
   {"id":"aurora","name":"Aurora Glass","mark":"✦"},
   {"id":"pixel","name":"Pixel Rush","mark":"⚡︎"},

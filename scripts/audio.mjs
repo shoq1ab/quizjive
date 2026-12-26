@@ -11,9 +11,13 @@ class AudioContext {
   destination={};
   constructor(){context=this;}
   async resume(){this.state='running';}
+  sampleRate=44100;
+  createBuffer(){return {getChannelData:()=>new Float32Array(1024)}}
+  createBufferSource(){return {connect:node=>node,start(){},stop(){}}}
+  createBiquadFilter(){return {frequency:{},connect:node=>node}}
   createGain(){
     return {connect(next){return next;},disconnect(){this.disconnected=true;},
-      gain:{value:0,setValueAtTime(){},exponentialRampToValueAtTime(){},setTargetAtTime(){}}};
+      gain:{value:0,linearRampToValueAtTime(){},setValueAtTime(){},exponentialRampToValueAtTime(){},setTargetAtTime(){}}};
   }
   createOscillator(){
     const osc={frequency:{value:0,setValueAtTime(v){this.value=v},exponentialRampToValueAtTime(v){this.value=v}},connect(next){return next;},
@@ -31,6 +35,13 @@ assert.equal(oscillators.length,0);
 assert.equal(await engine.enable(),true);
 assert.ok(tick&&oscillators.length>5);
 for(let i=0;i<500;i++){context.currentTime+=.16;tick()}
+for(const style of ['arcade','cinema','island','lounge']){
+ const before=oscillators.length;
+ engine.setStyle(style);
+ for(let i=0;i<120;i++){context.currentTime+=.16;tick()}
+ assert(oscillators.length>before);
+}
+engine.setStyle('auto','orbit');
 const lobbyLength=oscillators.length;
 engine.setScene('quiet');
 context.currentTime+=1;
