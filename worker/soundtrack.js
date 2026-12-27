@@ -19,11 +19,12 @@ function createSoundtrack() {
   const cues = {
     launch: [[0,62],[.13,69],[.26,73],[.39,76],[.56,81],[.56,66],[.56,74]],
     final: [[0,76],[.15,81],[.30,83]],
-    result: [[0,66],[.12,69],[.29,74],[.29,81]],
+
     winner: [[0,62],[.16,66],[.32,69],[.48,74],[.64,78],[.8,81],[1.04,83],[1.22,81],
       [1.42,86],[1.42,81],[1.42,78],[1.42,74],[1.42,50],[1.78,90],[2,93]]
   };
-  let context, master, bed, effects, timer;
+  let context, master, bed, effects, feedback, timer;
+  let effectsOn=true;
   let enabled=false, scene='lobby', next=0, step=0;
   let volume=.75;
   // Recordings, in board order. The voting and winner recordings are shared by all boards.
@@ -215,6 +216,9 @@ function createSoundtrack() {
         const Audio=window.AudioContext||window.webkitAudioContext;
         if (!Audio) return false;
         context=new Audio();
+        feedback=context.createGain();
+        feedback.gain.value=effectsOn?level():0;
+        feedback.connect(context.destination);
         master=context.createGain();
         effects=context.createGain();
         master.gain.value=0;
@@ -240,6 +244,7 @@ function createSoundtrack() {
   function setVolume(value) {
     if(!Number.isFinite(value))return;
     volume=Math.max(.2,Math.min(1,value));
+    if(feedback&&effectsOn)feedback.gain.setTargetAtTime(level(),context.currentTime,.01);
     if(enabled)master.gain.setTargetAtTime(level(),context.currentTime,.04);
   }
   async function test() {
@@ -266,6 +271,31 @@ function createSoundtrack() {
     effects=context.createGain();
     effects.connect(master);
     previous.disconnect();
+  }
+
+  // Independent of the music loop. Unlock synchronously during a local gesture.
+  function setEffects(on){
+    effectsOn=on;
+    if(feedback)feedback.gain.setTargetAtTime(on?level():0,context.currentTime,.008);
+  }
+  function unlockEffects(){if(effectsOn)return prepare()}
+  function effect(name){
+    if(!effectsOn||context?.state!=='running')return;
+    const t=context.currentTime+.008;
+    if(name==='pick'){
+      // Same click for every choice, including changes.
+      tone(feedback,71,t,.09,.20,'sine',.003);
+      tone(feedback,78,t+.035,.12,.105,'triangle',.004);
+    }else if(name==='reveal'||name==='correct'){
+      for(const [i,pitch] of [62,69,78].entries()){
+        tone(feedback,pitch+mix.shift,t+i*.085,.48,.18,'sine',.005);
+        tone(feedback,pitch+12+mix.shift,t+i*.085,.18,.032,'triangle',.004);
+      }
+      if(name==='correct'){
+        tone(feedback,81+mix.shift,t+.285,.38,.12);
+        tone(feedback,86+mix.shift,t+.39,.52,.12);
+      }
+    }
   }
 
   function cue(name) {
@@ -295,5 +325,5 @@ function createSoundtrack() {
     if (enabled) startScene();
   }
 
-  return {enable,mute,cue,setStyle,setScene,setBoard,setVolume,test};
+  return {enable,mute,cue,setEffects,unlockEffects,effect,setStyle,setScene,setBoard,setVolume,test};
 }

@@ -654,6 +654,9 @@ const volumeKey=phone?'quizjive-phone-volume':'brain-music-volume';
 const savedVolume=Number(localStorage.getItem(volumeKey));
 let soundVolume=volumeLevels.includes(savedVolume)?savedVolume:phone?50:75;
 soundtrack?.setVolume(soundVolume/100);
+const effectsKey='quizjive-effects-'+role;
+let effectsOn=localStorage.getItem(effectsKey)!=='off';
+soundtrack?.setEffects(effectsOn);
 let musicOn=false, musicStarting=false, musicCue='', soundMessage='';
 function toggleMotion(){
   motionPaused=!motionPaused;
@@ -671,7 +674,7 @@ function syncMusic(){
   const key=a?[a.turn,a.phase,a.allAnswered].join(':'):[state.boardTurn,state.finished,state.canTie].join(':');
   if(key===musicCue)return;
   musicCue=key;
-  if(a?.phase==='revealed')soundtrack.cue('result');
+  if(a?.phase==='revealed')soundtrack.effect(phone&&state.me?.vote===a.correct?'correct':'reveal');
   else if(a?.phase==='voting'&&a.allAnswered)soundtrack.cue('final');
   else if(!a&&state.finished&&state.leaders?.length&&!state.canTie)soundtrack.cue('winner');
 }
@@ -710,6 +713,7 @@ function leaveOpening(animate){
   }else opening.hidden=true;
 }
 launch.addEventListener('click',()=>{
+  soundtrack?.unlockEffects();
   leaveOpening(true);
   if(soundtrack&&!host&&localStorage.getItem('brain-music')!=='off')enableMusic('launch');
 });
@@ -765,7 +769,7 @@ const uiUr={
   'Waiting for the next question.':'اگلے سوال کا انتظار ہے۔',
   'Waiting for the host to start.':'میزبان کے کھیل شروع کرنے کا انتظار ہے۔',
   'Show opening screen':'ابتدائی اسکرین دکھائیں','Pause animations':'حرکت پذیری روکیں','Resume animations':'حرکت پذیری بحال کریں',
-  'Music style':'موسیقی کا انداز','Mute music':'موسیقی بند کریں','Sound is unavailable in this browser.':'اس براؤزر میں آواز دستیاب نہیں ہے۔',
+  'Mute effects':'صوتی اثرات بند کریں','Enable effects':'صوتی اثرات چلائیں','Music style':'موسیقی کا انداز','Mute music':'موسیقی بند کریں','Sound is unavailable in this browser.':'اس براؤزر میں آواز دستیاب نہیں ہے۔',
   'Play music here':'اس آلے پر موسیقی چلائیں','Test sound':'آواز آزمائیں','Volume':'آواز کی سطح',
   'Test chime played on this device.':'آزمائشی دھن اسی آلے پر چلائی گئی ہے۔',
   'Full screen':'پوری اسکرین','Exit full screen':'پوری اسکرین سے نکلیں','Live Trivia':'براہ راست سوال جواب',
@@ -916,14 +920,43 @@ function clue(s){
     '<div class="clue-footer"><p class="status '+(me?.vote!==undefined&&!revealed?'locked':a.phase==='voting'?'voting':'')+'" role="status">'+
     (status?both(status,statusUr):'')+'</p>'+(controls||'')+'</div></section>';
 }
+// Theme art is local. No player names or other user text enter this markup.
+function victoryMark(){
+  const badge=themes.find(t=>t.id===themePicker.current());
+  return themePicker.emblem()||'<svg viewBox="0 0 64 64" aria-hidden="true"><text x="32" y="49" text-anchor="middle" font-family="Georgia,serif" font-size="50" fill="currentColor">'+(badge?.mark||'★')+'</text></svg>';
+}
+function trophy(){
+  return '<svg class="cup" viewBox="0 0 180 120" aria-hidden="true">'+
+    '<g stroke="var(--ink)" stroke-width="4" stroke-linejoin="round" fill="var(--sunny)">'+
+    '<path d="M59 20H23Q21 64 70 64L68 54Q37 54 35 31H59ZM121 20H157Q159 64 110 64L112 54Q143 54 145 31H121Z"/>'+
+    '<path d="M83 68V88L68 96H112L97 88V68Z"/><path d="M51 13H129Q129 78 90 78T51 13Z"/>'+
+    '<path d="M54 16H126Q123 68 90 75Q111 53 108 16" fill="#ef8731" opacity=".5" stroke="none"/>'+
+    '<path d="M63 27Q64 46 71 51" stroke="white" stroke-width="6" fill="none" stroke-linecap="round"/>'+
+    '<rect x="46" y="7" width="88" height="11" rx="5"/><rect x="58" y="94" width="64" height="17" rx="5" fill="var(--lilac)"/>'+
+    '<rect x="75" y="99" width="30" height="6" rx="3" fill="var(--paper)" stroke="none"/>'+
+    '<circle cx="90" cy="44" r="20" fill="var(--ink)"/></g>'+
+    '<g transform="translate(73,27)" color="var(--sunny)">'+victoryMark().replace('<svg ','<svg width="34" height="34" ')+'</g></svg>';
+}
+function victoryParade(scene){
+  const layer=scene.querySelector('.parade'),theme=themePicker.current();
+  const pattern={orbit:'circle',aurora:'circle',sunset:'circle',bloom:'fall',frost:'fall',matcha:'fall',
+    lantern:'rise',candy:'rise',lagoon:'rise',reef:'swim',pixel:'jump',volt:'jump',cinema:'spot',gold:'spot'}[theme]||'fall';
+  layer.dataset.pattern=pattern;
+  const mark=victoryMark();
+  layer.innerHTML=Array.from({length:phone?12:24},(_,i)=>{
+    const x=(i*37+7)%96,y=(i*29+11)%95;
+    const vars='--px:'+x+'%;--py:'+y+'%;--angle:'+(i*137)+'deg;--wait:-'+(i*1.37%6)+'s;--speed:'+(5+i%6)+'s;--size:'+(18+i%5*6)+'px';
+    return '<i style="'+vars+'">'+mark+'</i>';
+  }).join('');
+}
 function finish(s){
   const winners=s.leaders||[];
   const label=winners.length===1?'Champion':winners.length?'Tied for first':'Round complete';
   const show=winners.length&&!s.canTie;
   return '<section class="finale'+(winners.length>1?' multi-winner':'')+'" '+(show?'data-celebrate':'')+'><span class="finale-rays" aria-hidden="true"></span><div class="finale-art" aria-hidden="true">'+
     '<span class="finale-orb orb">'+art('m-star')+'</span><span class="finale-planet">'+art('p-ringed')+'</span><span class="finale-rocket">'+art('rocket')+'</span></div>'+
-    '<div class="fireworks" aria-hidden="true"></div><div class="finale-card">'+
-    '<span class="finale-medal" aria-hidden="true">'+art('stars')+'</span><h2 class="finish">'+audience(label)+'</h2>'+
+    '<div class="parade" aria-hidden="true"></div><div class="fireworks" aria-hidden="true"></div><div class="finale-card">'+
+    '<span class="finale-medal" aria-hidden="true">'+(show?trophy():art('stars'))+'</span><h2 class="finish">'+audience(label)+'</h2>'+
     '<div class="winners">'+(s.winnerProfiles||[]).slice(0,4).map(w=>'<span class="winner">'+avatarView(w.avatar)+
       '<strong><bdi>'+esc(w.name)+'</bdi></strong><small>'+art('coin')+w.score+'</small></span>').join('')+'</div>'+
     (winners.length>4?'<p class="winner-more">'+audience('And '+(winners.length-4)+' more','اور '+digitsUr(winners.length-4)+' مزید')+'</p>':'')+
@@ -988,6 +1021,7 @@ function boardView(s){
 function soundView(){
   return '<div class="tool-actions">'+
     (phone&&!reducedMotion.matches?btn(motionPaused?'Resume animations':'Pause animations','motion','','secondary'):'')+
+    btn(effectsOn?'Mute effects':'Enable effects','effects','','secondary')+
     btn(musicOn?'Mute music':'Play music here','music','','secondary')+btn('Test sound','test-sound','','secondary')+
     '<label class="sound-volume">'+both('Music style')+'<select id="music-style">'+Object.entries(stylesById).map(([id,label])=>
       '<option value="'+id+'" '+(soundStyle===id?'selected':'')+'>'+label+'</option>').join('')+'</select></label>'+
@@ -1065,16 +1099,19 @@ function playFinale(){
   sky.replaceChildren();
   void scene.offsetWidth;
   scene.classList.add('playing');
-  const colors=['#ffc93c','#fff6e2','#f79a0c','#ffe9a6','#7fb6ee'];
-  const launches=[[15,31,620],[84,25,1000],[32,15,1510],[69,13,1930],[12,64,2250],[87,58,2630],[50,17,2980]];
+  victoryParade(scene);
+  const colors=['var(--sunny)','var(--aqua)','var(--red)','var(--lilac)','var(--paper)'];
+  const launches=phone?[[16,14,600],[84,12,1000],[28,84,1460],[76,87,1980],[50,10,2580]]:
+    [[15,31,620],[84,25,1000],[32,15,1510],[69,13,1930],[12,64,2250],[87,58,2630],[50,17,2980]];
   for(const [index,[x,y,delay]] of launches.entries()){
-    for(let i=0;i<18;i++){
+    const count=phone?10:18;
+    for(let i=0;i<count;i++){
       const spark=document.createElement('i');
       const color=colors[(index+(i%4===0?1:0))%colors.length];
       spark.style.setProperty('--fire',color);
       spark.style.left=x+'%';spark.style.top=y+'%';
       sky.append(spark);
-      const angle=i*Math.PI/9;
+      const angle=i*2*Math.PI/count;
       const radius=(i%2?70:100);
       const dx=Math.cos(angle)*radius, dy=Math.sin(angle)*radius;
       const flight=spark.animate([
@@ -1094,12 +1131,19 @@ function animateScene(){
     if(!state.started)lastLobbyTurn=state.boardTurn;
     if(canAnimate())app.querySelector('.space-art')?.classList.add('space-arrival');
   }
-  const cue=a?[a.turn,a.phase,state.me?.vote].join(':'):[state.boardTurn,state.finished,state.chooser,Boolean(state.me)].join(':');
-  if(cue===lastCue)return;
+  const cue=a?[a.turn,a.phase,state.me?.vote].join(':'):[state.boardTurn,state.finished,state.chooser,Boolean(state.me),state.finished?state.theme:null].join(':');
+  if(cue===lastCue){
+    const scene=app.querySelector('.finale[data-celebrate]');
+    if(scene&&canAnimate()){
+      victoryParade(scene);
+      scene.classList.add('playing');
+    }
+    return;
+  }
   const newClue=a&&!lastCue.startsWith(a.turn+':');
   lastCue=cue;
   if(!canAnimate())return;
-  if(!a&&state.finished&&!host&&!phone)playFinale();
+  if(!a&&state.finished)playFinale();
   const animate=(selector,frames,options)=>app.querySelectorAll(selector).forEach(el=>el.animate(frames,options));
   if(newClue)animate('.clue',[{opacity:.55,transform:'translateY(12px) scale(.99)'},{opacity:1,transform:'none'}],
     {duration:280,easing:'ease-out'});
@@ -1184,7 +1228,17 @@ async function action(action,value){
   if(action==='finish'&&!confirm('End this round and show the standings?'))return;
   const turn=['select','reset','start','recycle','configure','clearHistory'].includes(action)?state.boardTurn:state.active?.turn;
   generation++;busy=true;error='';render();
-  try{update(await request(phone?path+'/'+action:'/host/'+code,{action,value,turn}));}
+  const changed=phone&&action==='vote'&&state.me?.vote!==value;
+  const ready=(changed||host)?soundtrack?.unlockEffects():null;
+  try{
+    const next=await request(phone?path+'/'+action:'/host/'+code,{action,value,turn});
+    update(next);
+    if(changed&&next.active?.turn===turn&&next.me?.vote===value){
+      ready?.then(ok=>{
+        if(ok&&state.active?.turn===turn&&state.active.phase==='voting'&&state.me?.vote===value)soundtrack.effect('pick');
+      });
+    }
+  }
   catch(err){error=err.message;}
   finally{busy=false;render();}
 }
@@ -1224,6 +1278,13 @@ async function handleGameClick(e){
     soundMessage=await soundtrack.test()?'Test chime played on this device.':'Sound is unavailable in this browser.';
     render();
     return;
+  }
+  if(name==='effects'){
+    effectsOn=!effectsOn;
+    localStorage.setItem(effectsKey,effectsOn?'on':'off');
+    soundtrack.setEffects(effectsOn);
+    if(effectsOn&&await soundtrack.unlockEffects())soundtrack.effect('pick');
+    render();return;
   }
   if(name==='music'){
     soundMessage='';
@@ -1303,7 +1364,7 @@ app.addEventListener('submit',async e=>{
   e.preventDefault();if(busy)return;
   const form=new FormData(e.target);
   const avatar={icon:form.get('icon'),color:form.get('color')};
-  if(joining)draft=form.get('name');
+  if(joining){draft=form.get('name');soundtrack?.unlockEffects()}
   generation++;busy=true;error='';
   try{
     if(joining){

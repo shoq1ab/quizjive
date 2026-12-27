@@ -51,7 +51,7 @@ engine.setScene('voting');
 assert.ok(oscillators.length>lobbyLength);
 for(let i=0;i<500;i++){context.currentTime+=.16;tick()}
 let previous=oscillators.length;
-for(const name of ['launch','final','result','winner']){
+for(const name of ['launch','final','winner']){
   engine.cue(name);
   assert.ok(oscillators.length>previous);
   previous=oscillators.length;
@@ -62,6 +62,17 @@ for(const o of oscillators){
 }
 engine.mute();
 assert.equal(tick,null);
+assert.equal(await engine.unlockEffects(),true);
+for(const [name,count] of [['pick',2],['reveal',6],['correct',8]]){
+ const n=oscillators.length;
+ engine.effect(name);
+ assert.equal(oscillators.length-n,count);
+}
+engine.setEffects(false);
+previous=oscillators.length;
+engine.effect('pick');engine.effect('reveal');engine.effect('correct');
+assert.equal(oscillators.length,previous);
+engine.setEffects(true);
 engine.cue('launch');
 assert.equal(oscillators.length,previous);
 assert.equal(await engine.enable(),true);

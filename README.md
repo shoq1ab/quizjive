@@ -55,13 +55,15 @@ New question references include the [Academy Awards](https://www.oscars.org/osca
 
 ## Music
 
-On phones tap **♫**, then **Play music here**. Each phone starts quiet and remembers its own volume. Host and projector controls are under **Settings → Sound**. Choose **Match theme** for automatic music or select Lounge, Arcade, Island or Cinematic on each device. The original Web Audio score changes for voting and pauses while questions are read. Phones play independently, so use only the projector for shared room audio.
+On phones tap **♫**, then **Play music here**. Each phone starts quiet and remembers its own volume. Host and projector controls are under **Settings → Sound**. Choose **Match theme** for automatic music or select Lounge, Arcade, Island or Cinematic on each device. The original Web Audio score changes for voting and pauses while questions are read. A successful choice or change plays the same short click for every answer. A chime announces the reveal and a correct vote adds two notes on that player’s phone. Effects start enabled after a gesture. Use **Mute effects** separately from music. Volume controls both. Phones play independently, so use only the projector for shared room audio.
 
 ## Themes
 
 Choose **Themes** on the homepage or during setup. On smaller phones, tap the multicolor circle. In a live room, open **Settings → Themes**. Preview a look privately, then select **Apply to room** to update the host, projector and phones together. The browser remembers your choice for new rooms.
 
 Six animated styles include Star Voyage, Sakura, Coral Coast, Lantern Festival, Snow Day and Voltage. Motion pauses while a question is on screen and respects reduced-motion preferences. Use the theme picker, projector settings or the phone’s ♫ menu to pause motion locally.
+
+The final standings feature a trophy with the selected theme’s emblem, fireworks in its colors and animated decorations. The projector can replay the celebration. An available tie-break delays the finale until the tie is resolved.
 
 Other choices include Paper Arcade, Aurora Glass, Pixel Rush, Matcha Club, Disco Sunset, Gala Night, Tidal Pool, Bubble Pop and Premiere. The theme belongs to the room and stays separate from saved question sets.
 
