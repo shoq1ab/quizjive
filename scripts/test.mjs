@@ -37,6 +37,42 @@ s=await hit(state,k);assert.equal(s.active.voteCount,32);assert(s.active.allAnsw
 const now=Date.now();Date.now=()=>now+9000;
 s=await hit(state,k);assert.equal(s.active.phase,'revealed');assert.deepEqual(s.active.results.map(x=>x.count),[7,9,8,8]);assert.equal(s.standings.filter(x=>x.score>0).length,s.active.earned);
 await act('next',null,turn);assert(s.chooser);
+// Seed scores to exercise the end-of-round rankings independent of shuffled questions.
+async function ranked(scores){
+ const {code,key}=await hit('/rooms','',{});
+ const player='/p/'+code,host='/host/'+code;
+ const users=[];
+ for(const i of scores.keys())users.push((await hit(player+'/join','',{name:'Player '+i})).token);
+ const act=(action,turn)=>hit(host,key,{action,turn});
+ const read=()=>JSON.parse(sql.prepare('SELECT data FROM rooms WHERE code=?').get(code).data);
+ await act('start',(await hit('/state/'+code,key)).boardTurn);
+ const data=read();
+ data.players.mapEntries.forEach(([,p],i)=>p.score=scores[i]);
+ sql.prepare('UPDATE rooms SET data=? WHERE code=?').run(JSON.stringify(data),code);
+ const result=await act('finish');
+ assert.deepEqual(result.podium,(await hit('/state/'+code)).podium);
+ if(users.length)assert.deepEqual(result.podium,(await hit(player+'/state',users[0])).podium);
+ return {result,act,users,player,read};
+}
+for(const [scores,sizes] of [[[],[]],[[300],[1]],[[600,100],[1,1]],[[200,400,300,100],[1,1,1]],[[300,200,100,100],[1,1,2]],[[400,200,200,100],[1,2]]]){
+ const {result}=await ranked(scores);
+ assert.deepEqual(result.podium.map(g=>g.players.length),sizes);
+ assert.deepEqual(result.podium.map(g=>g.players[0].score),[...new Set(scores.sort((a,b)=>b-a).slice(0,3))]);
+ assert(result.podium.every(g=>g.players.every(p=>!p.id&&!p.token)));
+}
+const tied=await ranked([800,800,200,100]);
+assert(tied.result.canTie);
+const tieTurn=(await tied.act('tie')).active.turn;
+await tied.act('open',tieTurn);
+const answer=tied.read().game.active.correct;
+await hit(tied.player+'/vote',tied.users[0],{turn:tieTurn,value:(answer+1)%4});
+await hit(tied.player+'/vote',tied.users[1],{turn:tieTurn,value:answer});
+Date.now=()=>now+18000;
+const resolved=await tied.act('next',tieTurn);
+assert.deepEqual(resolved.podium.map(g=>g.players[0].name),['Player 1','Player 0','Player 2']);
+assert.equal(resolved.standings[0].name,'Player 1');
+assert(resolved.podiumAt>tied.result.podiumAt);
+console.log('PASS podium sizes, shared medals, tie-break ordering and identical public results.');
 Date.now=()=>now+86401000;await hit(state,k,undefined,404);
 console.log('PASS two rooms, protected host, QR, 32 simultaneous joins and votes, four boards, edits, scores, picker and expiry.');
 

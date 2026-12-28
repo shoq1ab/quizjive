@@ -171,14 +171,29 @@ if(!game){
   game.custom={ids:pool.sort((a,b)=>Number(!!b.left)-Number(!!a.left)).slice(0,4).map(c=>c.id)};
 }
 function ranking(limit=players.size) {
-  return [...players.values()].sort((a,b)=>b.score-a.score || a.name.localeCompare(b.name))
-    .slice(0,limit).map(publicPlayer);
+  const champions=new Set(game.finished?game.leaders:[]);
+  return [...players.values()].sort((a,b)=>Number(champions.has(b.id))-Number(champions.has(a.id))||
+    b.score-a.score||a.name.localeCompare(b.name)).slice(0,limit).map(publicPlayer);
+}
+function awardPlaces(){
+  game.podiumAt=Date.now();
+  game.podium=[];
+  for(const [index,p] of ranking().entries()){
+    const last=game.podium.at(-1);
+    // A zero-point tie-break separates the winners from the other top scorers.
+    if(!last||last.players[0].score!==p.score||index===game.leaders.length){
+      if(index>=3)break;
+      game.podium.push({rank:index+1,players:[]});
+    }
+    game.podium.at(-1).players.push(p);
+  }
 }
 function finish() {
   game.finished=true;
   game.chooser=null;
   const best=Math.max(0,...[...players.values()].map(p=>p.score));
   game.leaders=[...players.values()].filter(p=>p.score===best).map(p=>p.id);
+  awardPlaces();
 }
 function openClue(id) {
   usage.questions=1;
@@ -238,6 +253,7 @@ function reveal(a) {
   }
 }
 function leaveResults() {
+  if(game.active.id===-1)awardPlaces();
   game.active=null;
   if(game.chooser) players.get(game.chooser).pickTurns++;
   if(game.done.length===total() && !game.finished) finish();
@@ -256,6 +272,7 @@ function view(role, ip, adapters, player) {
     now:Date.now(),
     categories:categories.map(c=>c.name), playerCount:players.size, chooser:players.get(game.chooser)?.name,
     leaders:game.finished ? game.leaders.map(id=>players.get(id).name) : undefined,
+    podium:game.finished&&!a?game.podium:undefined,podiumAt:game.podiumAt,
     winnerProfiles:game.finished ? game.leaders.slice(0,12).map(id=>publicPlayer(players.get(id))) : undefined,
     canTie:!!game.deck?.tie&&game.finished&&!game.tiePlayed&&game.leaders.length>1,
     ...(phone ? {me:player && {...publicPlayer(player),vote:a?.votes.get(player.id),

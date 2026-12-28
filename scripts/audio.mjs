@@ -68,9 +68,16 @@ for(const [name,count] of [['pick',2],['reveal',6],['correct',8]]){
  engine.effect(name);
  assert.equal(oscillators.length-n,count);
 }
+const roll=oscillators.length;
+engine.effect('drumroll');
+const hits=oscillators.slice(roll);
+assert(hits.length>30);
+assert(hits.at(-1).started-hits[0].started>2.1);
+assert(hits[1].started-hits[0].started>hits.at(-1).started-hits.at(-2).started);
+engine.effect('crash');
 engine.setEffects(false);
 previous=oscillators.length;
-engine.effect('pick');engine.effect('reveal');engine.effect('correct');
+engine.effect('drumroll');engine.effect('pick');engine.effect('reveal');engine.effect('correct');
 assert.equal(oscillators.length,previous);
 engine.setEffects(true);
 engine.cue('launch');

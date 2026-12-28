@@ -118,7 +118,7 @@ function createSoundtrack() {
     mix=selected;
     if(enabled&&tracks[scene])startScene();
   }
-  function percussion(time,length,level,cutoff){
+  function percussion(time,length,level,cutoff,output=bed){
     if(!noise){
       noise=context.createBuffer(1,Math.ceil(context.sampleRate*.25),context.sampleRate);
       const data=noise.getChannelData(0);
@@ -130,7 +130,7 @@ function createSoundtrack() {
     env.gain.setValueAtTime(.0001,time);
     env.gain.linearRampToValueAtTime(level,time+.004);
     env.gain.exponentialRampToValueAtTime(.0001,time+length);
-    src.connect(filter).connect(env).connect(bed);
+    src.connect(filter).connect(env).connect(output);
     src.start(time);src.stop(time+length+.01);
   }
   function schedule(){
@@ -282,7 +282,22 @@ function createSoundtrack() {
   function effect(name){
     if(!effectsOn||context?.state!=='running')return;
     const t=context.currentTime+.008;
-    if(name==='pick'){
+    if(name==='drumroll'){
+      // Alternating sticks accelerate and crescendo over the last 2.3 seconds.
+      for(let i=0,dt=0;dt<2.28;i++){
+        const progress=dt/2.28,velocity=(.064+.19*progress)*(i%2 ? .78 : 1);
+        percussion(t+dt,.115,velocity,1100+i%2*240,feedback);
+        tone(feedback,i%2?55:54,t+dt,.11,velocity*.69,'sine',.002);
+        dt+=.103-.065*progress;
+      }
+    }else if(name==='crash'){
+      percussion(t,.24,.25,2600,feedback);
+      tone(feedback,38,t,.51,.32,'sine',.004);
+      tone(feedback,50,t,.27,.22,'triangle',.004);
+    }else if(name==='place'){
+      percussion(t,.12,.15,850,feedback);
+      tone(feedback,50,t,.24,.21,'sine',.003);
+    }else if(name==='pick'){
       // Same click for every choice, including changes.
       tone(feedback,71,t,.09,.20,'sine',.003);
       tone(feedback,78,t+.035,.12,.105,'triangle',.004);

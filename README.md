@@ -63,7 +63,9 @@ Choose **Themes** on the homepage or during setup. On smaller phones, tap the mu
 
 Six animated styles include Star Voyage, Sakura, Coral Coast, Lantern Festival, Snow Day and Voltage. Motion pauses while a question is on screen and respects reduced-motion preferences. Use the theme picker, projector settings or the phone’s ♫ menu to pause motion locally.
 
-The final standings feature a trophy with the selected theme’s emblem, fireworks in its colors and animated decorations. The projector can replay the celebration. An available tie-break delays the finale until the tie is resolved.
+The podium reveals third, then second, then first after a drumroll. The projector hides its leaderboard until gold appears. Tied players share a place, so two people in second leave no third-place medal. The zero-point tie-break takes precedence over score for first place. The drumroll follows the effects control, and the fanfare follows music. The projector can replay the sequence locally.
+
+The final standings feature a trophy with the selected theme’s emblem, fireworks in its colors and animated decorations. An available tie-break delays the finale until the tie is resolved.
 
 Other choices include Paper Arcade, Aurora Glass, Pixel Rush, Matcha Club, Disco Sunset, Gala Night, Tidal Pool, Bubble Pop and Premiere. The theme belongs to the room and stays separate from saved question sets.
 
