@@ -62,6 +62,7 @@ for(const [id,correct] of [[0,'Avocado'],[4,'Blue']]){
 }
 assert.equal(s.finished,true);
 assert.deepEqual(s.leaders,['Guest']);
+assert.deepEqual((await req(player+'/state',user.token)).me.results,{rank:1,field:1,right:2,wrong:0,skipped:0});
 s=await submit({...example,topics:[...example.topics,{id:0}]},200);
 assert.equal(s.total,6);
 assert.equal(s.standings[0].score,0);

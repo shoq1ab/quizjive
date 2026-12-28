@@ -162,7 +162,11 @@ function reset(board, deck) {
   game = {board, deck,
     started:false, active:null, done:[], chooser:null, boardTurn:++serial,
     finished:false, leaders:[], tiePlayed:false};
-  for (const player of players.values()) player.score = 0;
+  for(const p of players.values()){
+    p.score=0;
+    p.answers={right:0,wrong:0,skipped:0};
+    delete p.place;
+  }
 }
 
 if(!game){
@@ -170,22 +174,30 @@ if(!game){
   const pool=shuffle(catalog().filter(c=>c.b!==2&&c.b!==3));
   game.custom={ids:pool.sort((a,b)=>Number(!!b.left)-Number(!!a.left)).slice(0,4).map(c=>c.id)};
 }
-function ranking(limit=players.size) {
+function orderedPlayers() {
   const champions=new Set(game.finished?game.leaders:[]);
   return [...players.values()].sort((a,b)=>Number(champions.has(b.id))-Number(champions.has(a.id))||
-    b.score-a.score||a.name.localeCompare(b.name)).slice(0,limit).map(publicPlayer);
+    b.score-a.score||a.name.localeCompare(b.name));
+}
+function ranking(limit=players.size){
+  return orderedPlayers().slice(0,limit).map(publicPlayer);
 }
 function awardPlaces(){
   game.podiumAt=Date.now();
   game.podium=[];
-  for(const [index,p] of ranking().entries()){
-    const last=game.podium.at(-1);
-    // A zero-point tie-break separates the winners from the other top scorers.
-    if(!last||last.players[0].score!==p.score||index===game.leaders.length){
-      if(index>=3)break;
-      game.podium.push({rank:index+1,players:[]});
+  // Freeze the field on finish. People joining the next lobby cannot change these ranks.
+  const ordered=orderedPlayers().filter(p=>game.fieldSize===undefined||p.place);
+  game.fieldSize=ordered.length;
+  let rank=0;
+  for(const [index,p] of ordered.entries()){
+    // A zero-point tie-break separates champions from other players on the same score.
+    if(!index||ordered[index-1].score!==p.score||index===game.leaders.length){
+      rank=index+1;
+      if(rank<=3)game.podium.push({rank,players:[]});
     }
-    game.podium.at(-1).players.push(p);
+    p.place=rank;
+    p.answers??={right:0,wrong:0,skipped:0,partial:game.done.length>0};
+    if(rank<=3)game.podium.at(-1).players.push(publicPlayer(p));
   }
 }
 function finish() {
@@ -234,6 +246,13 @@ function advanceClue() {
 }
 function reveal(a) {
   const correct=new Set();
+  // Count the final ballot only. Spectators and late arrivals were never eligible.
+  for(const id of a.eligible){
+    const p=players.get(id);
+    p.answers??={right:0,wrong:0,skipped:0,partial:game.done.length>0};
+    const vote=a.votes.get(id);
+    p.answers[vote===undefined?'skipped':vote===a.correct?'right':'wrong']++;
+  }
   for (const [id,option] of a.votes) {
     if (option!==a.correct) continue;
     correct.add(id);
@@ -276,6 +295,9 @@ function view(role, ip, adapters, player) {
     winnerProfiles:game.finished ? game.leaders.slice(0,12).map(id=>publicPlayer(players.get(id))) : undefined,
     canTie:!!game.deck?.tie&&game.finished&&!game.tiePlayed&&game.leaders.length>1,
     ...(phone ? {me:player && {...publicPlayer(player),vote:a?.votes.get(player.id),
+      results:game.finished&&!a&&player.place?{
+        rank:player.place,field:game.fieldSize,...player.answers
+      }:undefined,
       eligible:a?.eligible.has(player.id),canPick:game.chooser===player.id}} : {
       standings:ranking(host ? players.size : 8), invite:base(ip)+playerPath
     }),
@@ -383,7 +405,7 @@ if(path==="/host"){if(!host)throw Error("Private host link required.");act(body)
       if (players.size>=250) throw Error('The room limit is 250 players. Join as a team.');
       if ([...players.values()].some(p=>p.name.toLowerCase()===name.toLowerCase())) throw Error('That name is taken. Try another.');
       const token=secret(), newId=secret();
-      const profile={id:newId,name,score:0,pickTurns:0,avatar:readAvatar(body.avatar)};
+      const profile={id:newId,name,score:0,answers:{right:0,wrong:0,skipped:0},pickTurns:0,avatar:readAvatar(body.avatar)};
       players.set(newId,profile);
       usage.joins=1;
       tokens.set(token,newId);

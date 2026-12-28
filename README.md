@@ -65,6 +65,8 @@ Six animated styles include Star Voyage, Sakura, Coral Coast, Lantern Festival, 
 
 The podium reveals third, then second, then first after a drumroll. The projector hides its leaderboard until gold appears. Tied players share a place, so two people in second leave no third-place medal. The zero-point tie-break takes precedence over score for first place. The drumroll follows the effects control, and the fanfare follows music. The projector can replay the sequence locally.
 
+Each player’s phone shows their own rank, field size, right, wrong, skipped and total points. The final vote counts once per eligible question. Tie-break answers count for participating finalists but are worth zero points. Rank is provisional until a pending tie-break is resolved. Personal counts reset with the round.
+
 The final standings feature a trophy with the selected theme’s emblem, fireworks in its colors and animated decorations. An available tie-break delays the finale until the tie is resolved.
 
 Other choices include Paper Arcade, Aurora Glass, Pixel Rush, Matcha Club, Disco Sunset, Gala Night, Tidal Pool, Bubble Pop and Premiere. The theme belongs to the room and stays separate from saved question sets.

@@ -252,3 +252,32 @@ body .podium .pod-stage{width:min(96%,940px);display:grid;place-items:center;gap
  .pod-step{height:max(40px,calc(var(--height)*.68));font-size:17px}
  .pod-score{font-size:12px}
 }
+/* A private scorecard sits below the phone podium without spoiling the reveal. */
+.player .my-results{flex:none;width:min(100%,580px);margin:0 auto 5px;border:2px solid var(--ink);border-radius:18px;box-shadow:0 4px var(--ink);background:var(--paper);color:var(--ink);padding:10px;text-align:center}
+.player .podium:not(.complete)~.my-results{visibility:hidden}
+.my-results .result-heading{display:flex;align-items:center;gap:7px;margin-bottom:9px;font-weight:800}
+.my-results .result-heading .avatar{width:32px;flex:none}
+.my-results .result-heading bdi{min-width:0;flex:1;text-align:left;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.my-results .result-heading span:not(.avatar){font-size:.82rem}
+.my-results .result-heading strong{font-size:1.22rem;background:var(--sunny);border-radius:12px;padding:5px 10px;white-space:nowrap}
+.my-results .result-heading small{font-size:.85rem}
+.my-results dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:0}
+.my-results dl div{background:color-mix(in srgb,var(--aqua) 40%,white);border-radius:10px;padding:6px 1px}
+.my-results dl div:nth-child(2){background:color-mix(in srgb,var(--red) 26%,white)}
+.my-results dl div:nth-child(3){background:color-mix(in srgb,var(--lilac) 30%,white)}
+.my-results dl div:last-child{background:color-mix(in srgb,var(--sunny) 62%,white)}
+.my-results dt{font-size:clamp(.74rem,3.4vw,.94rem);font-weight:700}
+.my-results dd{font-size:clamp(1rem,5vw,1.48rem);line-height:1.15;margin:3px 0 0;font-weight:900;font-variant-numeric:tabular-nums}
+body .my-results .ur{display:block;font-size:.82rem;line-height:1.35;color:inherit;margin:0}
+@media(prefers-reduced-motion:no-preference){.podium.complete~.my-results{animation:champ-step .44s .22s backwards}}
+@media(max-height:740px){
+ .player:has(.my-results) .pod-step{height:max(42px,calc(var(--height)*.62))}
+ .player:has(.my-results) .pod-place .cup{width:65px}
+ .player:has(.my-results) .pod-person .avatar{width:36px}
+ .player .my-results{padding:6px}
+ .my-results .result-heading{margin-bottom:4px}
+}
+@media(max-height:550px){
+ body:has(.player .my-results){overflow:auto}
+ .player:has(.my-results) .podium{min-height:235px}
+}

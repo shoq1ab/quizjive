@@ -36,7 +36,37 @@ await Promise.all(tokens.map((t,i)=>vote(t,i%4)));await vote(tokens[0],1);
 s=await hit(state,k);assert.equal(s.active.voteCount,32);assert(s.active.allAnswered);
 const now=Date.now();Date.now=()=>now+9000;
 s=await hit(state,k);assert.equal(s.active.phase,'revealed');assert.deepEqual(s.active.results.map(x=>x.count),[7,9,8,8]);assert.equal(s.standings.filter(x=>x.score>0).length,s.active.earned);
+const firstAnswer=s.active.correct===1;
 await act('next',null,turn);assert(s.chooser);
+// The changed vote should count just once. A second clue includes a skip.
+await act('select',1);
+const second=s.active.turn;
+await act('open',null,second);
+const solution=JSON.parse(sql.prepare('SELECT data FROM rooms WHERE code=?').get(c).data).game.active.correct;
+const late=await hit(p+'/join','',{name:'Late'});
+for(const value of [(solution+1)%4,solution,solution])await hit(p+'/vote',tokens[0],{turn:second,value});
+await hit(p+'/vote',tokens[1],{turn:second,value:(solution+1)%4});
+assert.equal((await hit(p+'/state',tokens[0])).me.results,undefined);
+Date.now=()=>now+75000;
+await hit(state,k);
+await act('next',null,second);
+await act('finish');
+assert(!JSON.stringify(s).includes('"skipped"'));
+assert(!JSON.stringify(await hit(state)).includes('"skipped"'));
+const mine=async token=>(await hit(p+'/state',token)).me;
+const winner=await mine(tokens[0]);
+assert.deepEqual(winner.results,{rank:1,field:33,right:firstAnswer?2:1,wrong:firstAnswer?0:1,skipped:0});
+assert.equal(winner.score,firstAnswer?300:200);
+assert.equal((await mine(tokens[1])).results.wrong,firstAnswer?1:2);
+assert.equal((await mine(tokens[2])).results.skipped,1);
+const lateResults=(await mine(late.token)).results;
+assert(lateResults.rank>3);
+assert.equal(lateResults.right+lateResults.wrong+lateResults.skipped,0);
+await act('reset',s.board);
+assert.equal((await mine(tokens[0])).results,undefined);
+await act('start');await act('finish');
+assert.deepEqual((await mine(tokens[0])).results,{rank:1,field:33,right:0,wrong:0,skipped:0});
+console.log('PASS private personal results for changed votes, skipped questions, late arrivals and a fresh round.');
 // Seed scores to exercise the end-of-round rankings independent of shuffled questions.
 async function ranked(scores){
  const {code,key}=await hit('/rooms','',{});
@@ -67,11 +97,15 @@ await tied.act('open',tieTurn);
 const answer=tied.read().game.active.correct;
 await hit(tied.player+'/vote',tied.users[0],{turn:tieTurn,value:(answer+1)%4});
 await hit(tied.player+'/vote',tied.users[1],{turn:tieTurn,value:answer});
-Date.now=()=>now+18000;
+Date.now=()=>now+86000;
 const resolved=await tied.act('next',tieTurn);
 assert.deepEqual(resolved.podium.map(g=>g.players[0].name),['Player 1','Player 0','Player 2']);
 assert.equal(resolved.standings[0].name,'Player 1');
 assert(resolved.podiumAt>tied.result.podiumAt);
+for(const [i,rank] of [2,1,3,4].entries()){
+ const me=(await hit(tied.player+'/state',tied.users[i])).me;
+ assert.deepEqual(me.results,{rank,field:4,right:Number(i===1),wrong:Number(i===0),skipped:0});
+}
 console.log('PASS podium sizes, shared medals, tie-break ordering and identical public results.');
 Date.now=()=>now+86401000;await hit(state,k,undefined,404);
 console.log('PASS two rooms, protected host, QR, 32 simultaneous joins and votes, four boards, edits, scores, picker and expiry.');

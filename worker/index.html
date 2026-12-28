@@ -1045,16 +1045,29 @@ function header(s){
     '<div class="space-art" aria-hidden="true"><span class="planet one">'+art('p-ringed')+'</span><span class="planet two">'+art('m-star')+
     '</span><span class="planet three">'+art('m-star')+'</span><span class="flight">'+art('flight')+'</span></div>'+controls+'</div>';
 }
+function personalResults(s){
+  const {name,avatar,score,results:r}=s.me;
+  if(!r)return '';
+  const metric=(label,urdu,value)=>'<div><dt>'+both(label,urdu)+'</dt><dd>'+value+'</dd></div>';
+  return '<section class="my-results" aria-label="'+spoken('Your results','آپ کا نتیجہ')+'">'+
+    '<div class="result-heading">'+avatarView(avatar)+'<bdi>'+esc(name)+'</bdi>'+
+    '<span>'+both(s.canTie?'Current rank':'Final rank',s.canTie?'موجودہ درجہ':'حتمی درجہ')+'</span>'+
+    '<strong>#'+r.rank+' <small>/ '+r.field+'</small></strong></div>'+
+    '<dl>'+metric('Right','درست',r.right)+metric('Wrong','غلط',r.wrong)+
+    metric('Skipped','چھوڑے',r.skipped)+metric('Score','اسکور',score)+'</dl>'+
+    (r.partial?'<p>'+both('Answer counts since the update','اپ ڈیٹ کے بعد کے جوابات')+'</p>':'')+'</section>';
+}
 function playerView(s){
   const me=s.me;
   if(!me)return header(s)+'<section><form id="join" class="sheet"><label for="nickname">'+both('Nickname or team name')+'</label>'+
     '<input id="nickname" name="name" dir="auto" required maxlength="28" autocomplete="off" autocapitalize="words" enterkeyhint="go" value="'+esc(draft)+'">'+
     avatarFields(avatarDraft)+'<button>'+both('Join the game')+'</button></form>'+notice()+'</section>';
+  if(s.finished&&!s.active)return header(s)+notice()+finish(s)+personalResults(s);
   const profile='<div class="avatar-identity"><p class="identity player-name">'+avatarView(me.avatar)+'<strong><bdi>'+
     esc(me.name)+'</bdi></strong></p>'+btn(editingAvatar?'Cancel':'Edit avatar','edit-avatar','','secondary')+'</div>';
   return header(s)+notice()+(s.active?clue(s):(!s.finished&&(!me.canPick||editingAvatar)?profile:'')+(editingAvatar?
     '<section class="avatar-editor"><form id="avatar-editor" class="sheet">'+avatarFields(avatarDraft)+'<button>'+both('Save avatar')+'</button></form></section>':
-    s.finished?finish(s):me.canPick?'<p class="award">'+both('Pick a tile')+'</p>'+board(s,true):
+    me.canPick?'<p class="award">'+both('Pick a tile')+'</p>'+board(s,true):
       '<section class="waiting"><span class="orb" role="img" aria-label="'+spoken('Question mark','سوالیہ نشان')+'">'+'<b class="bounce">?</b></span><p class="status">'+(s.chooser?both(s.chooser+' is choosing the next tile.',person(s.chooser)+' اگلا سوال منتخب کر رہے ہیں۔'):
         both(s.started?'Waiting for the next question.':'Waiting for the host to start.'))+'</p></section>'));
 }
